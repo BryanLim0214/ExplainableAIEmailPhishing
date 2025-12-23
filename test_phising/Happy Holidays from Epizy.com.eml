@@ -1,0 +1,85 @@
+Delivered-To: thepixelkidgamer@gmail.com
+Received: by 2002:a05:6a10:cad3:b0:5c7:a6da:4815 with SMTP id ea19csp527590pxb;
+        Fri, 14 Feb 2025 14:02:55 -0800 (PST)
+X-Google-Smtp-Source: AGHT+IEBmsoT+QrOeNmnX4th5jSe0ERvykzIMPAjRJfvFT9mfl358MNafxcoDxH3GnDFLmJB11Gu
+X-Received: by 2002:a05:600c:4f81:b0:439:4d37:7f4d with SMTP id 5b1f17b1804b1-4396e730136mr11043915e9.27.1739570575496;
+        Fri, 14 Feb 2025 14:02:55 -0800 (PST)
+ARC-Seal: i=1; a=rsa-sha256; t=1739570575; cv=none;
+        d=google.com; s=arc-20240605;
+        b=g0bJDSIugAWnwbPSdWM3xf5Cb9Ry59VMkGXocMK2RbauAxmfvxYXqN6+cD/xp/NzsB
+         1Ifu9amtMt5nX/gW8X30+tt3CYql4knqdtdCEt/29duqfw+dsJBbQd7Lb1I2MgaEiGNV
+         QiLQ6FJqQmI7DyyFsW05GebL4JK75VNLtTtUi9AyqTSfDwxy9YUD3KcfcbqpppGrbMTt
+         AU8f9XOqsg5iTUDQ7j98NHx6TWHNTecaNa4SViYTcxWtM2/dYZp6fufOizR8+ZwxHcD5
+         CnijfLSLwFIiwIvoEwKjUq88bMp2yFU+F398LNJ4AOyTeJVbI5sdTsscx9bHKirrdPLj
+         445w==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20240605;
+        h=cc:from:mime-version:subject:to:message-id:date:dkim-filter;
+        bh=qoSaFd2FPYPxZBTMhX2Gbi/tbTC200UmYh1f5JFHpas=;
+        fh=aYhMIt/oFEaeHExshdwyeFFcQxzPgFYVWupfXA1CYYs=;
+        b=Qv2GNXujd05cG2AMH3Jo1qDG4YDkwiFsHC0U1m5t8MpV2l5YVO5AjoY9lUf++mTqL+
+         NVBSDcicXGvJRyykwKYCSRx+dE7rB5nq8Mvp4G20VGX1YNYzR6qsoFPnMBTIgcNr4xrt
+         EH95CS6eKGdzw1gE0G0qpA0lzFmZtqjIfPhPGQSYqHKcSXR9qESTxAarfK6pBTi0xjy9
+         6/rSo1ZXaFasOBbtz+clvF6ww7/xnASPaKcorbeBYcFdmWrzx99zAYddtlrm4TC8lKml
+         /hD3dUA3CEjWUEJ75b4q87OJbH1aHPRaG/Y7QbIwxZgLjmuq95sMoQtSxlWmwnZvlS+0
+         yAsw==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       spf=pass (google.com: domain of noreply@hostmessage.info designates 82.163.176.4 as permitted sender) smtp.mailfrom=noreply@hostmessage.info
+Return-Path: <noreply@hostmessage.info>
+Received: from smtp-out.byetcluster.com (smtp-out.byetcluster.com. [82.163.176.4])
+        by mx.google.com with ESMTPS id ffacd0b85a97d-38f258e0e01si5683638f8f.26.2025.02.14.14.02.55
+        for <thepixelkidgamer@gmail.com>
+        (version=TLS1_2 cipher=ECDHE-ECDSA-AES128-GCM-SHA256 bits=128/128);
+        Fri, 14 Feb 2025 14:02:55 -0800 (PST)
+Received-SPF: pass (google.com: domain of noreply@hostmessage.info designates 82.163.176.4 as permitted sender) client-ip=82.163.176.4;
+Authentication-Results: mx.google.com;
+       spf=pass (google.com: domain of noreply@hostmessage.info designates 82.163.176.4 as permitted sender) smtp.mailfrom=noreply@hostmessage.info
+Received: from admin1.byetcluster.com (localhost [127.0.0.1])
+	by admin1.byetcluster.com (Postfix) with ESMTP id BE0E82A12CA;
+	Fri, 14 Feb 2025 17:02:28 -0500 (EST)
+DKIM-Filter: OpenDKIM Filter v2.11.0 smtp-out.byetcluster.com D54DB1AA7E3E
+Received: (from root@localhost)
+	by admin1.byetcluster.com (8.14.7/8.14.7/Submit) id 51EM2STb008922;
+	Fri, 14 Feb 2025 17:02:28 -0500
+Date: Fri, 14 Feb 2025 17:02:28 -0500
+Message-Id: <202502142202.51EM2STb008922@admin1.byetcluster.com>
+To: thepixelkidgamer@gmail.com
+Subject: Happy Holidays from Epizy.com
+MIME-Version: 1.0
+Content-type:text/html;charset=UTF-8
+From: "noreply@hostmessage.info"<HostMessage@admin1.byetcluster.com>
+Cc: noreply@hostmessage.info
+
+Dear Valued Client, 
+
+Happy Holidays from Epizy.com and iFastNet !
+
+We would like to wish you seasonal greetings from all of the staff here at your webhost !
+
+To celebrate we are giving you a special discount coupon that will get you 25% off any web new hosting plan from iFastNet.com, the coupon code is :
+
+holidays2024
+
+Use this code to buy any hosting plan and get 25% discount!  Premium hosting is powered by our special cluster of premium servers. utilizing cloud server technology and ultra fast distributed NVME cluster storage.  We manage and build all our own server infrastructure here at iFastNet and are proud to be able to offer you unique and fast hosting services with hardware and software specially designed for webhosting.
+
+As usual all our premium hosting plans include a free top level domain to get your new site online without any complications. Free SSL certificates are also provided by us on every domain you host with us for maximum https security and search rankings.  We also support added Node.JS and Python, Softaculous installer and WebSite Builder, all running on the lastest cPanel software.
+
+Also why not treat yourself to a .XYZ or .SITE domain name for only 1.99 USD at iFastNet.com ! 
+
+Don't miss your chance to get 25% off hosting with a free domain from iFastNet.com on our super fast new servers! Use Holidays coupon at:
+
+https://iFastNet.com/
+
+Thanks for reading and Happy Holidays ! 
+
+
+
+
+
+
+
+
+If you do not want to receive this email again put this link into your browser:
+
+http://byet.host/unsubscribe.php?id=3d077251d979d0d316487ab376c59518&mail=thepixelkidgamer@gmail.com
+

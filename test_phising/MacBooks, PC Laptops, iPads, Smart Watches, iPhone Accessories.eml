@@ -1,0 +1,363 @@
+Delivered-To: thepixelkidgamer@gmail.com
+Received: by 2002:a05:6a10:e145:b0:5e1:1c23:8f90 with SMTP id b5csp515549pxw;
+        Thu, 27 Feb 2025 13:41:07 -0800 (PST)
+X-Google-Smtp-Source: AGHT+IHPLFtGlzPNa4L6rOTWJECqorArYRVT1MIkj9eMzqZ/hpHg/GvNrIcPtOB/heq6gSLjE3Tt
+X-Received: by 2002:a05:620a:244a:b0:7c2:40df:4d0e with SMTP id af79cd13be357-7c39c4cdfa5mr112994685a.26.1740692467067;
+        Thu, 27 Feb 2025 13:41:07 -0800 (PST)
+ARC-Seal: i=1; a=rsa-sha256; t=1740692467; cv=none;
+        d=google.com; s=arc-20240605;
+        b=NPjLot0SNRStASJfBB2dpl4oiHpJfqeLX3IjGDHPEeunjkd4mwYU5fAFQvRPz5OfNQ
+         iLgXj6VOWfx7NDCrfZCrVUykQneDlXFlUeAtnZcqF51kDylmnizcVXsedOXMCVPtMyPN
+         Wcst65Trfl34ZBs9oSlB2gFGSeD0vAAgn7Qndxqs7uuEOcAozroJX3z2LE3PX2vtML38
+         KK+qplkQ7+yJxtdR3udBQdOzBKXZ4PEl2wTnpX9uL1USeYK7cY0ERxSjOkZbbxOSqIRv
+         VQwVTvYGt3aaLcvQ41UoQumvEj39EZOKgwNiT4Sw45D9qp/pfLkHGoc4iF7TnIGN1LOJ
+         Fulg==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20240605;
+        h=feedback-id:message-id:reply-to:mime-version:list-unsubscribe-post
+         :list-unsubscribe:date:subject:to:from:dkim-signature:dkim-signature;
+        bh=ULsYFrMxtAIWIYNPDBCv/r3fUQyMxOhcaxW483vwGxU=;
+        fh=55XXy9N4qNB/Y/mkeGE2APhxY+jQtqcsqhKEFBk8ONg=;
+        b=l1ufKMqLS2vdP7abP0UAZ3tm7BTjKL/etJkxMeZjyGZjqBzixYFSD5cRORyIyTv21f
+         REeaKPvwoXO0/ktz+niSgAW+b60nEBIcN4NCX3I7ACcn4pwUFtkRONTbzAWMZFq+I0UU
+         vLTeKhg1wVltK7h5KAgs9Dq3Drzw7lfiaw4Yo/t09X2hvk9MPgQsEaRu/KkAQMap6BkM
+         8VS4kGjwKbFxEQzj0xbktiyulmVANs6snvcMbcrvP/pkKHBLOf+hg3IEOC2Zdo/hTdH4
+         /1WKtrl0fE9G6l1d1YXewB9JSzqPvdj1nbYIzXKbF7Tv7UNY73VbSk4f+EkpujY5mX94
+         d1Qw==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@emails-thinkedu.com header.s=12dkim1 header.b=U6cWA3aB;
+       dkim=pass header.i=@s12.y.mc.salesforce.com header.s=fbldkim12 header.b="PW/7STnx";
+       spf=pass (google.com: domain of bounce-2210_html-6936229-158392-534004584-11006@bounce.emails-thinkedu.com designates 13.110.235.23 as permitted sender) smtp.mailfrom=bounce-2210_HTML-6936229-158392-534004584-11006@bounce.emails-thinkedu.com;
+       dmarc=pass (p=REJECT sp=REJECT dis=NONE) header.from=emails-thinkedu.com
+Return-Path: <bounce-2210_HTML-6936229-158392-534004584-11006@bounce.emails-thinkedu.com>
+Received: from mta.emails-thinkedu.com (mta.emails-thinkedu.com. [13.110.235.23])
+        by mx.google.com with ESMTPS id af79cd13be357-7c378da8fe8si187823985a.582.2025.02.27.13.41.06
+        for <thepixelkidgamer@gmail.com>
+        (version=TLS1_2 cipher=ECDHE-ECDSA-AES128-GCM-SHA256 bits=128/128);
+        Thu, 27 Feb 2025 13:41:07 -0800 (PST)
+Received-SPF: pass (google.com: domain of bounce-2210_html-6936229-158392-534004584-11006@bounce.emails-thinkedu.com designates 13.110.235.23 as permitted sender) client-ip=13.110.235.23;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@emails-thinkedu.com header.s=12dkim1 header.b=U6cWA3aB;
+       dkim=pass header.i=@s12.y.mc.salesforce.com header.s=fbldkim12 header.b="PW/7STnx";
+       spf=pass (google.com: domain of bounce-2210_html-6936229-158392-534004584-11006@bounce.emails-thinkedu.com designates 13.110.235.23 as permitted sender) smtp.mailfrom=bounce-2210_HTML-6936229-158392-534004584-11006@bounce.emails-thinkedu.com;
+       dmarc=pass (p=REJECT sp=REJECT dis=NONE) header.from=emails-thinkedu.com
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; s=12dkim1; d=emails-thinkedu.com;
+ h=From:To:Subject:Date:List-Unsubscribe:List-Unsubscribe-Post:MIME-Version:
+ Reply-To:Message-ID:Content-Type; i=academic-deals@emails-thinkedu.com;
+ bh=ULsYFrMxtAIWIYNPDBCv/r3fUQyMxOhcaxW483vwGxU=;
+ b=U6cWA3aB2yhH+k99AnY2auHZmzEQGWJV2IO4gqEklJiClKv52oShjhGVAEi4p07nau9fXubGEtkq
+   KZk06Jt3JgMde6n6mP4vnZb3nAweHmaU7qamfHZcDg7KNWoZhrMMtIMI0t1ziDANGa/66yp+b/N+
+   UfmRbR4Cs88ZUNrLP+nzM2x+b7yHx3wQITRHKkg32U3XwxBCkHp/5iOIxRlEVMiUlIcJCbtsjF7I
+   ca39K8211QP0vFfJrVh/n0azzFxsp0IuK35HYAuFz2MIl+NxknqRfc4FvOv9H1wB7HNzILbxtRzR
+   29RZ+RPn4UanzEU3xf2SlEjjC1v6nCwOPi7msA==
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; s=fbldkim12; d=s12.y.mc.salesforce.com;
+ h=From:To:Subject:Date:List-Unsubscribe:MIME-Version:Reply-To:Message-ID:
+ Content-Type;
+ bh=ULsYFrMxtAIWIYNPDBCv/r3fUQyMxOhcaxW483vwGxU=;
+ b=PW/7STnxmGo6nkCrmA3gk3gu7Nk23L82pF2lTsplL1CT2qk8ICwmm3Bt5uP6jKHYW2mbr4Eh1Bht
+   AKOcbrnRrLNI2VT/o1/SjBusod7OcC9Tvac1neNB9GNDnQTGxWmqPmis0RE9bnDZyXEAHgUgjH/p
+   C9+bVByp2ZXrhsQbSuBNNjViC0j/g2qJRl6p4/Z4GpRVIc7eMheoVJcYVSDqv6CbW/eZ6opS22ow
+   WKaWrUNvRAwVIPaOSQEAm4jGiCkCFQx8Fy8aPnqIp7FXw+QlsDSwmc7RvLsU1Za7AnvWroznHq8C
+   WOvToMe7naS2RTMilRhvBFTVWGp1AOk35XxWqA==
+Received: by mta.emails-thinkedu.com id ho3dv62fmd4c for <thepixelkidgamer@gmail.com>; Thu, 27 Feb 2025 21:02:00 +0000 (envelope-from <bounce-2210_HTML-6936229-158392-534004584-11006@bounce.emails-thinkedu.com>)
+From: "ThinkEDU Academic Deals" <academic-deals@emails-thinkedu.com>
+To: <thepixelkidgamer@gmail.com>
+Subject: MacBooks, PC Laptops, iPads, Smart Watches, iPhone Accessories
+Date: Thu, 27 Feb 2025 15:02:00 -0600
+List-Unsubscribe: <https://click.emails-thinkedu.com/subscription_center.aspx?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJtaWQiOiI1MzQwMDQ1ODQiLCJzIjoiNjkzNjIyOSIsImxpZCI6IjIyMTAiLCJqIjoiMTU4MzkyIiwiamIiOiIxMTAwNiIsImQiOiIxMjAwMjcifQ.XEa_-1wW0cIP-csH4TLwtLArdfIQzZtk3YUK0egsHHw>, <mailto:leave-fd26167274646b2531492c-fe8a12797662067f7c-fec315757d670d7f-fe2e117371640479701c74-ff071571756402@leave.emails-thinkedu.com>
+List-Unsubscribe-Post: List-Unsubscribe=One-Click
+MIME-Version: 1.0
+Reply-To: "ThinkEDU" <reply-fec315757d670d7f-2210_HTML-6936229-534004584-11006@emails-thinkedu.com>
+X-SFMC-Stack: 12
+x-job: 534004584_158392
+Message-ID: <ec7c7386-f7ae-4734-888d-8d7c90ae9371@iad4s12mta765.xt.local>
+Feedback-ID: 534004584:158392:13.110.235.23:sfmktgcld
+Content-Type: multipart/alternative;
+	boundary="zKP3EFbxnkRh=_?:"
+
+This is a multi-part message in MIME format.
+
+--zKP3EFbxnkRh=_?:
+Content-Type: text/plain;
+	charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+
+https://click.emails-thinkedu.com/?qs=6c11c6f71180c6db9066fa025e9348725548f680ea1cd4c12ccbb3e6767363cdfe3452ac1c487e9abceaf9772be59b01a22a1eb97eb3067533aaf2b1b514b8c0 
+
+MacBooks, PC Laptops, iPads,SmartWatch, iPhone Gear.
+
+https://click.emails-thinkedu.com/?qs=6c11c6f71180c6dbd819e2c1b1a24ab39b48dff5d7ec23e4a25742d65e3b70e7ff7911c11943a7ecc8c2147627b72c652ed2f16361ebb0a0353ce175c81d2e21 
+
+https://click.emails-thinkedu.com/?qs=6c11c6f71180c6db5b0b80a73c13c8042a71a8de0cb4bfa72f7193619f158984af6bc832ab63cea4975ad10daf96eeb3797bf3305badc2d74cad979f35bd49a1 
+
+https://click.emails-thinkedu.com/?qs=6c11c6f71180c6db71ab9cd333be89292d10ddc0721e1c2ceeee932afe93a863108290a591326875f2c841e8127d2422219251cf378e6ec82250064e37e7e0d9 
+
+https://click.emails-thinkedu.com/?qs=6c11c6f71180c6db5df84ccb63b6eb9d79113e509624320b61b0c8ee2b3d0e71e60a9411292a486b029b058abe23c7d78abd3597f3dfe4b4ae93d33b9f0d0f41 
+
+https://click.emails-thinkedu.com/?qs=6c11c6f71180c6db71ab9cd333be89292d10ddc0721e1c2ceeee932afe93a863108290a591326875f2c841e8127d2422219251cf378e6ec82250064e37e7e0d9 
+
+https://click.emails-thinkedu.com/?qs=6c11c6f71180c6db5df84ccb63b6eb9d79113e509624320b61b0c8ee2b3d0e71e60a9411292a486b029b058abe23c7d78abd3597f3dfe4b4ae93d33b9f0d0f41 
+
+https://click.emails-thinkedu.com/?qs=6c11c6f71180c6db5df84ccb63b6eb9d79113e509624320b61b0c8ee2b3d0e71e60a9411292a486b029b058abe23c7d78abd3597f3dfe4b4ae93d33b9f0d0f41 
+Shop more MacBooks from $199 
+
+https://click.emails-thinkedu.com/?qs=6c11c6f71180c6dbade81a712e104d1cc350ec7f33e88184dc4557df28e22387a60742e466ceb1a13b8bfc3a0d18078f97b8823621e657b37fc46f6284e0e659 
+
+https://click.emails-thinkedu.com/?qs=6c11c6f71180c6dbe177d3a4cd955916d5c64fc1fc2411422a51d57030b2c151efa7a69f7fe427e59f614a1fd3579f220c202db24ffdbfaaf9320901cf7d6aba 
+
+https://click.emails-thinkedu.com/?qs=6c11c6f71180c6db62cd43c7945cb5e292c708ebf754ca80ccb3b32cdd33e06d875702f2bf40bb43efe85c1ef9156fe44776a8eac0f93b24f148fabad9648820 
+
+https://click.emails-thinkedu.com/?qs=6c11c6f71180c6dbade81a712e104d1cc350ec7f33e88184dc4557df28e22387a60742e466ceb1a13b8bfc3a0d18078f97b8823621e657b37fc46f6284e0e659 
+
+https://click.emails-thinkedu.com/?qs=6c11c6f71180c6db725af3a8feef688b6e64b397a1fdc440059cd1536e06b8929aba26d1586c51a67bcfb99e8c5a87d829649d77835921d4d33766ae2e609c7d 
+
+https://click.emails-thinkedu.com/?qs=6c11c6f71180c6dbcc09382b51063611c257a92d8bdf3765af1e22acfe515ab5cd36bc94b91d75037edaf67067aa9a981aa09349b5b68b00050cc8c5faf430c8 
+Shop all 3DConnexion Products 
+
+https://click.emails-thinkedu.com/?qs=6c11c6f71180c6dba718aee62a0b6e7c4d09b9e321587d7afc6d27b0412b84a5c3486453a9c1a4787fba8f042796f7944ccb485062f159fd21edec29ae457cd6 
+
+https://click.emails-thinkedu.com/?qs=6c11c6f71180c6dbd982d3809a7a1966eed9453412a0877456c6925ce52536c61adf20badbdabbf33eda83f707e959d06ece2f5b0b660b84f44b8781d452f079 
+
+https://click.emails-thinkedu.com/?qs=6c11c6f71180c6db5df84ccb63b6eb9d79113e509624320b61b0c8ee2b3d0e71e60a9411292a486b029b058abe23c7d78abd3597f3dfe4b4ae93d33b9f0d0f41 
+
+https://click.emails-thinkedu.com/?qs=6c11c6f71180c6db2f91a041e8a80e3be7d776cea867dc18655bfac671a4aa221fd78e6b18a9a231e70212e4d189a13dd5b8777d26a9a60449481f0420473725 
+
+https://click.emails-thinkedu.com/?qs=6c11c6f71180c6db3820cca15bb2948793acbe0ef94b7646a3a63bf4660449164334978530df902d7dcba406215911fd9bae978cef24fafab13ebe6409384537 
+
+https://click.emails-thinkedu.com/?qs=6c11c6f71180c6db48544ba2987efdd500d856cefbbc8470ff26d0462bb2a7db8c3e3152a4df74b10ad66f29cf90877feb6a923a879dc3057e65cdb7eaaf0e5b 
+
+https://click.emails-thinkedu.com/?qs=6c11c6f71180c6dbd982d3809a7a1966eed9453412a0877456c6925ce52536c61adf20badbdabbf33eda83f707e959d06ece2f5b0b660b84f44b8781d452f079 
+
+https://click.emails-thinkedu.com/?qs=6c11c6f71180c6db5df84ccb63b6eb9d79113e509624320b61b0c8ee2b3d0e71e60a9411292a486b029b058abe23c7d78abd3597f3dfe4b4ae93d33b9f0d0f41 
+
+https://click.emails-thinkedu.com/?qs=6c11c6f71180c6db2f91a041e8a80e3be7d776cea867dc18655bfac671a4aa221fd78e6b18a9a231e70212e4d189a13dd5b8777d26a9a60449481f0420473725 
+
+https://click.emails-thinkedu.com/?qs=6c11c6f71180c6db3820cca15bb2948793acbe0ef94b7646a3a63bf4660449164334978530df902d7dcba406215911fd9bae978cef24fafab13ebe6409384537 
+
+https://click.emails-thinkedu.com/?qs=6c11c6f71180c6dbcddccae4ac00c4679b33b673b4f10af7b57b96a5e26662381cfc15273493f304b640a1ad669ec489501dc76672e1a72801175a5751d7b21c 
+
+https://click.emails-thinkedu.com/?qs=6c11c6f71180c6dbe3f27a392084fed0ecb4c9515c466dfc9924e485dd8f3dcbbc212bd89b06cdc56a25f81c346ca65ab0ff7fd640e4478e6db0babb1ee6da3f 
+
+https://click.emails-thinkedu.com/?qs=6c11c6f71180c6db5cde3bdbef5c90883f78dad14704d699c689a0eaf529b7b3e0804c6cc6dd98ba8c2fcd6ec082e5843339195240a0d2b72d26b759066b0f09 
+
+https://click.emails-thinkedu.com/?qs=6c11c6f71180c6dbe177d3a4cd955916d5c64fc1fc2411422a51d57030b2c151efa7a69f7fe427e59f614a1fd3579f220c202db24ffdbfaaf9320901cf7d6aba 
+
+https://click.emails-thinkedu.com/?qs=6c11c6f71180c6db48544ba2987efdd500d856cefbbc8470ff26d0462bb2a7db8c3e3152a4df74b10ad66f29cf90877feb6a923a879dc3057e65cdb7eaaf0e5b 
+
+https://click.emails-thinkedu.com/?qs=6c11c6f71180c6dba31849c8c10ed27e2c2669e8573f44cefa603bd549750951d687a475651818e21c9d8fefc2606f1634592215977d33e81e596369effdfb61 
+
+https://click.emails-thinkedu.com/?qs=6c11c6f71180c6db9066fa025e9348725548f680ea1cd4c12ccbb3e6767363cdfe3452ac1c487e9abceaf9772be59b01a22a1eb97eb3067533aaf2b1b514b8c0 
+
+https://click.emails-thinkedu.com/?qs=6c11c6f71180c6db3820cca15bb2948793acbe0ef94b7646a3a63bf4660449164334978530df902d7dcba406215911fd9bae978cef24fafab13ebe6409384537 
+
+https://click.emails-thinkedu.com/?qs=6c11c6f71180c6dbb17de58681bc5ad699c864750d3fdaacfd7fa042750f818920ba22d13842a3b9fb6a82c1e3b153fa50139e9d68a036f7782cdac37a7a373a 
+
+https://click.emails-thinkedu.com/?qs=6c11c6f71180c6dbd38fcc1a712fdf27fd80877a2c99743cbf1eb268b2635e51e28405e34f3647e21f9c9fda93290f9724e05c0b36823b78ada673802d18c98b 
+
+https://click.emails-thinkedu.com/?qs=6c11c6f71180c6db3119b51f063c795840c38deebedfd76dd18b6a34906e38d4a78d9511243d71099d250703af9044616b99d380ff96b17c1a6967749280cd66 
+
+https://click.emails-thinkedu.com/?qs=6c11c6f71180c6db9066fa025e9348725548f680ea1cd4c12ccbb3e6767363cdfe3452ac1c487e9abceaf9772be59b01a22a1eb97eb3067533aaf2b1b514b8c0 
+
+https://click.emails-thinkedu.com/?qs=6c11c6f71180c6db31cfea9158c611c62de8746b435c47b073a2f3eea827ec4ecdad50b23948c1e143a999fae73658908a5f8e577aa0f2cd14e34669d9cd5158 
+
+https://click.emails-thinkedu.com/?qs=6c11c6f71180c6db449c8a9b14caa5082273cc0de95d6942e9b2b041470f93546f9a5ca5fe7ca86451e4c860a3629974f6b29f6e196b233fe7dddfd6e5b6476c 
+
+https://click.emails-thinkedu.com/?qs=6c11c6f71180c6dbe1bba600e8305481e457fb922fa790a586435f25874ac307e98fc9159b3704c59a4ab6968eb205813a07a447b38d6291abca5a53426b4548 
+
+https://click.emails-thinkedu.com/?qs=6c11c6f71180c6db85ea634d9835479687a9accc34825b8c31d75063016a4e1134ed4091c4ae86e5d989ee2be4df17efd4a5b80ecafffc209bcf995d7782f62d 
+
+https://click.emails-thinkedu.com/?qs=6c11c6f71180c6dbf0aef3eb797825275b0943f0cace2a3b7d152e31524f1d52e12a6a61829d3bc51a369f3d0fa538ccfe4429df5f83c707cb60610e1f524185 
+
+https://click.emails-thinkedu.com/?qs=6c11c6f71180c6dbcddccae4ac00c4679b33b673b4f10af7b57b96a5e26662381cfc15273493f304b640a1ad669ec489501dc76672e1a72801175a5751d7b21c 
+
+https://click.emails-thinkedu.com/?qs=6c11c6f71180c6dbc05579703e8bd221e95250d20931e2be5876340583c373df9be0f5251611746d789233e5533d67fb73ba558c94420559582453ced355dfef 
+
+https://click.emails-thinkedu.com/?qs=6c11c6f71180c6db9066fa025e9348725548f680ea1cd4c12ccbb3e6767363cdfe3452ac1c487e9abceaf9772be59b01a22a1eb97eb3067533aaf2b1b514b8c0 
+
+https://click.emails-thinkedu.com/?qs=6c11c6f71180c6db9066fa025e9348725548f680ea1cd4c12ccbb3e6767363cdfe3452ac1c487e9abceaf9772be59b01a22a1eb97eb3067533aaf2b1b514b8c0 
+
+https://click.emails-thinkedu.com/?qs=6c11c6f71180c6dbcc09382b51063611c257a92d8bdf3765af1e22acfe515ab5cd36bc94b91d75037edaf67067aa9a981aa09349b5b68b00050cc8c5faf430c8 
+
+https://click.emails-thinkedu.com/?qs=6c11c6f71180c6db9066fa025e9348725548f680ea1cd4c12ccbb3e6767363cdfe3452ac1c487e9abceaf9772be59b01a22a1eb97eb3067533aaf2b1b514b8c0 
+
+https://click.emails-thinkedu.com/?qs=6c11c6f71180c6db9066fa025e9348725548f680ea1cd4c12ccbb3e6767363cdfe3452ac1c487e9abceaf9772be59b01a22a1eb97eb3067533aaf2b1b514b8c0 
+
+https://click.emails-thinkedu.com/?qs=6c11c6f71180c6dbf0aef3eb797825275b0943f0cace2a3b7d152e31524f1d52e12a6a61829d3bc51a369f3d0fa538ccfe4429df5f83c707cb60610e1f524185 
+
+https://click.emails-thinkedu.com/?qs=6c11c6f71180c6db043530b08a9d7f8600f5c4721bfc32ab02427557ab95b3bd1573e1e1f46c1d58ea80ca783d5479e60a10c396b8ac1e3375526e5399eee020 
+
+https://click.emails-thinkedu.com/?qs=6c11c6f71180c6db62cd43c7945cb5e292c708ebf754ca80ccb3b32cdd33e06d875702f2bf40bb43efe85c1ef9156fe44776a8eac0f93b24f148fabad9648820 
+
+https://click.emails-thinkedu.com/?qs=6c11c6f71180c6dbc05579703e8bd221e95250d20931e2be5876340583c373df9be0f5251611746d789233e5533d67fb73ba558c94420559582453ced355dfef 
+
+https://click.emails-thinkedu.com/?qs=6c11c6f71180c6db9066fa025e9348725548f680ea1cd4c12ccbb3e6767363cdfe3452ac1c487e9abceaf9772be59b01a22a1eb97eb3067533aaf2b1b514b8c0 
+
+https://click.emails-thinkedu.com/?qs=6c11c6f71180c6db9066fa025e9348725548f680ea1cd4c12ccbb3e6767363cdfe3452ac1c487e9abceaf9772be59b01a22a1eb97eb3067533aaf2b1b514b8c0 
+
+https://click.emails-thinkedu.com/?qs=6c11c6f71180c6dbb37d746ad7871bd0b9b596c654eed9d46ff629bb2a69bc35fba0e32474ddcb6a2cea0b3d6115da5c19626225bef99cf1f06ec5f976af99f6 
+
+https://click.emails-thinkedu.com/?qs=6c11c6f71180c6dbcddccae4ac00c4679b33b673b4f10af7b57b96a5e26662381cfc15273493f304b640a1ad669ec489501dc76672e1a72801175a5751d7b21c 
+
+https://click.emails-thinkedu.com/?qs=6c11c6f71180c6db9066fa025e9348725548f680ea1cd4c12ccbb3e6767363cdfe3452ac1c487e9abceaf9772be59b01a22a1eb97eb3067533aaf2b1b514b8c0 
+
+https://click.emails-thinkedu.com/?qs=6c11c6f71180c6db9066fa025e9348725548f680ea1cd4c12ccbb3e6767363cdfe3452ac1c487e9abceaf9772be59b01a22a1eb97eb3067533aaf2b1b514b8c0 
+
+https://click.emails-thinkedu.com/?qs=6c11c6f71180c6dbb37d746ad7871bd0b9b596c654eed9d46ff629bb2a69bc35fba0e32474ddcb6a2cea0b3d6115da5c19626225bef99cf1f06ec5f976af99f6 
+
+https://click.emails-thinkedu.com/?qs=6c11c6f71180c6db9066fa025e9348725548f680ea1cd4c12ccbb3e6767363cdfe3452ac1c487e9abceaf9772be59b01a22a1eb97eb3067533aaf2b1b514b8c0 
+
+https://click.emails-thinkedu.com/?qs=6c11c6f71180c6db9066fa025e9348725548f680ea1cd4c12ccbb3e6767363cdfe3452ac1c487e9abceaf9772be59b01a22a1eb97eb3067533aaf2b1b514b8c0 
+
+https://click.emails-thinkedu.com/?qs=6c11c6f71180c6db5c9782bcd94458591355e47c64ed58c6556168471cb530700a45d87cfab95dc04558cf1839c13ec351ef18f2b32bd856d359f2da814c459c 
+
+https://click.emails-thinkedu.com/?qs=6c11c6f71180c6dbab2e734444e9f84acb27ef7f73f01860e3cf66ccfd97348c4c86bd40bcfb65a5060ecc1abe53e3a2c83cb334a5a5cd5b611f820d759e002f 
+
+
+ ThinkEDU offers students, faculty and staff thousands of products at huge discounted pricing. Shop a wide variety of products including software, computers and accessories. Enjoy our low pricing, fast access to downloads and fast shipping. 
+
+
+ Copyright 2024 ThinkEDU, LLC. All rights reserved. Prices subject to change. Not responsible for typographical errors. Offers available to qualified customers only. 
+
+This email was sent by: ThinkEDU
+1001 E. Hebron Parkway, Suite 118-279 ​​​​​​​Carrollton, TX, 75010, US
+
+https://click.emails-thinkedu.com/profile_center.aspx?qs=5fa7d07c9354f95366e4cdc31758a37b079fe8efdc808f40b09bd0991791e68ddfac7a6f2f9259bbb4d631c3301d6a3a58c70b48d88d1385f1bc48f56e06c29257f74502b862fbed 
+Update Profile 
+
+https://click.emails-thinkedu.com/subscription_center.aspx?qs=5fa7d07c9354f953e99145ae60ec970c4740e7a98cc4ceb18ea81f994f410f073f34d95ba28cef15227d0d3e85b7381b77979f43633e48686c81bb2c3f638255111206557ea490d2 
+Manage Subscriptions 
+
+
+
+--zKP3EFbxnkRh=_?:
+Content-Type: text/html;
+	charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+<body><style type="text/css">
+div.preheader 
+{ display: none !important; } 
+</style>
+<div class="preheader" style="font-size: 1px; display: none !important;">Get Certified on Microsoft, Adobe, Autodesk, Avid, and more. School volume quotes available.</div>
+<table width="600" border="0" align="center">
+  <tbody>
+    <tr>
+      <td align="center"><a href="https://click.emails-thinkedu.com/?qs=6c11c6f71180c6db9066fa025e9348725548f680ea1cd4c12ccbb3e6767363cdfe3452ac1c487e9abceaf9772be59b01a22a1eb97eb3067533aaf2b1b514b8c0"><img src="https://thinkedu.com/cdn/shop/files/thinkEDU-logo_tag_2023.png" alt="ThinkEDU.com" width="185" height="76" border="0" /></a></td>
+    </tr>
+    <tr>
+      <td align="center"><p><font color="CC0000" size="6" face="Verdana, Arial, Helvetica, sans-serif"><strong>MacBooks, PC Laptops, iPads,</strong></font><strong><font color="CC0000" size="6" face="Verdana, Arial, Helvetica, sans-serif">SmartWatch, iPhone Gear.</font></strong><br>
+        <br>
+        <br>
+      </p></td>
+    </tr>
+    <tr>
+      <td align="center"><a href="https://click.emails-thinkedu.com/?qs=6c11c6f71180c6dbd819e2c1b1a24ab39b48dff5d7ec23e4a25742d65e3b70e7ff7911c11943a7ecc8c2147627b72c652ed2f16361ebb0a0353ce175c81d2e21"><img src="https://img.thinkedu.com/MBA_NEW_M1_749_600_SM.jpg" width="600" height="550" alt="MacBook Air 2020 Brand New $749" /></a><a href="https://click.emails-thinkedu.com/?qs=6c11c6f71180c6db5b0b80a73c13c8042a71a8de0cb4bfa72f7193619f158984af6bc832ab63cea4975ad10daf96eeb3797bf3305badc2d74cad979f35bd49a1"></a><a href="https://click.emails-thinkedu.com/?qs=6c11c6f71180c6db71ab9cd333be89292d10ddc0721e1c2ceeee932afe93a863108290a591326875f2c841e8127d2422219251cf378e6ec82250064e37e7e0d9"></a><a href="https://click.emails-thinkedu.com/?qs=6c11c6f71180c6db5df84ccb63b6eb9d79113e509624320b61b0c8ee2b3d0e71e60a9411292a486b029b058abe23c7d78abd3597f3dfe4b4ae93d33b9f0d0f41"></a></td>
+  
+    </tr>
+   <tr>
+      <td align="center"><a href="https://click.emails-thinkedu.com/?qs=6c11c6f71180c6db71ab9cd333be89292d10ddc0721e1c2ceeee932afe93a863108290a591326875f2c841e8127d2422219251cf378e6ec82250064e37e7e0d9"></a><a href="https://click.emails-thinkedu.com/?qs=6c11c6f71180c6db5df84ccb63b6eb9d79113e509624320b61b0c8ee2b3d0e71e60a9411292a486b029b058abe23c7d78abd3597f3dfe4b4ae93d33b9f0d0f41"><font color="000000" size="4" face=" Helvetica, sans-serif"><font color="000000" size="4" face=" Helvetica, sans-serif"><font color="000000" size="3" face="Verdana, Arial, Helvetica, sans-serif"><strong><font color="000000" size="4" face=" Helvetica, sans-serif"><font color="000000" size="4" face=" Helvetica, sans-serif"><font color="000000" size="4" face=" Helvetica, sans-serif"><font color="000000" size="3" face="Verdana, Arial, Helvetica, sans-serif"><strong><font color="000000" size="4" face=" Helvetica, sans-serif"><font color="000000" size="4" face=" Helvetica, sans-serif">
+<font color="000000" size="4" face=" Helvetica, sans-serif">
+<font color="000000" size="4" face=" Helvetica, sans-serif"><font color="000000" size="3" face="Verdana, Arial, Helvetica, sans-serif"><strong><a href="https://click.emails-thinkedu.com/?qs=6c11c6f71180c6db5df84ccb63b6eb9d79113e509624320b61b0c8ee2b3d0e71e60a9411292a486b029b058abe23c7d78abd3597f3dfe4b4ae93d33b9f0d0f41">Shop more MacBooks from $199</a></strong></font></font></font></font></font></strong></font></font></font><font color="000000" size="4" face=" Helvetica, sans-serif"><font color="000000" size="4" face=" Helvetica, sans-serif"><font color="000000" size="4" face=" Helvetica, sans-serif"><font color="000000" size="3" face="Verdana, Arial, Helvetica, sans-serif"><strong><br>
+        <br>
+      </a></td>
+  
+    </tr>
+  <br>
+   <tr>
+      <td align="center"><a href="https://click.emails-thinkedu.com/?qs=6c11c6f71180c6dbade81a712e104d1cc350ec7f33e88184dc4557df28e22387a60742e466ceb1a13b8bfc3a0d18078f97b8823621e657b37fc46f6284e0e659"><img src="https://img.thinkedu.com/Spacemouse_wireless_600xx.jpg" width="600" height="420" alt="3dconnexion Spacemouse Wireless mouse - $139" /></a><a href="https://click.emails-thinkedu.com/?qs=6c11c6f71180c6dbe177d3a4cd955916d5c64fc1fc2411422a51d57030b2c151efa7a69f7fe427e59f614a1fd3579f220c202db24ffdbfaaf9320901cf7d6aba"></a><a href="https://click.emails-thinkedu.com/?qs=6c11c6f71180c6db62cd43c7945cb5e292c708ebf754ca80ccb3b32cdd33e06d875702f2bf40bb43efe85c1ef9156fe44776a8eac0f93b24f148fabad9648820"></a><a href="https://click.emails-thinkedu.com/?qs=6c11c6f71180c6dbade81a712e104d1cc350ec7f33e88184dc4557df28e22387a60742e466ceb1a13b8bfc3a0d18078f97b8823621e657b37fc46f6284e0e659"></a>
+<a href="https://click.emails-thinkedu.com/?qs=6c11c6f71180c6db725af3a8feef688b6e64b397a1fdc440059cd1536e06b8929aba26d1586c51a67bcfb99e8c5a87d829649d77835921d4d33766ae2e609c7d"></a></td>
+    </tr>
+    <tr>
+      <td align="center"><font color="000000" size="4" face=" Helvetica, sans-serif"><font color="000000" size="4" face=" Helvetica, sans-serif"><font color="000000" size="3" face="Verdana, Arial, Helvetica, sans-serif"><strong><font color="000000" size="4" face=" Helvetica, sans-serif"><font color="000000" size="4" face=" Helvetica, sans-serif"><font color="000000" size="4" face=" Helvetica, sans-serif"><font color="000000" size="4" face=" Helvetica, sans-serif"><font color="000000" size="3" face="Verdana, Arial, Helvetica, sans-serif"><strong><a href="https://click.emails-thinkedu.com/?qs=6c11c6f71180c6dbcc09382b51063611c257a92d8bdf3765af1e22acfe515ab5cd36bc94b91d75037edaf67067aa9a981aa09349b5b68b00050cc8c5faf430c8">Shop all 3DConnexion Products</a></strong></font></font></font></font></font></strong></font></font></font><br>
+      <br></td>
+    </tr>
+    <tr>
+      <td align="center"><a href="https://click.emails-thinkedu.com/?qs=6c11c6f71180c6dba718aee62a0b6e7c4d09b9e321587d7afc6d27b0412b84a5c3486453a9c1a4787fba8f042796f7944ccb485062f159fd21edec29ae457cd6"><img src="https://img.thinkedu.com/14DQ3104DSREF_PUR_600.jpg" width="600" height="500" alt="HP Laptop with MS Office 365 - $199"/></a><a href="https://click.emails-thinkedu.com/?qs=6c11c6f71180c6dbd982d3809a7a1966eed9453412a0877456c6925ce52536c61adf20badbdabbf33eda83f707e959d06ece2f5b0b660b84f44b8781d452f079"></a><a href="https://click.emails-thinkedu.com/?qs=6c11c6f71180c6db5df84ccb63b6eb9d79113e509624320b61b0c8ee2b3d0e71e60a9411292a486b029b058abe23c7d78abd3597f3dfe4b4ae93d33b9f0d0f41"></a><a href="https://click.emails-thinkedu.com/?qs=6c11c6f71180c6db2f91a041e8a80e3be7d776cea867dc18655bfac671a4aa221fd78e6b18a9a231e70212e4d189a13dd5b8777d26a9a60449481f0420473725"></a>
+<a href="https://click.emails-thinkedu.com/?qs=6c11c6f71180c6db3820cca15bb2948793acbe0ef94b7646a3a63bf4660449164334978530df902d7dcba406215911fd9bae978cef24fafab13ebe6409384537"></a><br>
+      <br>
+      <br></td>
+    </tr>
+    <tr>
+      <td align="center"><a href="https://click.emails-thinkedu.com/?qs=6c11c6f71180c6db48544ba2987efdd500d856cefbbc8470ff26d0462bb2a7db8c3e3152a4df74b10ad66f29cf90877feb6a923a879dc3057e65cdb7eaaf0e5b"><img src="https://img.thinkedu.com/iPad_SALE_600_99_600.jpg" width="600" height="370" alt="Apple iPads from $199. Wide Selection."/></a><a href="https://click.emails-thinkedu.com/?qs=6c11c6f71180c6dbd982d3809a7a1966eed9453412a0877456c6925ce52536c61adf20badbdabbf33eda83f707e959d06ece2f5b0b660b84f44b8781d452f079"></a><a href="https://click.emails-thinkedu.com/?qs=6c11c6f71180c6db5df84ccb63b6eb9d79113e509624320b61b0c8ee2b3d0e71e60a9411292a486b029b058abe23c7d78abd3597f3dfe4b4ae93d33b9f0d0f41"></a><a href="https://click.emails-thinkedu.com/?qs=6c11c6f71180c6db2f91a041e8a80e3be7d776cea867dc18655bfac671a4aa221fd78e6b18a9a231e70212e4d189a13dd5b8777d26a9a60449481f0420473725"></a>
+<a href="https://click.emails-thinkedu.com/?qs=6c11c6f71180c6db3820cca15bb2948793acbe0ef94b7646a3a63bf4660449164334978530df902d7dcba406215911fd9bae978cef24fafab13ebe6409384537"></a></td>
+    </tr>
+   <tr>
+      <td align="center"><br>
+      <br></td>
+    </tr>
+    <tr>
+      <td align="center"><a href="https://click.emails-thinkedu.com/?qs=6c11c6f71180c6dbcddccae4ac00c4679b33b673b4f10af7b57b96a5e26662381cfc15273493f304b640a1ad669ec489501dc76672e1a72801175a5751d7b21c"><img src="https://img.thinkedu.com/Get-Certified-Banner_600.jpg" width="600" height="100" alt="Get Certified" /></a><a href="https://click.emails-thinkedu.com/?qs=6c11c6f71180c6dbe3f27a392084fed0ecb4c9515c466dfc9924e485dd8f3dcbbc212bd89b06cdc56a25f81c346ca65ab0ff7fd640e4478e6db0babb1ee6da3f"></a><a href="https://click.emails-thinkedu.com/?qs=6c11c6f71180c6db5cde3bdbef5c90883f78dad14704d699c689a0eaf529b7b3e0804c6cc6dd98ba8c2fcd6ec082e5843339195240a0d2b72d26b759066b0f09"></a><a href="https://click.emails-thinkedu.com/?qs=6c11c6f71180c6dbe177d3a4cd955916d5c64fc1fc2411422a51d57030b2c151efa7a69f7fe427e59f614a1fd3579f220c202db24ffdbfaaf9320901cf7d6aba"></a>
+<a href="https://click.emails-thinkedu.com/?qs=6c11c6f71180c6db48544ba2987efdd500d856cefbbc8470ff26d0462bb2a7db8c3e3152a4df74b10ad66f29cf90877feb6a923a879dc3057e65cdb7eaaf0e5b"></a><a href="https://click.emails-thinkedu.com/?qs=6c11c6f71180c6dba31849c8c10ed27e2c2669e8573f44cefa603bd549750951d687a475651818e21c9d8fefc2606f1634592215977d33e81e596369effdfb61"></a><a href="https://click.emails-thinkedu.com/?qs=6c11c6f71180c6db9066fa025e9348725548f680ea1cd4c12ccbb3e6767363cdfe3452ac1c487e9abceaf9772be59b01a22a1eb97eb3067533aaf2b1b514b8c0"></a><a href="https://click.emails-thinkedu.com/?qs=6c11c6f71180c6db3820cca15bb2948793acbe0ef94b7646a3a63bf4660449164334978530df902d7dcba406215911fd9bae978cef24fafab13ebe6409384537"></a></td>
+    </tr>
+    <tr>
+      <td align="center"><a href="https://click.emails-thinkedu.com/?qs=6c11c6f71180c6dbb17de58681bc5ad699c864750d3fdaacfd7fa042750f818920ba22d13842a3b9fb6a82c1e3b153fa50139e9d68a036f7782cdac37a7a373a"><br>
+        <br>
+      </a></td>
+    </tr>
+    <tr>
+      <td align="center"><a href="https://click.emails-thinkedu.com/?qs=6c11c6f71180c6dbd38fcc1a712fdf27fd80877a2c99743cbf1eb268b2635e51e28405e34f3647e21f9c9fda93290f9724e05c0b36823b78ada673802d18c98b"><img src="https://img.thinkedu.com/Supersonic_Watch_SC175SWT-X_600.jpg" width="600" height="500" alt="SmartWatch - $69.95"/></a><a href="https://click.emails-thinkedu.com/?qs=6c11c6f71180c6db3119b51f063c795840c38deebedfd76dd18b6a34906e38d4a78d9511243d71099d250703af9044616b99d380ff96b17c1a6967749280cd66"></a><a href="https://click.emails-thinkedu.com/?qs=6c11c6f71180c6db9066fa025e9348725548f680ea1cd4c12ccbb3e6767363cdfe3452ac1c487e9abceaf9772be59b01a22a1eb97eb3067533aaf2b1b514b8c0"></a><a href="https://click.emails-thinkedu.com/?qs=6c11c6f71180c6db31cfea9158c611c62de8746b435c47b073a2f3eea827ec4ecdad50b23948c1e143a999fae73658908a5f8e577aa0f2cd14e34669d9cd5158"></a></td>
+    </tr>
+    <tr>
+      <td align="center"><a href="https://click.emails-thinkedu.com/?qs=6c11c6f71180c6db449c8a9b14caa5082273cc0de95d6942e9b2b041470f93546f9a5ca5fe7ca86451e4c860a3629974f6b29f6e196b233fe7dddfd6e5b6476c"></a><a href="https://click.emails-thinkedu.com/?qs=6c11c6f71180c6dbe1bba600e8305481e457fb922fa790a586435f25874ac307e98fc9159b3704c59a4ab6968eb205813a07a447b38d6291abca5a53426b4548"><br>
+      <br>
+      </a></td>
+    </tr>
+    
+    
+    <tr>
+      <td align="center"><a href="https://click.emails-thinkedu.com/?qs=6c11c6f71180c6db85ea634d9835479687a9accc34825b8c31d75063016a4e1134ed4091c4ae86e5d989ee2be4df17efd4a5b80ecafffc209bcf995d7782f62d"><img src="https://img.thinkedu.com/Earbuds_Wireless_600.jpg" width="600" height="516" alt="Wireless Sport EarBuds"  /></a><a href="https://click.emails-thinkedu.com/?qs=6c11c6f71180c6dbf0aef3eb797825275b0943f0cace2a3b7d152e31524f1d52e12a6a61829d3bc51a369f3d0fa538ccfe4429df5f83c707cb60610e1f524185"></a><a href="https://click.emails-thinkedu.com/?qs=6c11c6f71180c6dbcddccae4ac00c4679b33b673b4f10af7b57b96a5e26662381cfc15273493f304b640a1ad669ec489501dc76672e1a72801175a5751d7b21c"></a><a href="https://click.emails-thinkedu.com/?qs=6c11c6f71180c6dbc05579703e8bd221e95250d20931e2be5876340583c373df9be0f5251611746d789233e5533d67fb73ba558c94420559582453ced355dfef"></a>
+<a href="https://click.emails-thinkedu.com/?qs=6c11c6f71180c6db9066fa025e9348725548f680ea1cd4c12ccbb3e6767363cdfe3452ac1c487e9abceaf9772be59b01a22a1eb97eb3067533aaf2b1b514b8c0"></a></td>
+  <td align="center"><a href="https://click.emails-thinkedu.com/?qs=6c11c6f71180c6db9066fa025e9348725548f680ea1cd4c12ccbb3e6767363cdfe3452ac1c487e9abceaf9772be59b01a22a1eb97eb3067533aaf2b1b514b8c0"></a></td>
+    </tr>
+  <tr>
+      <td align="center"><a href="https://click.emails-thinkedu.com/?qs=6c11c6f71180c6dbcc09382b51063611c257a92d8bdf3765af1e22acfe515ab5cd36bc94b91d75037edaf67067aa9a981aa09349b5b68b00050cc8c5faf430c8"><br>
+      <br>
+      </a><a href="https://click.emails-thinkedu.com/?qs=6c11c6f71180c6db9066fa025e9348725548f680ea1cd4c12ccbb3e6767363cdfe3452ac1c487e9abceaf9772be59b01a22a1eb97eb3067533aaf2b1b514b8c0"></a></td>
+  <td align="center"><a href="https://click.emails-thinkedu.com/?qs=6c11c6f71180c6db9066fa025e9348725548f680ea1cd4c12ccbb3e6767363cdfe3452ac1c487e9abceaf9772be59b01a22a1eb97eb3067533aaf2b1b514b8c0"></a></td>
+    
+  <tr>
+      <td align="center"><a href="https://click.emails-thinkedu.com/?qs=6c11c6f71180c6dbf0aef3eb797825275b0943f0cace2a3b7d152e31524f1d52e12a6a61829d3bc51a369f3d0fa538ccfe4429df5f83c707cb60610e1f524185"><img src="https://img.thinkedu.com/compact-wireless-charger_new.jpg" width="600" height="600" alt="iPhone Compact Charger - $29" /></a><a href="https://click.emails-thinkedu.com/?qs=6c11c6f71180c6db043530b08a9d7f8600f5c4721bfc32ab02427557ab95b3bd1573e1e1f46c1d58ea80ca783d5479e60a10c396b8ac1e3375526e5399eee020"></a><a href="https://click.emails-thinkedu.com/?qs=6c11c6f71180c6db62cd43c7945cb5e292c708ebf754ca80ccb3b32cdd33e06d875702f2bf40bb43efe85c1ef9156fe44776a8eac0f93b24f148fabad9648820"></a><br>
+        <br>
+        <a href="https://click.emails-thinkedu.com/?qs=6c11c6f71180c6dbc05579703e8bd221e95250d20931e2be5876340583c373df9be0f5251611746d789233e5533d67fb73ba558c94420559582453ced355dfef"><br>
+      </a><a href="https://click.emails-thinkedu.com/?qs=6c11c6f71180c6db9066fa025e9348725548f680ea1cd4c12ccbb3e6767363cdfe3452ac1c487e9abceaf9772be59b01a22a1eb97eb3067533aaf2b1b514b8c0"></a></td>
+  <td align="center"><a href="https://click.emails-thinkedu.com/?qs=6c11c6f71180c6db9066fa025e9348725548f680ea1cd4c12ccbb3e6767363cdfe3452ac1c487e9abceaf9772be59b01a22a1eb97eb3067533aaf2b1b514b8c0"></a></td>
+    </tr>
+    </tr>
+    <tr>
+      <td align="center"><a href="https://click.emails-thinkedu.com/?qs=6c11c6f71180c6dbb37d746ad7871bd0b9b596c654eed9d46ff629bb2a69bc35fba0e32474ddcb6a2cea0b3d6115da5c19626225bef99cf1f06ec5f976af99f6"><img src="https://img.thinkedu.com/bulk_600.jpg" width="600" height="100" alt="Bulk Quote for Schools" /></a><a href="https://click.emails-thinkedu.com/?qs=6c11c6f71180c6dbcddccae4ac00c4679b33b673b4f10af7b57b96a5e26662381cfc15273493f304b640a1ad669ec489501dc76672e1a72801175a5751d7b21c"><br>
+        <br>
+      </a><a href="https://click.emails-thinkedu.com/?qs=6c11c6f71180c6db9066fa025e9348725548f680ea1cd4c12ccbb3e6767363cdfe3452ac1c487e9abceaf9772be59b01a22a1eb97eb3067533aaf2b1b514b8c0"></a></td>
+  <td align="center"><a href="https://click.emails-thinkedu.com/?qs=6c11c6f71180c6db9066fa025e9348725548f680ea1cd4c12ccbb3e6767363cdfe3452ac1c487e9abceaf9772be59b01a22a1eb97eb3067533aaf2b1b514b8c0"></a></td>
+    </tr>
+     <tr>
+      <td align="center"><a href="https://click.emails-thinkedu.com/?qs=6c11c6f71180c6dbb37d746ad7871bd0b9b596c654eed9d46ff629bb2a69bc35fba0e32474ddcb6a2cea0b3d6115da5c19626225bef99cf1f06ec5f976af99f6"><br>
+        <br>
+      <br>
+        <br>
+      </a><a href="https://click.emails-thinkedu.com/?qs=6c11c6f71180c6db9066fa025e9348725548f680ea1cd4c12ccbb3e6767363cdfe3452ac1c487e9abceaf9772be59b01a22a1eb97eb3067533aaf2b1b514b8c0"></a></td>
+  <td align="center"><a href="https://click.emails-thinkedu.com/?qs=6c11c6f71180c6db9066fa025e9348725548f680ea1cd4c12ccbb3e6767363cdfe3452ac1c487e9abceaf9772be59b01a22a1eb97eb3067533aaf2b1b514b8c0"></a></td>
+    </tr>
+    <tr>
+      <td align="center"><a href="https://click.emails-thinkedu.com/?qs=6c11c6f71180c6db5c9782bcd94458591355e47c64ed58c6556168471cb530700a45d87cfab95dc04558cf1839c13ec351ef18f2b32bd856d359f2da814c459c"></a><a href="https://click.emails-thinkedu.com/?qs=6c11c6f71180c6dbab2e734444e9f84acb27ef7f73f01860e3cf66ccfd97348c4c86bd40bcfb65a5060ecc1abe53e3a2c83cb334a5a5cd5b611f820d759e002f"></a></td>
+    </tr>
+    
+      <td align="center"><p><font size="1" color="#858383" face="Verdana, Helvetica, Arial"><br>
+        ThinkEDU offers students, faculty and staff thousands of products at huge discounted pricing. Shop a wide variety of products including software, computers and accessories. Enjoy our low pricing, fast access to downloads and fast shipping. <br>
+        <br>
+        <br />
+      Copyright 2024 ThinkEDU, LLC. All rights reserved. Prices subject to change. Not responsible for typographical errors. Offers available to qualified customers only. </font><br>
+<br>
+<br>This email was sent by: <b>ThinkEDU</b><br>1001 E. Hebron Parkway, Suite 118-279 ​​​​​​​Carrollton, TX, 75010, US<br><br>
+</td></tr></table><br><a href="https://click.emails-thinkedu.com/profile_center.aspx?qs=5fa7d07c9354f95366e4cdc31758a37b079fe8efdc808f40b09bd0991791e68ddfac7a6f2f9259bbb4d631c3301d6a3a58c70b48d88d1385c31897822b39600e1ef711ca101290d5" >Update Profile</a><br><a href="https://click.emails-thinkedu.com/subscription_center.aspx?qs=5fa7d07c9354f953e99145ae60ec970c4740e7a98cc4ceb18ea81f994f410f073f34d95ba28cef15227d0d3e85b7381b77979f43633e486890b1f4a716c3384bbb1d54b473ae4d7a" >Manage Subscriptions</a><br>
+      <br>
+      
+      </p><p><br>
+      </p>
+    
+  </td>
+</tr> 
+</tbody></table></html></body>
+
+--zKP3EFbxnkRh=_?:--
+

@@ -1,0 +1,1978 @@
+Delivered-To: thepixelkidgamer@gmail.com
+Received: by 2002:a05:6a10:e145:b0:5e1:1c23:8f90 with SMTP id b5csp926509pxw;
+        Fri, 28 Feb 2025 05:13:00 -0800 (PST)
+X-Google-Smtp-Source: AGHT+IGzzvEW7nrpR3vmbARrcj5I+CJqIcVq0yggOCDWE0nYQ75Un9mFhtL26qNg7tgkoxoXGAJy
+X-Received: by 2002:ac8:5710:0:b0:471:fadb:9d41 with SMTP id d75a77b69052e-473dbb003aamr121115911cf.17.1740748380532;
+        Fri, 28 Feb 2025 05:13:00 -0800 (PST)
+ARC-Seal: i=1; a=rsa-sha256; t=1740748380; cv=none;
+        d=google.com; s=arc-20240605;
+        b=Jv5cFtBzXxJtnTwsA867WaCJqrAoy2LfgPcX8ZEsJB+ZFSldQrn+crIyHbnn/MSH98
+         gLxurkuUOEC0k9vTEYzVXPb0eUtL7fH5GRUy32MwmcdAf0nhdK7nuzKGZLxbAMRm2MIs
+         YbSHkp2aPBJYTQFy2/OZHV0DLpRC39BXtjHFfz1Wk06syRLpkOAlQyko0mdNujA9ED6N
+         9derlL72Mjn/XyJTJspts7SD6lNzX8E09A9gh+R5mMwvAHhFeKLCdrUgMJ5Yn/5a0Jc/
+         mBSoNU7AEU1XYPqwUerq0IHpiM/udXaclPdpf0oBYsf58PbtkHNHDBAJ5sXkcEI7+9xw
+         useg==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20240605;
+        h=feedback-id:list-unsubscribe-post:precedence:mime-version:subject
+         :message-id:to:reply-to:from:date:list-unsubscribe:dkim-signature
+         :dkim-signature;
+        bh=DW/7wvm/iyNt8qSZTRbklDqN8g9WjzoHHQgKV66m8Y8=;
+        fh=Fup0AneFsVJgS1FxtA9hyVWZZ/E2tP6fn5o9klp1FnA=;
+        b=lVtzQgPYeh9rG8MN6GNfQOxOq6kmwu/WpNWRxGcw+AUgzgyhmiZfQxW3KlPjjNnPFJ
+         imZowyximHDrArNozKVzmrv0JxvsksmQJJwBD3w/il9Lz9oTtRBSVd4x+4kxyZkq1K/s
+         fBPWtCq4J4j1wqTRg/BG+KMdvQEjU/XYYodwgpkwHb1LPXwYBJwX4GTdBNHb8rzWe1Er
+         ndQm8UJod7KteZ2+S/UNtqlKk7HiFj0tYxAoFYBklmEaPMKGv8GaxWBFVCIEMPnCM4L2
+         OEgxwM3EVOSP2EAl/DAAJyFmCPhVQts699jxFIoFeZ2oVaZ2BHNPrXNV2YGF+1Q6hZGS
+         hD3g==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@bf56x.hubspotemail.net header.s=hs1 header.b=KkuBZWZm;
+       dkim=pass header.i=@icivics.org header.s=hs1-22671925 header.b="xL/GdFbh";
+       spf=pass (google.com: domain of 1axbqpgsg7v9ypc0h7u0687lssh44y70jcjwsx@bf56x.hubspotemail.net designates 143.244.94.39 as permitted sender) smtp.mailfrom=1axbqpgsg7v9ypc0h7u0687lssh44y70jcjwsx@bf56x.hubspotemail.net;
+       dmarc=pass (p=NONE sp=NONE dis=NONE) header.from=icivics.org
+Return-Path: <1axbqpgsg7v9ypc0h7u0687lssh44y70jcjwsx@bf56x.hubspotemail.net>
+Received: from bd77g6h.bf56x.hubspotemail.net (bd77g6h.bf56x.hubspotemail.net. [143.244.94.39])
+        by mx.google.com with ESMTPS id d75a77b69052e-47472439e59si30955181cf.581.2025.02.28.05.13.00
+        for <thepixelkidgamer@gmail.com>
+        (version=TLS1_2 cipher=ECDHE-ECDSA-AES128-GCM-SHA256 bits=128/128);
+        Fri, 28 Feb 2025 05:13:00 -0800 (PST)
+Received-SPF: pass (google.com: domain of 1axbqpgsg7v9ypc0h7u0687lssh44y70jcjwsx@bf56x.hubspotemail.net designates 143.244.94.39 as permitted sender) client-ip=143.244.94.39;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@bf56x.hubspotemail.net header.s=hs1 header.b=KkuBZWZm;
+       dkim=pass header.i=@icivics.org header.s=hs1-22671925 header.b="xL/GdFbh";
+       spf=pass (google.com: domain of 1axbqpgsg7v9ypc0h7u0687lssh44y70jcjwsx@bf56x.hubspotemail.net designates 143.244.94.39 as permitted sender) smtp.mailfrom=1axbqpgsg7v9ypc0h7u0687lssh44y70jcjwsx@bf56x.hubspotemail.net;
+       dmarc=pass (p=NONE sp=NONE dis=NONE) header.from=icivics.org
+Received: by 172.16.4.60 with SMTP id a0cgfhxxtp4xcizu9yegj1hspdwn1y9oguprmyy7mpz;
+        Fri, 28 Feb 2025 13:12:57 GMT
+DKIM-Signature: v=1; s=hs1; d=bf56x.hubspotemail.net; 
+        i=@bf56x.hubspotemail.net; 
+        h=sender:from:from:reply-to:to:to:cc:cc:subject:subject:list-unsubscribe:form-sub:feedback-id:list-unsubscribe-post; 
+        a=rsa-sha256; c=relaxed/relaxed; 
+        bh=DW/7wvm/iyNt8qSZTRbklDqN8g9WjzoHHQgKV66m8Y8=; 
+        b=KkuBZWZmeMYsTkIzxJHAaFmDQo4ETIvRhB6xxV/CVNDCnkA0bAAb9XTpeN/Q/R
+         AtRrsZ1dbWN8h2/cyCkNwjN8scVltemKYdFMhzGQGRd5HLnN2OeADdWkFUZNeIK
+         6lhhqoNR50mErtuAeqjEfyn3moOyypVVcc7J4+OJHxU7OVWxyqAxlx9hrdxCCBK
+         EBXPSz4FSEW8pIv30pugAVzP7tkVhExr+v/txtEBKBejIAuplrvtKMs9eaUD4g2
+         bLF+fXIASQo/eA3mlp2XWnaq6iKkUJgflNeDZIzbKA5JpkMBZD/LZgC9lyjEQZp
+         oEszgNgOoGi3Q6lMO4ikv1vnqznA==; q=dns/txt; t=1740748376; 
+        x=1741011176;
+DKIM-Signature: v=1; s=hs1-22671925; d=icivics.org; 
+        i=@icivics.org; 
+        h=sender:from:from:reply-to:to:to:cc:cc:subject:subject:list-unsubscribe:form-sub:feedback-id:list-unsubscribe-post; 
+        a=rsa-sha256; c=relaxed/relaxed; 
+        bh=DW/7wvm/iyNt8qSZTRbklDqN8g9WjzoHHQgKV66m8Y8=; 
+        b=xL/GdFbhqDeByMiT/Bmku4m5MKlctL8g5NP3BaMpnWYE65SuIgF9qiXw6f7Fps
+         N74wPYtEp+5hG6bMb4n4KHDfka3FqughopoUG19L5Mn5dtPBZ1vz8K+JZlHfAuA
+         TODnWBg6QgAkkexv8ubWj7qBImF3D6kXbvGoL8QXvo9OqQHuCrH6XJlbdPD4ftZ
+         bF59m0jU3B9q5nfxYceB5daVSCGXwfsj1V470ksLv4oyjMC73mSAXNUPa8omN7+
+         gHEjIkCzUGaANTTNTyHJz+XFbR7YwRZd3dtFUjbwM6BKLRrohiOhjfP5+qGcxV4
+         vyv9dkGjswGah6l0cWPOSUDkTVEQ==; q=dns/txt; t=1740748376; 
+        x=1741011176;
+Return-Path: <1axbqpgsg7v9ypc0h7u0687lssh44y70jcjwsx@bf56x.hubspotemail.net>
+X-HS-Cid: 1axficr79byk5z942j6ooba3p510tlfmb3ebip
+List-Unsubscribe: <mailto:1axcmwmifeiovr2htnl6jwd79ntb4vnr4b8tsh@bf56x.hubspotemail.net?subject=unsubscribe>, <https://mail.icivics.org/hs/subscription-preferences/v2/unsubscribe-all?data=W2nXS-N30h-FLW21jGMc1Vv-LGW1ZszkG2nQcmqW49kJKk2YylwMW2sMHFN3ZCf9JW30z8QZ4hpFk5W3ZWpGf1_kKh8W3jvWmJ2vPd10W4cSLkQ2Kn8P-W1Qd3Qc1Zp8f0W36w0yk2t6H78W2nDGpr3bdYlhW1Sr6vB30csCcW1W-2Wd2-FxLdW2WN9_f2MCp99W49TL7Q2sPmMPW1_8Xd-3gsXxbW2WzjSm47kr3VW41BNlV2HDj3_W34G90s1N60kVW2HTyYH3DZzwqW2MF1cy49vQVtW255mGC2nX45CW1YZ6Tv47nMZ3W3z0nMS4fLfyvW41WRmg47Ct6ZW4fKVL33dB080W45C_B-4th_blW3ZGzKD3JW-DnW2sxJlk45qBpfW2MnLg83P4FfCW3NSJJR2WHyZ0W4clL0Y3P0Tv_W3SDg862WP2JLW43nj293BM1D8W3btNtr4ry-nXW1BN8yc2t7yPBW1XvV082-pF-9W3b4-Jv2s-0gDW4m72sw1Z6H_hW3by4Wk2vHQq4W1QzlFW3_-s7xW2-qXgy2YHkbXW4mpgbn2z_2rbW43s4Tq1VcD-jW49NSdR2s_d7lW49zbjv1NsKhc0>
+Date: Fri, 28 Feb 2025 08:12:57 -0500
+From: iCivics <email@icivics.org>
+Reply-To: email@icivics.org
+To: thepixelkidgamer@gmail.com
+Message-ID: <1740748372752.467fcd5c-0545-40d9-9768-9df3abcc138f@bf56x.hubspotemail.net>
+Subject: Civic Learning Week Events You Don't Want to Miss
+MIME-Version: 1.0
+Content-Type: multipart/alternative; 
+	boundary="----=_Part_3353845_319637020.1740748376868"
+Precedence: bulk
+X-Report-Abuse-To: abuse@hubspot.com (see
+ https://policy.hubspot.com/abuse-complaints)
+List-Unsubscribe-Post: List-Unsubscribe=One-Click
+Feedback-ID: aenr71z:aif19pn8:aidf:HubSpot
+
+------=_Part_3353845_319637020.1740748376868
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+
+Join us for Civic Learning Week.
+
+View in browser (https://mail.icivics.org/e3t/Ctc/W4+113/d2G-0t04/VVWsxp3mz=
+sNvW7ZkB5c8WPgq7W5d86_w5sBkyXMBB8Tl5m_5PW6N1X8z6lZ3lHN35DM1HW3GhtW3H1MP51p7=
+vyyW23-bdt4TrzQVW3vXmP06xm7BPW6qLnk18JL724W343rHf3Bbv0-W7NVhPt4kSFcFW26p4sX=
+9dyk63W270zPj8XPhfmW1Dy5Tm2pPmC3W9gZ7BY4pM9hzN6Vnq-wcJXv8W8lx_Gx8C9l1NW36Z2=
+ZW4sLwdGVlTsSt9gyNlbW6p562z17kcSWW8bS1-3459_nQW4bs1y_8fyK-JW2LJvyz6DCS_qW5y=
+3BbS6whxMHW6Rr-bm1DfxW7W7TWfwc7mpclyW3whPgN1kfkXmW5V_cwG42tWJ2W2xW4z75bKlZl=
+W3N81595pD2gRW1MBp8g2pvw1gW1WWkSf7-p22LW3dyMkY28TdVYW8bx53287bZVlW88ggQX44-=
+F3SW1WzvQ46ZGXxvN3M1fLBFLq4_W2yx8bw77c1WpW2X1FCW5JflM6W4LC15b4G8-C3W9djxC86=
+5kTwsN7dS9j9Fr9pCf6YTMNb04 )
+
+iCivics-logo-banner-orange-white (https://mail.icivics.org/e3t/Ctc/W4+113/d=
+2G-0t04/VVWsxp3mzsNvW7ZkB5c8WPgq7W5d86_w5sBkyXMBB8T23prCCW69sMD-6lZ3nTW20F7=
+bK5MDT0KW7zHTy53Rm-kLW6XgF3z2_cDcbW7D8p_C6cXXtvW54LcT_2Ntw4SW1l09kr43xMRsW2=
+yDLp56g9wdyW8SHDLw7lvjrcW3MNRxJ7CS5nfW4y3Mww48p5qnW3ST6V033kQtPW8jKgfH1cgP7=
+WW3g4V0X56-YwkVNCXr_9fv0f9W72Yr632JzHcrN5vnRTRwVFBNW9bggL41KRFypW3p0pwV5p4X=
+86W1-wVm82cPWq7W3yLrYh1VPZTqdT8Xyz04 )
+
+Celebrate Civic Learning Week
+
+March 10=E2=80=9314
+
+Educators, get ready for a full week spotlighting civic learning! Civic Lea=
+rning Week (https://mail.icivics.org/e3t/Ctc/W4+113/d2G-0t04/VVWsxp3mzsNvW7=
+ZkB5c8WPgq7W5d86_w5sBkyXMBB8Tl3prCCW6N1vHY6lZ3m-W6wGYLK3m_qy_V50K6f20c2cXW2=
+4fbwN4lklPpW7gLhBq7FqsysW7jsNHX6s2450W8kwDJz8CK4rnW2FV7Ls3jJCvDW7YmNm12FyJ4=
+zN93FynVxJrLYW6_vbX37W6HFHW2gHw2Y8YXFRMW6RNgQt2F8lWpW5DZhwq3h2j6qW3bTNlG7zt=
+HPYW1K_Yyn2w6_mxW4W6J3b4Vwp0YW7nhP_k8Qhgd_W6zYxhK2232LtW1qHGnt3dCNX3W6sTlH_=
+3KB1YkW9hFl9Y1C6x3BW2hXzLp8-Wv8hdRyBLY04 ) highlights civic education=E2=80=
+=99s important role in sustaining and strengthening constitutional democrac=
+y in the United States.
+
+Throughout the week, there are unique opportunities designed for educators =
+like you, including civic learning with classroom activities across the nat=
+ion, conversations with national leaders, statewide celebrations, and youth=
+-led engagements.
+
+CLW2025GeneralPromoIG1080x10801_0 (https://mail.icivics.org/e3t/Ctc/W4+113/=
+d2G-0t04/VVWsxp3mzsNvW7ZkB5c8WPgq7W5d86_w5sBkyXMBB8Tl3prCCW6N1vHY6lZ3m-W6wG=
+YLK3m_qy_V50K6f20c2cXW24fbwN4lklPpW7gLhBq7FqsysW7jsNHX6s2450W8kwDJz8CK4rnW2=
+FV7Ls3jJCvDW7YmNm12FyJ4zN93FynVxJrLYW6_vbX37W6HFHW2gHw2Y8YXFRMW6RNgQt2F8lWp=
+W5DZhwq3h2j6qW3bTNlG7ztHPYW1K_Yyn2w6_mxW4W6J3b4Vwp0YW7nhP_k8Qhgd_W6zYxhK223=
+2LtW1qHGnt3dCNX3W6sTlH_3KB1YkW9hFl9Y1C6x3BW2hXzLp8-Wv8hdRyBLY04 )
+
+We hope you'll join us for these exciting events:
+
+The American Revolution and Civic Learning: A Conversation with Filmmaker K=
+en Burns, PBS LearningMedia, and iCivics
+
+Wednesday, March 12
+
+Join award-winning filmmakers Ken Burns and Sarah Botstein on March 12 at 7=
+:00 p.m. ET for a special conversation on the upcoming documentary series, =
+THE AMERICAN REVOLUTION. Burns and Botstein will discuss with teachers how =
+film and video can bring fresh insight to our founding story and how civic =
+learning can come alive for students in the classroom. Register today!
+
+TARLogo_Tall_Black+Red (https://mail.icivics.org/e3t/Ctc/W4+113/d2G-0t04/VV=
+Wsxp3mzsNvW7ZkB5c8WPgq7W5d86_w5sBkyXMBB8TF3prCCW7lCdLW6lZ3nkW183BlN1qmzvNW7=
+54Kfz6z3tDMVz3Xtx3_GFC3W1ZyYks41Lw_gW8HzDfH6bNb-VW8XgzPw9f6l2BW3jVd_Q421ddv=
+N5lvHCnMl336W8_Kpky433_34W8TXz0_1SDKYjMtX7j7bfRCcW4FBtyh3PVH7tW14-66y4vBvgB=
+W5gFF-h7TZ_q5W7bg5rC41JxFlVjWB7s5rXSg8W8GWC5_26NZVFW7jW2H86tVHGKW6-H4Wb7GXZ=
+ZjW5tJQ4w60RDfXW1k9JVN3qwG8NN8R6Qxm3mxSyW751knd2N59spW73fBKV9dmCF6f5dR4YH04=
+ )
+
+Register
+(https://mail.icivics.org/e3t/Ctc/W4+113/d2G-0t04/VVWsxp3mzsNvW7ZkB5c8WPgq7=
+W5d86_w5sBkyXMBB8TF3prCCW7lCdLW6lZ3nkW183BlN1qmzvNW754Kfz6z3tDMVz3Xtx3_GFC3=
+W1ZyYks41Lw_gW8HzDfH6bNb-VW8XgzPw9f6l2BW3jVd_Q421ddvN5lvHCnMl336W8_Kpky433_=
+34W8TXz0_1SDKYjMtX7j7bfRCcW4FBtyh3PVH7tW14-66y4vBvgBW5gFF-h7TZ_q5W7bg5rC41J=
+xFlVjWB7s5rXSg8W8GWC5_26NZVFW7jW2H86tVHGKW6-H4Wb7GXZZjW5tJQ4w60RDfXW1k9JVN3=
+qwG8NN8R6Qxm3mxSyW751knd2N59spW73fBKV9dmCF6f5dR4YH04 )
+
+Featured Conversation with Sonia Sotomayor, Associate Justice, Supreme Cour=
+t of the United States
+
+Friday, March 14
+
+Students will join Justice Sotomayor in a discussion about civic education =
+on Friday, March 14, at 1:00 p.m. ET.
+
+Official Sotomayor (1) (https://mail.icivics.org/e3t/Ctc/W4+113/d2G-0t04/VV=
+Wsxp3mzsNvW7ZkB5c8WPgq7W5d86_w5sBkyXMBB8Vd3prCCW8wLKSR6lZ3mJW74sHQB5-cvzFN1=
+Hypky8-CHHVSLSVd1WrbwXN8Ps9xQCN4yMW12qNhr2PFjYrW1Y1n9P5BW4QTW8rkjXM4mDJD6W4=
+B4jsj3gTQhxW3Yvs93998xd7N25h7TZ6B3XBW1dqmzZ1zYQZPW2TnntN5BW1MdW6JJR3Y1B_FsZ=
+W7F78J79dQF-HV4mNHJ5sVTbLW1K1bvs5MQp1wW2ylkgN1gR94MW9gCX6M7mlPCxW50DfwZ7T3c=
+MTW7dgLMt14b5DmVbGRlN6nG9W8W1TPbTk13mqx7W8Dc_Zw3SP7vPW2Md1746MvPbgW1xpj_Y40=
+8xHGW4rFyrL55L5ntVMsj_T81lnpXW7BGn0z96wRCqf12l4WC04 )
+
+Register
+(https://mail.icivics.org/e3t/Ctc/W4+113/d2G-0t04/VVWsxp3mzsNvW7ZkB5c8WPgq7=
+W5d86_w5sBkyXMBB8Vd3prCCW8wLKSR6lZ3mJW74sHQB5-cvzFN1Hypky8-CHHVSLSVd1WrbwXN=
+8Ps9xQCN4yMW12qNhr2PFjYrW1Y1n9P5BW4QTW8rkjXM4mDJD6W4B4jsj3gTQhxW3Yvs93998xd=
+7N25h7TZ6B3XBW1dqmzZ1zYQZPW2TnntN5BW1MdW6JJR3Y1B_FsZW7F78J79dQF-HV4mNHJ5sVT=
+bLW1K1bvs5MQp1wW2ylkgN1gR94MW9gCX6M7mlPCxW50DfwZ7T3cMTW7dgLMt14b5DmVbGRlN6n=
+G9W8W1TPbTk13mqx7W8Dc_Zw3SP7vPW2Md1746MvPbgW1xpj_Y408xHGW4rFyrL55L5ntVMsj_T=
+81lnpXW7BGn0z96wRCqf12l4WC04 )
+
+National Forum: Civic Learning: Many Voices, One Nation
+
+Thursday, March 13 | Hoover Institution, Stanford, CA and livestreamed
+
+Join us in person or livestream at the National Forum on Thursday, March 13=
+, starting at 9:00 a.m. PT. Together, we will explore the importance of a p=
+luralistic civic education, what that looks like in practice, and the leade=
+rship needed to make high-quality civic education a nationwide priority.
+
+Featured speakers include Condoleezza Rice, Director, Hoover Institution an=
+d 66th U.S. Secretary of State; The Honorable Spencer Cox, Governor of Utah=
+; Sharon McMahon, =E2=80=9CAmerica=E2=80=99s Government Teacher,=E2=80=9D a=
+uthor, and podcast host; and many more.
+
+Register
+(https://mail.icivics.org/e3t/Ctc/W4+113/d2G-0t04/VVWsxp3mzsNvW7ZkB5c8WPgq7=
+W5d86_w5sBkyXMBB8TY3prCCW7Y8-PT6lZ3nbW1g7jzG9hhgM5VmG8vx8_FqH5W1mJF2R580BSG=
+W5MNG8f7ppk4dW3S4qWG6Qq7kqW2LKGLS3NWT1TW8777dG90wGWGN7_MNlVvbSxRW1KR_8z4qy6=
+8vW15h2zf7n0jnvV1jKSB3t9wGsW5PcD1G2fmhF9W3gtYBl8nkcPMN1rNhtgwFjxzW91S8j-7VX=
+dYgW979lcg3Y8tx2W23GCPn1VvL4vW2Vt6Cl9kDbHtV1NC6R7kl3vMW6NfHvF4V6vRmW3mrs479=
+cvhjPW2YRlFl8NMFNXW8GJY9v6B0rLpW6sgbW28SnCyLW6ByyjS46cCjJW4ht8RD5vLRb0f7SFP=
+g404 )
+
+America 250 and the Landscape of History Education
+
+Tuesday, March 11 | Virtual
+
+Join iCivics Chief Education Officer Emma Humphries and leading historians =
+on Tuesday, March 11, at 7:00 p.m. ET for an engaging discussion on how tea=
+chers are preparing to use the 250th anniversary of the country=E2=80=99s f=
+ounding to engage students in civics and a deeper understanding of our past=
+.
+
+Moderated by Sarah Weicksel from the American Historical Association, the p=
+anel will explore findings from AHA's groundbreaking report, AMERICAN LESSO=
+N PLAN (https://mail.icivics.org/e3t/Ctc/W4+113/d2G-0t04/VVWsxp3mzsNvW7ZkB5=
+c8WPgq7W5d86_w5sBkyXMBB8Vd3prCCW8wLKSR6lZ3pGW80Tj3y7SwC51W5jwHtY8rLJKsW43HP=
+sD5Wl3LqW5Y1mpJ537JRJW1H7wV48r22tSW2d68cg7Wf9ckW6sq0Hp6CFZv2W2KJvj87CT1LgW4=
+4qwpG7sQbrTW2j1xst3PtMR9W5Y_kxZ3YNjXhN4HbYSCtF6kVVYPqzj4BNFJfW86CsYN5YFy13W=
+18nd9f1K8kxsM6R0Q6T6KwxW32YDNJ5g85HmW4rZr0K3j1YqQN6w88wWJgV3RW59BrFf3sXNwwW=
+6cSFcY4dSfkRW629xxj37H7Y6W4xtv2F6M4cKSW88hrtz4kVl_ZW6KLVQ736y0LvV69GF62W4mp=
+lV5st7k3y8PbsW4Wb_dZ2XhfR6f3Z-FjM04 ) , which surveyed 3,000 secondary scho=
+ol teachers.
+
+Register
+(https://mail.icivics.org/e3t/Ctc/W4+113/d2G-0t04/VVWsxp3mzsNvW7ZkB5c8WPgq7=
+W5d86_w5sBkyXMBB8Vd3prCCW8wLKSR6lZ3m6W1gzXZw30WcbJVWcm5m5P533YW4MbRQ95hg9lh=
+W95jjbQ7lmDwBW9gypmd6NZ9Y9W8Yw7DT1JLTNSW3lCg2F79SzJJW5096k78RS4VzW43_Zy-8MY=
+dsZVz5YkW4lv88yVLnmlN4kkD9qW23cqmL53gL-0W4LgVJ98q0b-8W1Txjz55Kj4_wW14QQ8n1l=
+C__FW6T4X9k82gn6QN4KtHq1WdfB2W1C85Nl7vxbFSN7lVW7yyvwmcW1PX3Tz83v2RvW4HTW_D1=
+qG2PNW50F4pb8Qpcp9W7XWGcz47yCP0VVWhbL5skcQvW8rcf_02C6CP0N7gH-dz1gjnbVX7M-87=
+v51MrW6P1M8R6sfbfkf33_-nW04 )
+
+Want to stay up-to-date on all things Civic Learning Week?
+
+Follow Civic Learning Week on X (https://mail.icivics.org/e3t/Ctc/W4+113/d2=
+G-0t04/VVWsxp3mzsNvW7ZkB5c8WPgq7W5d86_w5sBkyXMBB8Tl3prCCW6N1vHY6lZ3nTW2ffNF=
+164vbZ7W6slPs937y0w9N34YH0L4XJ27W37ynmt5czy31W4_qhWF4hxmGFN7GzqlmhBjMTVmDfM=
+G5wn0MlVvtYbx3NHLPTW3335w91Hx01NVcfhLH2W29s6W1tKtp11x6Lf6W3QYfK58g9VjLW19k5=
+lR5QLFnpW1Nlzdp687yM1W7glcXK7jc3FXW32K-HL8x-sXfW74dQ9Q1L7jsbW2_Ny2P4lKwcvN7=
+82y0nrk4LlW5dC_Q56jFkdfW4lZks65VYrK7W17RLN93bf1h-f8FB5PM04 ) , Facebook (ht=
+tps://mail.icivics.org/e3t/Ctc/W4+113/d2G-0t04/VVWsxp3mzsNvW7ZkB5c8WPgq7W5d=
+86_w5sBkyXMBB8Tl3prCCW6N1vHY6lZ3nTW2ffNF164vbZ7W6slPs937y0w9N34YH0L4XJ27W37=
+ynmt5czy31W4_qhWF4hxmGFN7GzqlmhBjMTVmDfMG5wn0MlVvtYbx3NHLPTW3335w91Hx01NVcf=
+hLH2W29s6W1tKtp11x6Lf6W3QYfK58g9VjLW19k5lR5QLFnpW1Nlzdp687yM1W7glcXK7jc3FXW=
+32K-HL8x-sXfW74dQ9Q1L7jsbW2_Ny2P4lKwcvN782y0nrk4LlW5dC_Q56jFkdfW4lZks65VYrK=
+7W17RLN93bf1h-f8FB5PM04 ) , and Instagram (https://mail.icivics.org/e3t/Ctc=
+/W4+113/d2G-0t04/VVWsxp3mzsNvW7ZkB5c8WPgq7W5d86_w5sBkyXMBB8Tl3prCCW6N1vHY6l=
+Z3ksW26F5Nq1R4BkcN3PBy8d23P4GW31ns3j7Gj3cLVZ1HVS1Cw2wzW6bXzPr2Yts92W91ySZs1=
+ccVYxW6sMy_S1jJwPYW8MxpQ57QRHY1W5R-7H78fqcr6W6L-9-W79jmS7W51xStZ5TGz7DW7sTV=
+sk3t2vqqN8Y3G7GBtW5sW9kH2mg24hQNWW8kSJN915SxYBW2c_mHt4bgCP6W5q2mBv3ZJrhwW6_=
+v-hY6S8v7lW7B8_kY6ZS9RWW1wYhfD6fwC8LN503hR-8Dtt_W6dTHKK1DwkCQf8dYCP-04 ) .
+
+Have a question about iCivics or need help navigating our website? Visit ou=
+r Support Desk. (https://mail.icivics.org/e3t/Ctc/W4+113/d2G-0t04/VVWsxp3mz=
+sNvW7ZkB5c8WPgq7W5d86_w5sBkyXMBB8Tl3prCCW6N1vHY6lZ3kPW4_MTqw2jQC_DW1Q7hLf5_=
+ntw0N12v1pJ5vSgcW8rvg4p91RGmgW7tFc6h22n3kXW255FwZ2fvxYyW8sDgcg4MM0wvW6DM4z6=
+55Tl5pW1QQMb_5YKsyJW7Hwvfp1Wds8DW4792wX22Wj_4VlTdQH2_cMQqW8dBkMp1j33NDW5xzz=
+Q491hthTVKvYTr4H611JW2Xs6dS6ZBqrpW66pjzb6fFvX8N3kQF0mgjt3sW9cz02f5tsVSGW4_g=
+N3151hPZPW17c3Hy8XtzfNW5hq0Yp8jJr5gf65hWFx04 )
+
+Visit Our Support Desk
+(https://mail.icivics.org/e3t/Ctc/W4+113/d2G-0t04/VVWsxp3mzsNvW7ZkB5c8WPgq7=
+W5d86_w5sBkyXMBB8Tl3prCCW6N1vHY6lZ3nhW6ynLBk73vWzTW8Y8L6d8xk6vVW2T7rpT2Pkvb=
+8W2bHYcM2SVMRjVRWL9j9hmZlzW2ynnJR5_G5YvW5vn3-G30bV0PVNf4x34cHCYXW1q3n2q1S__=
+RjW21gkmZ7WfyLxW74v57-6nC1QKW1Q28bp2fxzBmW8XzjzG64Rp7lW6J1cfb4Wbs9LN71V7gBF=
+0_99W4tsmkW7-qq7RVqgVc592n1DkW6FkJD08XSsz_W7My4Yn1qLHmzW769-lc5m6ZnhW2_R3kn=
+2jHygXW3tbFyz3m1GTqf8SHCb-04 )
+
+iCivics-Facebook-1 (https://mail.icivics.org/e3t/Ctc/W4+113/d2G-0t04/VVWsxp=
+3mzsNvW7ZkB5c8WPgq7W5d86_w5sBkyXMBB8SM5m_5PW5BWr2F6lZ3mSW6bqRdm86-n3LW15B6L=
+W7YLWX2W3xcGlG34wLQyW58DQFP66k4zPW1Sp45N6ghpJHW96ZmPR68Jw61W226gDv1y-DN5W4r=
+tjjX2c6C2tW404XlD2yC1C0W85JF1h1RT04_W4RF7vC8ZGpS7W77Z3Z92_Yq6XW5nSZX765BzT_=
+W4VBDjd1yRQHlW2S96V_1LRmkPW3kWtjy6tmlddW2SSpCw8-tsj4W3yDnbr5BYTcKW1_sz7X44T=
+wZFW2K2kJV6F2832W66WsnQ4WYPZLN8D9CM6pl0QNW3PPbXW76JHPzN7_w47gV0f03W84s5kB48=
+4bN5W7y3Jm93Q0JhjW6dZ5vZ1CbjQXW3wtbCX6yW--cW8lGQ3_45g-fBMYDQ0ZVr1d9N1PXmkLK=
+bt7hW5XPzqN1bDHgNW743XVq7-2jXRW5dvg1c80PWRqf647TTR04 )
+
+iCivics-X-gray-1 (https://mail.icivics.org/e3t/Ctc/W4+113/d2G-0t04/VVWsxp3m=
+zsNvW7ZkB5c8WPgq7W5d86_w5sBkyXMBB8T23prCCW69sMD-6lZ3lrN18sPF4ZVgzHW66YwvQ4-=
+dHS2N890YzRkgyzpN61T1NjV4h3zVwgzT04GcsCfW4WfZBP77TFC3N634MVKRDnY9W7PqNJp8-m=
+1NLVzQLjF1d8xy9W8hKyxl50zJL9W786n7M6F_6fRW4g9nvr1PsYphW1S6_3m6qTvwXW2NWJk17=
+svWvqN8gNv55sC31TN8tTZ--nf5RcW2ZcZYp8c_8G4N1G9_hRBk6zkV3N16b104J5nW6F5qTc6G=
+6j9Pf4lQhR-04 )
+
+iCivics-Instagram-gray (https://mail.icivics.org/e3t/Ctc/W4+113/d2G-0t04/VV=
+Wsxp3mzsNvW7ZkB5c8WPgq7W5d86_w5sBkyXMBB8Tl3prCCW6N1vHY6lZ3l3W1BKtlZ4bWT05W6=
+KJs8b1NPMfMVpFGTH2M0G9gVbw0cD4TBrJzW7l6m4D7XyNSXN14b-yk3rzQ1W6-Nfqy1T9f22W4=
+qyV243GMlNZW6lRhWp2G1kRwW4Bbps5751xvrW80n5Zx4RT0QzW1pmykt6sQBH_W1h97Nt4kwvb=
+4W8pL6hx6GVFR9VZhPCL235b5cW2YCD1T8k9xYWW8p_crB6lhqtNW6K-3394r3MjBW5Vf1qP26f=
+qjmW7LF8db4WLv_zW3TXlV96c2yRYW3GlR2f5bZGRNf820sS204 )
+
+iCivics-LinkedIn-gray (https://mail.icivics.org/e3t/Ctc/W4+113/d2G-0t04/VVW=
+sxp3mzsNvW7ZkB5c8WPgq7W5d86_w5sBkyXMBB8Tl3prCCW6N1vHY6lZ3m9N1S7gLf7ygzPW5ct=
+xM93P-ft_W13TdHs3hLQQxW3gfXwP387f1MW8M9Hfq3nSxKwW2N_v8r1XFNHTW5854SM8ztfZQW=
+1Zft-y49Gx0HW5PR4NP5KzW8XN5f3t-nB8W0SW4QvJJP98DV2TW2_QhTd4DqTGpW8GCg7F6QRCm=
+NMLgcstZz2FkW821jFB9j7w26W4sgHJ_4kK49BW56PBqd7CVcFBW1BwQFR3zzkddW5bgG7664Gw=
+1xV6ZFcB3-_HDVW4DTX-T2Dgs85W5dytfs7_DhdSf6BPm6W04 )
+
+iCivics Education is a division of
+
+iCivics_Logo_Rebrand (https://mail.icivics.org/e3t/Ctc/W4+113/d2G-0t04/VVWs=
+xp3mzsNvW7ZkB5c8WPgq7W5d86_w5sBkyXMBB8T23prCCW69sMD-6lZ3prW278tmV9l2SpnW8FY=
+Dcf9l88fPN9hy3Bk9Q1txW8lt4K28rzp5BVW9Yp37jTW89W1FYwfr5bTnlyW4_lB_86DHDfgW81=
+PQ7g69ZMtqVCcKQN76-17-W31vWSM33PnGXW2vjzLG2x9nFSW2t7MlS5mKDzQN3N2PPn7gykpN4=
+4lzPQKrv5qW3MmKvv6Y3lySW51J9fg2nq88pN285jBnkPb3_W382yGC6J-Fz9VF6Dq62MPZZrW3=
+lBNPm438chRf5nvrtT04 )
+
+iCivics is a nonpartisan organization dedicated to advancing civic learning=
+ so young people have the confidence to shape the world around them and bel=
+ieve in our country=E2=80=99s future.
+
+iCivics, 1035 Cambridge Street, Suite 1, Cambridge, MA 02141
+
+617-356-8311 | icivics.org (https://mail.icivics.org/e3t/Ctc/W4+113/d2G-0t0=
+4/VVWsxp3mzsNvW7ZkB5c8WPgq7W5d86_w5sBkyXMBB8T23prCCW69sMD-6lZ3l9W7NMnBW7pSb=
+tGW3QPhbH5GFMY1W6WlV8K50jw96W2G692K6ndK3bW8ncGY-62yNyVW4cDJ8K14MvDNW6DSWQ62=
+wF54rW87hqMm1YCdHcW476yXw18SH-5W6LfLrG6J4gblN74KpJ2gbVsRW57-2RD73FB3MN4b9n9=
+2k18YFW3KhLbJ8lrGfFW836JDp4hzR_BVWy4nC6D0ZmxW1NZTYt8Qwb6hVkJZBw2b5D0MW2k-4V=
+32hzg7ZN5vHF9QWmy9Yf1R43Lv04 )
+
+statement of academic integrity (https://mail.icivics.org/e3t/Ctc/W4+113/d2=
+G-0t04/VVWsxp3mzsNvW7ZkB5c8WPgq7W5d86_w5sBkyXMBB8TF3prCCW7lCdLW6lZ3nfW7FXvX=
+L3VjvCRN8Sy3LM5yqBdV_5Cnb64TqjBW5YJWBr157w-QW43YwZ74MZTp_N4vJ8j25MqJfW3334F=
+n5STzm4W37yx-n8RK_PWW5llSF-7nJx37W93QfVs72PGvSW1k--Zs6v7M0KW69rH7143MDssW2R=
+xFtq89KPCyW7wRMhR8-LSVnW8VYml441PnPdW7nyMqh2k8LQjW6JB0YV6T75L-Vt67-Y5D89sHW=
+7xC9kb5Br4sRW7RzJ7L7l0qbdW6X_PhW6GRKVkVyQGL13rWkH6W457N353K6QhyN1h6FtXwtPsz=
+f8qcBpg04 ) | privacy policy (https://mail.icivics.org/e3t/Ctc/W4+113/d2G-0=
+t04/VVWsxp3mzsNvW7ZkB5c8WPgq7W5d86_w5sBkyXMBB8Tl3prCCW6N1vHY6lZ3lbW67wS824H=
+vw1CVDvyBP2rvlQHM3PgQlJVMbFW1QVq615LKZDFW4N3wRP6cLPDFW38p7J21sjKJTW3TWnVn63=
+r2pYW8cRfb12L6HrYW8mGg-p4Yx_fxN2lLwgF_D1M5W2GHjQj84hx6bMgV5MmlRjm9W85Yb9r4H=
+B9lgW1-Bnk17kf4WVW8f45ZF2Q775yW3SkS4N5-S4SxVYpPd456N5wVW6WMZy73TyNJlN7Xnd5K=
+YccFYW2X9nMc5GYxs9W3F3H2Z4Sjs7sN2mkdc1tCfkwf5YrwyT04 )
+
+manage email preferences (https://mail.icivics.org/hs/preferences-center/en=
+/page?data=3DW2nXS-N30h-MGW4hv9m73_wtq2W2CLSz236CVzHW2Tj21W2YDS8xW3LRdqQ4kL=
+hbqW22Xgjq2TqFt9W1VrMDF3BLgbyW36n0xk3SJqc0W2YfwYq3gs8JRW2KwDHV2-8lztW49DvJq=
+43PQ4-W3G_pV24kl0xKW1SvnwW3LJDc7W3QS81d2Yr30XW2zyjBj1QvbkZW1_6X4_2sZw31W45P=
+-Lg1Nxt5hW4pCHjS2Rvd7LW3GJz852HKFMdW1NtyZm1L8gbGW3XPlbg213Q2HW36pGy74pyHN3W=
+47Bd492TK4BRW2TMztn1SqJqkW2xWC3n3XP1d_W4cgBYJ3XzmZDW1LGhp81ZrlSxW4rGP7v2KNM=
+T4W3XFtr-4p9kVFW3J-LvM1Z5qwLW3R7Kxz3Vz8yTW3K5nMz1Npm8-W3LJbXl3ZxXbrW255nPp2=
+RPVcWW3dxrPx43BD83W3jv2xg2Pt8cSW3ZSV2p1Sz728W2KTLYn3jrwBxW2qPDbN2RRSKvW20X2=
+Lv36BGh-W3Hbh603GHm-wW3R6VN03_rh97W1V3M_c2PtCmzW364Bjm47NF6wW3GWP-L1Zm6XTW4=
+tDxbs45S56NW47tht04fsfZkf2MNZ1304&_hsenc=3Dp2ANqtz-_2WRDDElHoGn2sR8XWGjoYd0=
+OlyZfjx3AJUwhsvqNYSY-XlS8iIgYrFIC2fdpI7Cw9LI8-4wS6LHK0sEmcDBGu46_CdfefwAJLQ=
+DlaWXJeUY7lDRY&_hsmi=3D349333414 )
+------=_Part_3353845_319637020.1740748376868
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional //EN" "http://www=
+.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd"><html xmlns=3D"http://www.w3=
+.org/1999/xhtml" xmlns:o=3D"urn:schemas-microsoft-com:office:office" xmlns:=
+v=3D"urn:schemas-microsoft-com:vml" lang=3D"en"><head>
+    <title>Civic Learning Week Events You Don't Want to Miss</title>
+    <meta property=3D"og:title" content=3D"Civic Learning Week Events You D=
+on't Want to Miss">
+    <meta name=3D"twitter:title" content=3D"Civic Learning Week Events You =
+Don't Want to Miss">
+   =20
+   =20
+   =20
+<meta name=3D"x-apple-disable-message-reformatting">
+<meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3DUTF-8">
+<meta http-equiv=3D"X-UA-Compatible" content=3D"IE=3Dedge">
+<meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D1.=
+0">
+    <!--[if gte mso 9]>
+  <xml>
+    <o:OfficeDocumentSettings>
+      <o:AllowPNG/>
+      <o:PixelsPerInch>96</o:PixelsPerInch>
+    </o:OfficeDocumentSettings></xml>
+ =20
+  <style>
+    ul > li {
+      text-indent: -1em;
+    }
+  </style>
+<![endif]-->
+<!--[if mso]>
+<style type=3D"text/css">
+ body, td {font-family: Arial, Helvetica, sans-serif;}
+ .hse-body-wrapper-table {background-color: #f1f1f4;}
+</style>
+<![endif]-->
+   =20
+     =20
+ =20
+ =20
+   =20
+  <meta name=3D"generator" content=3D"HubSpot"><meta property=3D"og:url" co=
+ntent=3D"https://mail.icivics.org/civic-learning-week-events-you-dont-want-=
+to-miss"><meta name=3D"robots" content=3D"noindex,follow"><!--[if !((mso)|(=
+IE))]><!-- --><style type=3D"text/css">@media only screen and (max-width:63=
+9px){img.stretch-on-mobile,.hs_rss_email_entries_table img,.hs-stretch-cta =
+.hs-cta-img{height:auto !important;width:100% !important}
+.display_block_on_small_screens{display:block}.hs_padded{padding-left:20px =
+!important;padding-right:20px !important}
+.hs-hm,table.hs-hm{display:none}.hs-hd{display:block !important}table.hs-hd=
+{display:table !important}
+}@media only screen and (max-width:639px){.hse-border-m{border-left:1px sol=
+id #eaf0f6 !important;border-right:1px solid #eaf0f6 !important;box-sizing:=
+border-box}
+.hse-border-bottom-m{border-bottom:1px solid #eaf0f6 !important}.hse-border=
+-top-m{border-top:1px solid #eaf0f6 !important}
+.hse-border-top-hm{border-top:none !important}.hse-border-bottom-hm{border-=
+bottom:none !important}
+}.moz-text-html .hse-column-container{max-width:600px !important;width:600p=
+x !important}
+.moz-text-html .hse-column{display:table-cell;vertical-align:top}.moz-text-=
+html .hse-section .hse-size-3{max-width:150px !important;width:150px !impor=
+tant}
+.moz-text-html .hse-section .hse-size-6{max-width:300px !important;width:30=
+0px !important}
+.moz-text-html .hse-section .hse-size-9{max-width:450px !important;width:45=
+0px !important}
+.moz-text-html .hse-section .hse-size-12{max-width:600px !important;width:6=
+00px !important}
+@media only screen and (min-width:640px){.hse-column-container{max-width:60=
+0px !important;width:600px !important}
+.hse-column{display:table-cell;vertical-align:top}.hse-section .hse-size-3{=
+max-width:150px !important;width:150px !important}
+.hse-section .hse-size-6{max-width:300px !important;width:300px !important}=
+.hse-section .hse-size-9{max-width:450px !important;width:450px !important}
+.hse-section .hse-size-12{max-width:600px !important;width:600px !important=
+} }@media only screen and (max-width:639px){.hse-body-wrapper-td{padding-to=
+p:20px !important}
+#section-0 .hse-column-container{background-color:transparent !important}#s=
+ection-0 .hse-column-container{background-color:transparent !important}
+}@media only screen and (max-width:639px){ #section_17405048718587 .hse-col=
+umn-container{padding-top:0px !important;padding-bottom:0px !important}
+#section_17405048718587 .hse-column-container{background-color:#fff !import=
+ant} }
+@media screen and (max-width:639px){.social-network-cell{display:inline-blo=
+ck} }@media only screen and (max-width:639px){.hse-body-wrapper-td{padding-=
+bottom:20px !important}
+#section-16 .hse-column-container{background-color:#e0dee1 !important} }</s=
+tyle><!--<![endif]--><style type=3D"text/css">#hs_body #hs_cos_wrapper_main=
+ a[x-apple-data-detectors]{color:inherit !important;text-decoration:none !i=
+mportant;font-size:inherit !important;font-family:inherit !important;font-w=
+eight:inherit !important;line-height:inherit !important}
+a{text-decoration:underline}p{margin:0}body{-ms-text-size-adjust:100%;-webk=
+it-text-size-adjust:100%;-webkit-font-smoothing:antialiased;moz-osx-font-sm=
+oothing:grayscale}
+table{border-spacing:0;mso-table-lspace:0;mso-table-rspace:0}table,td{borde=
+r-collapse:collapse}
+img{-ms-interpolation-mode:bicubic}p,a,li,td,blockquote{mso-line-height-rul=
+e:exactly}</style></head>
+  <body id=3D"hs_body" bgcolor=3D"#f1f1f4" style=3D"margin:0 !important; pa=
+dding:0 !important; font-family:Arial, sans-serif; font-size:15px; color:#2=
+e2e2e; word-break:break-word">
+    <div id=3D"preview_text" style=3D"display:none;font-size:1px;color:#f1f=
+1f4;line-height:1px;max-height:0px;max-width:0px;opacity:0;overflow:hidden;=
+" lang=3D"en">Join us for Civic Learning Week.</div>
+   =20
+<!--[if gte mso 9]>
+<v:background xmlns:v=3D"urn:schemas-microsoft-com:vml" fill=3D"t">
+    <v:fill type=3D"tile" size=3D"100%,100%" color=3D"#ffffff"/>
+</v:background>
+<![endif]-->
+    <div class=3D"hse-body-background" lang=3D"en" style=3D"background-colo=
+r:#f1f1f4" bgcolor=3D"#f1f1f4">
+      <table role=3D"presentation" class=3D"hse-body-wrapper-table" cellpad=
+ding=3D"0" cellspacing=3D"0" style=3D"margin:0; padding:0; width:100% !impo=
+rtant; min-width:320px !important; height:100% !important" width=3D"100%" h=
+eight=3D"100%">
+        <tbody><tr>
+          <td class=3D"hse-body-wrapper-td" valign=3D"top" style=3D"font-fa=
+mily:Arial, sans-serif; font-size:15px; color:#2e2e2e; word-break:break-wor=
+d; padding-top:20px; padding-bottom:20px">
+            <div id=3D"hs_cos_wrapper_main" class=3D"hs_cos_wrapper hs_cos_=
+wrapper_widget hs_cos_wrapper_type_dnd_area" style=3D"color: inherit; font-=
+size: inherit; line-height: inherit;" data-hs-cos-general-type=3D"widget" d=
+ata-hs-cos-type=3D"dnd_area">  <div id=3D"section-0" class=3D"hse-section h=
+se-section-first" style=3D"padding-left:10px; padding-right:10px">
+   =20
+   =20
+   =20
+    <!--[if !((mso)|(IE))]><!-- -->
+   =20
+      <div class=3D"hse-column-container" style=3D"min-width:280px; max-wid=
+th:600px; Margin-left:auto; Margin-right:auto">
+   =20
+    <!--<![endif]-->
+   =20
+   =20
+    <!--[if (mso)|(IE)]>
+     =20
+      <div class=3D"hse-column-container" style=3D"min-width:280px;max-widt=
+h:600px;width:100%;Margin-left:auto;Margin-right:auto;">
+     =20
+      <table align=3D"center" style=3D"width:600px;" cellpadding=3D"0" cell=
+spacing=3D"0" role=3D"presentation">
+      <tr>
+    <![endif]-->
+    <!--[if (mso)|(IE)]>
+  <td valign=3D"top" style=3D"width:600px;">
+<![endif]-->
+<!--[if gte mso 9]>
+  <table role=3D"presentation" width=3D"600" cellpadding=3D"0" cellspacing=
+=3D"0" style=3D"width:600px">
+<![endif]-->
+<div id=3D"column-0-0" class=3D"hse-column hse-size-12">
+  <div id=3D"hs_cos_wrapper_module-0-0-0" class=3D"hs_cos_wrapper hs_cos_wr=
+apper_widget hs_cos_wrapper_type_module" style=3D"color: inherit; font-size=
+: inherit; line-height: inherit;" data-hs-cos-general-type=3D"widget" data-=
+hs-cos-type=3D"module"><div style=3D"overflow:hidden">
+  <table role=3D"presentation" class=3D"hse-pre-header hse-secondary" width=
+=3D"100%" cellpadding=3D"0" cellspacing=3D"0" style=3D"text-align:right; fo=
+nt-family:Arial, sans-serif; font-size:12px; line-height:135%; color:#23496=
+d; margin-bottom:0; padding:0" align=3D"right">
+    <tbody>
+      <tr>
+        <td align=3D"right" valign=3D"top" style=3D"color:#2e2e2e; word-bre=
+ak:break-word; text-align:right; font-family:Arial, sans-serif; font-size:1=
+2px; padding:10px 0; margin-bottom:0; line-height:135%">
+          <a href=3D"https://mail.icivics.org/e3t/Ctc/W4+113/d2G-0t04/VVWsx=
+p3mzsNvW7ZkB5c8WPgq7W5d86_w5sBkyXMBB8Tl5nR32W6N1X8z6lZ3lrW1xz7Jp1brYHLW6wMs=
+cb1Tw-CFN8tx4ff8HgWNW7VT9d17myQ3_W302m7H4Ct3TCW6w_V2T85XN3-VnppNv5G-LwMW3ZJ=
+2Cv47Pt8xVqzVJn6Zq3NKW8Ddz3h8kNRz1W3-zGBD6lzPVlVK8FKl6sDcDCW6hzRwr5y2pdsW1v=
+pFmH10_WhWW6S29GF7B1FR8W6HWvPX2ytq9XW2kHRXG2MCvZfW4FT4vM4shNyLW2qB5L16ShJrl=
+VvgGVH4Wvp89W8qRMlW5jx8C9W2jFW3b8Rv2QJW7RZ4038DMRLkN4gtBNfNDLqFW7k-fyG450-Q=
+sW7JKbGB9c9dyNW8NC-4x99CvYWW1Xhp9z4r1YbPW3gqfNs2v1qydW9dZhx-3kZrqnW5wLN8J1Y=
+RNMDW7sVxSP80bqq8W5fwBSz2jC3mpW49r5jn4NBxbzW6MSVdp6H1GbGN3FwKCGsZ2B1VmfKm81=
+6Z22sW5kF7Kw9bD6kQf7tY5h204" style=3D"color:#480066; font-weight:normal; te=
+xt-decoration:underline; font-style:normal" data-hs-link-id=3D"0" target=3D=
+"_blank">View in browser</a>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</div></div>
+</div>
+<!--[if gte mso 9]></table><![endif]-->
+<!--[if (mso)|(IE)]></td><![endif]-->
+    <!--[if (mso)|(IE)]></tr></table><![endif]-->
+    </div>
+  =20
+  </div>
+  <div id=3D"section_17380974008293" class=3D"hse-section" style=3D"padding=
+-left:10px; padding-right:10px">
+   =20
+   =20
+   =20
+    <!--[if !((mso)|(IE))]><!-- -->
+   =20
+      <div class=3D"hse-column-container" style=3D"min-width:280px; max-wid=
+th:600px; Margin-left:auto; Margin-right:auto; background-color:#ffffff" bg=
+color=3D"#ffffff">
+   =20
+    <!--<![endif]-->
+   =20
+   =20
+    <!--[if (mso)|(IE)]>
+     =20
+      <div class=3D"hse-column-container" style=3D"min-width:280px;max-widt=
+h:600px;width:100%;Margin-left:auto;Margin-right:auto;">
+     =20
+      <table align=3D"center" style=3D"width:600px;" cellpadding=3D"0" cell=
+spacing=3D"0" role=3D"presentation" width=3D"600" bgcolor=3D"#ffffff">
+      <tr style=3D"background-color:#ffffff;">
+    <![endif]-->
+    <!--[if (mso)|(IE)]>
+  <td valign=3D"top" style=3D"width:600px;">
+<![endif]-->
+<!--[if gte mso 9]>
+  <table role=3D"presentation" width=3D"600" cellpadding=3D"0" cellspacing=
+=3D"0" style=3D"width:600px">
+<![endif]-->
+<div id=3D"column-1738097400829-0" class=3D"hse-column hse-size-12">
+  <div id=3D"hs_cos_wrapper_module_17380974008292" class=3D"hs_cos_wrapper =
+hs_cos_wrapper_widget hs_cos_wrapper_type_module" style=3D"color: inherit; =
+font-size: inherit; line-height: inherit;" data-hs-cos-general-type=3D"widg=
+et" data-hs-cos-type=3D"module"><table class=3D"hse-image-wrapper" role=3D"=
+presentation" width=3D"100%" cellpadding=3D"0" cellspacing=3D"0">
+  <tbody>
+    <tr>
+      <td class=3D"hs_padded" align=3D"center" valign=3D"top" style=3D"font=
+-family:Arial, sans-serif; color:#2e2e2e; word-break:break-word; text-align=
+:center; padding:20px; font-size:0px">
+        <a href=3D"https://mail.icivics.org/e3t/Ctc/W4+113/d2G-0t04/VVWsxp3=
+mzsNvW7ZkB5c8WPgq7W5d86_w5sBkyXMBB8T23qgyTW69sMD-6lZ3nNW5wBHh81kKKSDW1lVFdt=
+3Wz0SrW10DR2T4pMDJ7W1cNWLm7YVxhvVCSh3-1p_gdzW5rzV537rf96yW7CjZKM31g1W8W1NMH=
+665h76mZW4w8ZWR4hjRSyW9gX9cb4-kSgyW7Z2q-r90ZPkbW2nLWRs81zGB7W5Y1_nm83PKl1W2=
+kdc905X2xcxW5KXxPT7z4XnRN1YWfFFWwqYNW5GsqNJ4DYY5SW6tMbrM2Jw6vsN440dD2xjbctW=
+72TJz18ncN2lf42tVHn04" target=3D"_blank" style=3D"color:#00a4bd" data-hs-li=
+nk-id=3D"0">
+        <img alt=3D"iCivics-logo-banner-orange-white" src=3D"https://mail.i=
+civics.org/hs-fs/hubfs/iCivics-logo-banner-orange-white.png?width=3D1120&am=
+p;upscale=3Dtrue&amp;name=3DiCivics-logo-banner-orange-white.png" style=3D"=
+outline:none; text-decoration:none; border:none; max-width:100%; font-size:=
+16px" width=3D"560" align=3D"middle">
+        </a>
+      </td>
+    </tr>
+  </tbody>
+</table></div>
+</div>
+<!--[if gte mso 9]></table><![endif]-->
+<!--[if (mso)|(IE)]></td><![endif]-->
+    <!--[if (mso)|(IE)]></tr></table><![endif]-->
+    </div>
+  =20
+  </div>
+  <div id=3D"section_1723566318576" class=3D"hse-section" style=3D"padding-=
+left:10px; padding-right:10px">
+   =20
+   =20
+   =20
+    <!--[if !((mso)|(IE))]><!-- -->
+   =20
+      <div class=3D"hse-column-container" style=3D"min-width:280px; max-wid=
+th:600px; Margin-left:auto; Margin-right:auto; background-color:#ffffff" bg=
+color=3D"#ffffff">
+   =20
+    <!--<![endif]-->
+   =20
+   =20
+    <!--[if (mso)|(IE)]>
+     =20
+      <div class=3D"hse-column-container" style=3D"min-width:280px;max-widt=
+h:600px;width:100%;Margin-left:auto;Margin-right:auto;">
+     =20
+      <table align=3D"center" style=3D"width:600px;" cellpadding=3D"0" cell=
+spacing=3D"0" role=3D"presentation" width=3D"600" bgcolor=3D"#ffffff">
+      <tr style=3D"background-color:#ffffff;">
+    <![endif]-->
+    <!--[if (mso)|(IE)]>
+  <td valign=3D"top" style=3D"width:600px;">
+<![endif]-->
+<!--[if gte mso 9]>
+  <table role=3D"presentation" width=3D"600" cellpadding=3D"0" cellspacing=
+=3D"0" style=3D"width:600px">
+<![endif]-->
+<div id=3D"column_1723566318576_0" class=3D"hse-column hse-size-12">
+    <table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" width=
+=3D"100%" class=3D"" style=3D""><tbody><tr><td class=3D"hs_padded" style=3D=
+"font-family:Arial, sans-serif; font-size:15px; color:#2e2e2e; word-break:b=
+reak-word; padding:30px 30px 10px"><div id=3D"hs_cos_wrapper_module_1723566=
+3185311" class=3D"hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_=
+module" style=3D"color: inherit; font-size: inherit; line-height: inherit;"=
+ data-hs-cos-general-type=3D"widget" data-hs-cos-type=3D"module"><div id=3D=
+"hs_cos_wrapper_module_17235663185311_" class=3D"hs_cos_wrapper hs_cos_wrap=
+per_widget hs_cos_wrapper_type_rich_text" style=3D"color: inherit; font-siz=
+e: inherit; line-height: inherit;" data-hs-cos-general-type=3D"widget" data=
+-hs-cos-type=3D"rich_text"><p style=3D"mso-line-height-rule:exactly; text-a=
+lign:center; font-size:24px; line-height:150%" align=3D"center"><strong><sp=
+an style=3D"color: #4c0064;">Celebrate Civic Learning Week&nbsp;</span></st=
+rong></p>
+<p style=3D"mso-line-height-rule:exactly; text-align:center; font-size:18px=
+; line-height:150%; font-weight:normal" align=3D"center">March 10=E2=80=931=
+4</p>
+<p style=3D"mso-line-height-rule:exactly; line-height:150%; font-weight:bol=
+d">&nbsp;</p>
+<p style=3D"mso-line-height-rule:exactly; line-height:150%">Educators, get =
+ready for a full week spotlighting civic learning!&nbsp;<a href=3D"https://=
+mail.icivics.org/e3t/Ctc/W4+113/d2G-0t04/VVWsxp3mzsNvW7ZkB5c8WPgq7W5d86_w5s=
+BkyXMBB8Tl3qgyTW6N1vHY6lZ3k_W1QYBSC2xqDnBW3hkwYX2fPh8rW1fGCTh1V0fzNW7D764x1=
+rGwHkVy2HN580-nSpN1xGX8BLhYKLW9gk3rN78bH5bW4K8D1v4jBlQbW1KlXv37gP4tNN4T8fpR=
+-kd7pN57BH5YlpFH0W5SL5c_63ZHRTW6vwV1854LBK6W88qPYf6fT9bkW8BZDh23zmfP-W8xClx=
+h30GYwzW9fQkZn1hLx9PW8_x38W2X-DvLW8sGmJN4M0dyNW1Yj9Vg5B7lh_W8CDtrL4TjwtcN6T=
+J2NJk-vGhf6tLXnR04" rel=3D"noopener" style=3D"color:#ff5b00" data-hs-link-i=
+d=3D"0" target=3D"_blank">Civic Learning Week</a> highlights civic educatio=
+n=E2=80=99s important role in sustaining and strengthening constitutional d=
+emocracy in the United States.</p></div></div></td></tr></tbody></table>
+</div>
+<!--[if gte mso 9]></table><![endif]-->
+<!--[if (mso)|(IE)]></td><![endif]-->
+    <!--[if (mso)|(IE)]></tr></table><![endif]-->
+    </div>
+  =20
+  </div>
+  <div id=3D"section_1740516919481" class=3D"hse-section" style=3D"padding-=
+left:10px; padding-right:10px">
+   =20
+   =20
+   =20
+    <!--[if !((mso)|(IE))]><!-- -->
+   =20
+      <div class=3D"hse-column-container" style=3D"min-width:280px; max-wid=
+th:600px; Margin-left:auto; Margin-right:auto; background-color:#ffffff; pa=
+dding-bottom:10px" bgcolor=3D"#ffffff">
+   =20
+    <!--<![endif]-->
+   =20
+   =20
+    <!--[if (mso)|(IE)]>
+     =20
+      <div class=3D"hse-column-container" style=3D"min-width:280px;max-widt=
+h:600px;width:100%;Margin-left:auto;Margin-right:auto;">
+     =20
+      <table align=3D"center" style=3D"width:600px;" cellpadding=3D"0" cell=
+spacing=3D"0" role=3D"presentation" width=3D"600" bgcolor=3D"#ffffff">
+      <tr style=3D"background-color:#ffffff;">
+    <![endif]-->
+    <!--[if (mso)|(IE)]>
+  <td valign=3D"top" style=3D"width:300px;padding-bottom:10px;">
+<![endif]-->
+<!--[if gte mso 9]>
+  <table role=3D"presentation" width=3D"300" cellpadding=3D"0" cellspacing=
+=3D"0" style=3D"width:300px">
+<![endif]-->
+<div id=3D"column_1740516919481_0" class=3D"hse-column hse-size-6">
+    <table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" width=
+=3D"100%" class=3D"" style=3D""><tbody><tr><td class=3D"hs_padded" style=3D=
+"font-family:Arial, sans-serif; font-size:15px; color:#2e2e2e; word-break:b=
+reak-word; padding:10px 30px"><div id=3D"hs_cos_wrapper_module_174051688515=
+91" class=3D"hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_modul=
+e" style=3D"color: inherit; font-size: inherit; line-height: inherit;" data=
+-hs-cos-general-type=3D"widget" data-hs-cos-type=3D"module"><div id=3D"hs_c=
+os_wrapper_module_17405168851591_" class=3D"hs_cos_wrapper hs_cos_wrapper_w=
+idget hs_cos_wrapper_type_rich_text" style=3D"color: inherit; font-size: in=
+herit; line-height: inherit;" data-hs-cos-general-type=3D"widget" data-hs-c=
+os-type=3D"rich_text"><p style=3D"mso-line-height-rule:exactly; line-height=
+:150%">Throughout the week, there are unique opportunities designed for edu=
+cators like you, including civic learning with classroom activities across =
+the nation, conversations with national leaders, statewide celebrations, an=
+d youth-led engagements.</p></div></div></td></tr></tbody></table>
+</div>
+<!--[if gte mso 9]></table><![endif]-->
+<!--[if (mso)|(IE)]></td><![endif]-->
+<!--[if (mso)|(IE)]>
+  <td valign=3D"top" style=3D"width:300px;padding-bottom:10px;">
+<![endif]-->
+<!--[if gte mso 9]>
+  <table role=3D"presentation" width=3D"300" cellpadding=3D"0" cellspacing=
+=3D"0" style=3D"width:300px">
+<![endif]-->
+<div id=3D"column_1740516921554_1" class=3D"hse-column hse-size-6">
+  <div id=3D"hs_cos_wrapper_module_17405169214644" class=3D"hs_cos_wrapper =
+hs_cos_wrapper_widget hs_cos_wrapper_type_module" style=3D"color: inherit; =
+font-size: inherit; line-height: inherit;" data-hs-cos-general-type=3D"widg=
+et" data-hs-cos-type=3D"module"><table class=3D"hse-image-wrapper" role=3D"=
+presentation" width=3D"100%" cellpadding=3D"0" cellspacing=3D"0">
+  <tbody>
+    <tr>
+      <td class=3D"hs_padded" align=3D"center" valign=3D"top" style=3D"font=
+-family:Arial, sans-serif; color:#2e2e2e; word-break:break-word; text-align=
+:center; padding:10px 20px; font-size:0px">
+        <a href=3D"https://mail.icivics.org/e3t/Ctc/W4+113/d2G-0t04/VVWsxp3=
+mzsNvW7ZkB5c8WPgq7W5d86_w5sBkyXMBB8Tl3qgyTW6N1vHY6lZ3lNN44qKcqR7QG0N5qBWc6l=
+j7bpV2tkG48w_hmFW6VkfLp95y01LW6rfQg98RnxTXW4RW9md7Q9Hp8W2Hm2rD72TJ7PW58Qtdr=
+16Fmj7W57NG2V3sLXmDW52Q-ck5BxV2qW7VjD227LX99PW5bv6L27vQQRMW6bDL4g8GbhYPW6QG=
+7Qr6Yf_xfW57rbG74bmbn7W6sb_CM7yr-3rW4QN52j3vYRGfW8N_VNl7drRMzW18nZQh8xfZ0HV=
+s8XXB50dsHqVk4P7Y8vBrJrW1vHn7h8-Thqwf8BgPz404" target=3D"_blank" style=3D"c=
+olor:#00a4bd" data-hs-link-id=3D"1">
+        <img alt=3D"CLW2025GeneralPromoIG1080x10801_0" src=3D"https://mail.=
+icivics.org/hs-fs/hubfs/CLW2025GeneralPromoIG1080x10801_0.png?width=3D358&a=
+mp;upscale=3Dtrue&amp;name=3DCLW2025GeneralPromoIG1080x10801_0.png" style=
+=3D"outline:none; text-decoration:none; border:none; max-width:100%; font-s=
+ize:16px" width=3D"179" align=3D"middle">
+        </a>
+      </td>
+    </tr>
+  </tbody>
+</table></div>
+</div>
+<!--[if gte mso 9]></table><![endif]-->
+<!--[if (mso)|(IE)]></td><![endif]-->
+    <!--[if (mso)|(IE)]></tr></table><![endif]-->
+    </div>
+  =20
+  </div>
+  <div id=3D"section_1740516917007" class=3D"hse-section" style=3D"padding-=
+left:10px; padding-right:10px">
+   =20
+   =20
+   =20
+    <!--[if !((mso)|(IE))]><!-- -->
+   =20
+      <div class=3D"hse-column-container" style=3D"min-width:280px; max-wid=
+th:600px; Margin-left:auto; Margin-right:auto; background-color:#ffffff" bg=
+color=3D"#ffffff">
+   =20
+    <!--<![endif]-->
+   =20
+   =20
+    <!--[if (mso)|(IE)]>
+     =20
+      <div class=3D"hse-column-container" style=3D"min-width:280px;max-widt=
+h:600px;width:100%;Margin-left:auto;Margin-right:auto;">
+     =20
+      <table align=3D"center" style=3D"width:600px;" cellpadding=3D"0" cell=
+spacing=3D"0" role=3D"presentation" width=3D"600" bgcolor=3D"#ffffff">
+      <tr style=3D"background-color:#ffffff;">
+    <![endif]-->
+    <!--[if (mso)|(IE)]>
+  <td valign=3D"top" style=3D"width:600px;">
+<![endif]-->
+<!--[if gte mso 9]>
+  <table role=3D"presentation" width=3D"600" cellpadding=3D"0" cellspacing=
+=3D"0" style=3D"width:600px">
+<![endif]-->
+<div id=3D"column_1740516917007_0" class=3D"hse-column hse-size-12">
+    <table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" width=
+=3D"100%" class=3D"" style=3D""><tbody><tr><td class=3D"hs_padded" style=3D=
+"font-family:Arial, sans-serif; font-size:15px; color:#2e2e2e; word-break:b=
+reak-word; padding:10px 30px"><div id=3D"hs_cos_wrapper_module_174051689808=
+12" class=3D"hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_modul=
+e" style=3D"color: inherit; font-size: inherit; line-height: inherit;" data=
+-hs-cos-general-type=3D"widget" data-hs-cos-type=3D"module"><div id=3D"hs_c=
+os_wrapper_module_17405168980812_" class=3D"hs_cos_wrapper hs_cos_wrapper_w=
+idget hs_cos_wrapper_type_rich_text" style=3D"color: inherit; font-size: in=
+herit; line-height: inherit;" data-hs-cos-general-type=3D"widget" data-hs-c=
+os-type=3D"rich_text"><p style=3D"mso-line-height-rule:exactly; line-height=
+:150%"><strong>We hope you'll join us for these exciting events:</strong></=
+p></div></div></td></tr></tbody></table>
+</div>
+<!--[if gte mso 9]></table><![endif]-->
+<!--[if (mso)|(IE)]></td><![endif]-->
+    <!--[if (mso)|(IE)]></tr></table><![endif]-->
+    </div>
+  =20
+  </div>
+  <div id=3D"section_17405048718587" class=3D"hse-section" style=3D"padding=
+-left:10px; padding-right:10px">
+   =20
+   =20
+   =20
+    <!--[if !((mso)|(IE))]><!-- -->
+   =20
+      <div class=3D"hse-column-container" style=3D"min-width:280px; max-wid=
+th:600px; Margin-left:auto; Margin-right:auto; background-color:#ffffff" bg=
+color=3D"#ffffff">
+   =20
+    <!--<![endif]-->
+   =20
+   =20
+    <!--[if (mso)|(IE)]>
+     =20
+      <div class=3D"hse-column-container" style=3D"min-width:280px;max-widt=
+h:600px;width:100%;Margin-left:auto;Margin-right:auto;">
+     =20
+      <table align=3D"center" style=3D"width:600px;" cellpadding=3D"0" cell=
+spacing=3D"0" role=3D"presentation" width=3D"600" bgcolor=3D"#ffffff">
+      <tr style=3D"background-color:#ffffff;">
+    <![endif]-->
+    <!--[if (mso)|(IE)]>
+  <td valign=3D"top" style=3D"width:300px;">
+<![endif]-->
+<!--[if gte mso 9]>
+  <table role=3D"presentation" width=3D"300" cellpadding=3D"0" cellspacing=
+=3D"0" style=3D"width:300px">
+<![endif]-->
+<div id=3D"column-1740504871858-0" class=3D"hse-column hse-size-6">
+    <table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" width=
+=3D"100%" class=3D"" style=3D""><tbody><tr><td class=3D"hs_padded" style=3D=
+"font-family:Arial, sans-serif; font-size:15px; color:#2e2e2e; word-break:b=
+reak-word; padding:10px 30px"><div id=3D"hs_cos_wrapper_module_174050487185=
+72" class=3D"hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_modul=
+e" style=3D"color: inherit; font-size: inherit; line-height: inherit;" data=
+-hs-cos-general-type=3D"widget" data-hs-cos-type=3D"module"><div id=3D"hs_c=
+os_wrapper_module_17405048718572_" class=3D"hs_cos_wrapper hs_cos_wrapper_w=
+idget hs_cos_wrapper_type_rich_text" style=3D"color: inherit; font-size: in=
+herit; line-height: inherit;" data-hs-cos-general-type=3D"widget" data-hs-c=
+os-type=3D"rich_text"><p style=3D"mso-line-height-rule:exactly; font-size:1=
+5px; line-height:150%"><span style=3D"color: #480066;"><strong><em>The Amer=
+ican Revolution</em></strong><strong> and Civic Learning: A Conversation wi=
+th Filmmaker Ken Burns, PBS LearningMedia, and iCivics</strong></span></p>
+<p style=3D"mso-line-height-rule:exactly; line-height:150%"><span style=3D"=
+color: #2e2e2e;"><em>Wednesday, March 12</em></span></p></div></div></td></=
+tr></tbody></table>
+  <table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" width=3D=
+"100%" class=3D"" style=3D""><tbody><tr><td class=3D"hs_padded" style=3D"fo=
+nt-family:Arial, sans-serif; font-size:15px; color:#2e2e2e; word-break:brea=
+k-word; padding:10px 30px"><div id=3D"hs_cos_wrapper_module_17405048718573"=
+ class=3D"hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_module" =
+style=3D"color: inherit; font-size: inherit; line-height: inherit;" data-hs=
+-cos-general-type=3D"widget" data-hs-cos-type=3D"module"><div id=3D"hs_cos_=
+wrapper_module_17405048718573_" class=3D"hs_cos_wrapper hs_cos_wrapper_widg=
+et hs_cos_wrapper_type_rich_text" style=3D"color: inherit; font-size: inher=
+it; line-height: inherit;" data-hs-cos-general-type=3D"widget" data-hs-cos-=
+type=3D"rich_text"><p style=3D"mso-line-height-rule:exactly; font-size:15px=
+; line-height:150%"><span style=3D"color: #2e2e2e;">Join award-winning film=
+makers Ken Burns and Sarah Botstein on March 12 at 7:00 p.m. ET for a speci=
+al conversation on the upcoming documentary series, THE AMERICAN REVOLUTION=
+. Burns and Botstein will discuss with teachers how film and video can brin=
+g fresh insight to our founding story and how civic learning can come alive=
+ for students in the classroom. Register today!&nbsp;</span></p></div></div=
+></td></tr></tbody></table>
+<div id=3D"hs_cos_wrapper_module_17405048718574" class=3D"hs_cos_wrapper hs=
+_cos_wrapper_widget hs_cos_wrapper_type_module" style=3D"color: inherit; fo=
+nt-size: inherit; line-height: inherit;" data-hs-cos-general-type=3D"widget=
+" data-hs-cos-type=3D"module"><table class=3D"hse-image-wrapper" role=3D"pr=
+esentation" width=3D"100%" cellpadding=3D"0" cellspacing=3D"0">
+  <tbody>
+    <tr>
+      <td class=3D"hs_padded" align=3D"center" valign=3D"top" style=3D"font=
+-family:Arial, sans-serif; color:#2e2e2e; word-break:break-word; text-align=
+:center; padding:10px 30px; font-size:0px">
+        <a href=3D"https://mail.icivics.org/e3t/Ctc/W4+113/d2G-0t04/VVWsxp3=
+mzsNvW7ZkB5c8WPgq7W5d86_w5sBkyXMBB8TF3qgyTW7lCdLW6lZ3lgW6nW0xc4-6gBpW6q6Df6=
+3TBnyPW46bSnJ2xvzlHN2442x-PZ6VFN8-0TlDn4w66V-BQGN8k-x-TW7g3SNF7lQc1RW8nlZPN=
+1L72XQW96k95c7WTGkJW1_mTqt2NgDw6W9klv2r7zPkC4W4kcnKS3bdpcjN4r8yk7MHVRCVrt5h=
+Y8HPj6MW6Hdkh76_pppmW4JbptY8JfbkjW7RB7rk4WMzymW6r_95Q1pc0djN488HkjpJMVXW2Nj=
+5J-7mcNPbW6fY2Df6dwhdwW6M1ff88jm5tfVv6dC47FpbKvW5Xg1-H6Mx4QLdFp20C04" targe=
+t=3D"_blank" style=3D"color:#00a4bd" data-hs-link-id=3D"0">
+        <img alt=3D"TARLogo_Tall_Black+Red" src=3D"https://mail.icivics.org=
+/hs-fs/hubfs/TARLogo_Tall_Black%2BRed.png?width=3D480&amp;upscale=3Dtrue&am=
+p;name=3DTARLogo_Tall_Black%2BRed.png" style=3D"outline:none; text-decorati=
+on:none; border:none; max-width:100%; font-size:16px" width=3D"240" align=
+=3D"middle">
+        </a>
+      </td>
+    </tr>
+  </tbody>
+</table></div>
+  <table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" width=3D=
+"100%" class=3D"" style=3D""><tbody><tr><td class=3D"hs_padded" style=3D"fo=
+nt-family:Arial, sans-serif; font-size:15px; color:#2e2e2e; word-break:brea=
+k-word; padding:20px 20px 20px 32px"><div id=3D"hs_cos_wrapper_module_17405=
+048944692" class=3D"hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_typ=
+e_module" style=3D"color: inherit; font-size: inherit; line-height: inherit=
+;" data-hs-cos-general-type=3D"widget" data-hs-cos-type=3D"module"><table a=
+lign=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"pr=
+esentation" style=3D"border-collapse:separate!important">
+    <tbody><tr>
+      <td align=3D"center" valign=3D"middle" bgcolor=3D"#FF5B00" style=3D"f=
+ont-family:Arial, sans-serif; font-size:15px; color:#2e2e2e; word-break:bre=
+ak-word; border-radius:24px; cursor:auto; background-color:#FF5B00; mso-pad=
+ding-alt:12px 18px">
+        <a href=3D"https://mail.icivics.org/e3t/Ctc/W4+113/d2G-0t04/VVWsxp3=
+mzsNvW7ZkB5c8WPgq7W5d86_w5sBkyXMBB8TF3qgyTW7lCdLW6lZ3lgW6nW0xc4-6gBpW6q6Df6=
+3TBnyPW46bSnJ2xvzlHN2442x-PZ6VFN8-0TlDn4w66V-BQGN8k-x-TW7g3SNF7lQc1RW8nlZPN=
+1L72XQW96k95c7WTGkJW1_mTqt2NgDw6W9klv2r7zPkC4W4kcnKS3bdpcjN4r8yk7MHVRCVrt5h=
+Y8HPj6MW6Hdkh76_pppmW4JbptY8JfbkjW7RB7rk4WMzymW6r_95Q1pc0djN488HkjpJMVXW2Nj=
+5J-7mcNPbW6fY2Df6dwhdwW6M1ff88jm5tfVv6dC47FpbKvW5Xg1-H6Mx4QLdFp20C04" targe=
+t=3D"_blank" style=3D"color:#00a4bd; font-size:16px; font-family:Arial, san=
+s-serif; Margin:0; text-transform:none; text-decoration:none; padding:12px =
+18px; display:block" data-hs-link-id=3D"0">
+          <strong style=3D"color:#ffffff;font-weight:bold;text-decoration:n=
+one;font-style:normal;">Register</strong>
+        </a>
+      </td>
+    </tr>
+  </tbody></table></div></td></tr></tbody></table>
+</div>
+<!--[if gte mso 9]></table><![endif]-->
+<!--[if (mso)|(IE)]></td><![endif]-->
+<!--[if (mso)|(IE)]>
+  <td valign=3D"top" style=3D"width:300px;">
+<![endif]-->
+<!--[if gte mso 9]>
+  <table role=3D"presentation" width=3D"300" cellpadding=3D"0" cellspacing=
+=3D"0" style=3D"width:300px">
+<![endif]-->
+<div id=3D"column-1740504871858-1" class=3D"hse-column hse-size-6">
+    <table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" width=
+=3D"100%" class=3D"" style=3D""><tbody><tr><td class=3D"hs_padded" style=3D=
+"font-family:Arial, sans-serif; font-size:15px; color:#2e2e2e; word-break:b=
+reak-word; padding:10px 30px"><div id=3D"hs_cos_wrapper_module_174050487185=
+75" class=3D"hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_modul=
+e" style=3D"color: inherit; font-size: inherit; line-height: inherit;" data=
+-hs-cos-general-type=3D"widget" data-hs-cos-type=3D"module"><div id=3D"hs_c=
+os_wrapper_module_17405048718575_" class=3D"hs_cos_wrapper hs_cos_wrapper_w=
+idget hs_cos_wrapper_type_rich_text" style=3D"color: inherit; font-size: in=
+herit; line-height: inherit;" data-hs-cos-general-type=3D"widget" data-hs-c=
+os-type=3D"rich_text"><p style=3D"mso-line-height-rule:exactly; line-height=
+:150%"><span style=3D"color: #480066;"><strong>Featured Conversation with S=
+onia Sotomayor, Associate Justice, Supreme Court of the United States</stro=
+ng></span></p>
+<p style=3D"mso-line-height-rule:exactly; line-height:150%"><em>Friday, Mar=
+ch 14</em></p>
+<p style=3D"mso-line-height-rule:exactly; line-height:150%"><span style=3D"=
+color: #2e2e2e;"><strong>&nbsp;</strong></span></p>
+<p style=3D"mso-line-height-rule:exactly; line-height:150%"><span style=3D"=
+color: #2e2e2e;">Students will join Justice Sotomayor in a discussion about=
+ civic education on Friday, March 14, at 1:00 p.m. ET.</span></p></div></di=
+v></td></tr></tbody></table>
+<div id=3D"hs_cos_wrapper_module_17405048718576" class=3D"hs_cos_wrapper hs=
+_cos_wrapper_widget hs_cos_wrapper_type_module" style=3D"color: inherit; fo=
+nt-size: inherit; line-height: inherit;" data-hs-cos-general-type=3D"widget=
+" data-hs-cos-type=3D"module"><table class=3D"hse-image-wrapper" role=3D"pr=
+esentation" width=3D"100%" cellpadding=3D"0" cellspacing=3D"0">
+  <tbody>
+    <tr>
+      <td class=3D"hs_padded" align=3D"center" valign=3D"top" style=3D"font=
+-family:Arial, sans-serif; color:#2e2e2e; word-break:break-word; text-align=
+:center; padding:10px 30px; font-size:0px">
+        <a href=3D"https://mail.icivics.org/e3t/Ctc/W4+113/d2G-0t04/VVWsxp3=
+mzsNvW7ZkB5c8WPgq7W5d86_w5sBkyXMBB8Vd3qgyTW8wLKSR6lZ3mMVtXsn53pYDLCVBMDP_39=
+m159F8z_v_GVj71W83z4RK7z5VhzW40CjMS1Ff6PhV2YByt4qFX3QW7M3g0W3_XqX2W8l7LK92_=
+PL4CMZrmPT540vrW1rH0xC6XRd_fW90T61k2PRG-pW8mlCFX7_KMn8W7ndmK71TJcTFW42DFML1=
+0-y7wN4kKvNKR337HW1sddLS9cYRz-W7pfS_D2J0XGyVPlDg74sqHWNW3jGp4y27Srj5W4GvJy8=
+2xX_nGW71styt2SDtTWW4sWvRR7VqPd2W3ckMxJ1h8wkjW5sN3b044Hx9jW22H1-j860v4fW2_b=
+ZRB4W6WQ-W94P8LC1XWGB8W3DSNrw7jv3pmd8dg4j04" target=3D"_blank" style=3D"col=
+or:#00a4bd" data-hs-link-id=3D"0">
+        <img alt=3D"Official Sotomayor (1)" src=3D"https://mail.icivics.org=
+/hs-fs/hubfs/Official%20Sotomayor%20(1).jpg?width=3D406&amp;upscale=3Dtrue&=
+amp;name=3DOfficial%20Sotomayor%20(1).jpg" style=3D"outline:none; text-deco=
+ration:none; border:none; max-width:100%; font-size:16px" width=3D"203" ali=
+gn=3D"middle">
+        </a>
+      </td>
+    </tr>
+  </tbody>
+</table></div>
+  <table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" width=3D=
+"100%" class=3D"" style=3D""><tbody><tr><td class=3D"hs_padded" style=3D"fo=
+nt-family:Arial, sans-serif; font-size:15px; color:#2e2e2e; word-break:brea=
+k-word; padding:25px 20px 20px 32px"><div id=3D"hs_cos_wrapper_module_17405=
+049051343" class=3D"hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_typ=
+e_module" style=3D"color: inherit; font-size: inherit; line-height: inherit=
+;" data-hs-cos-general-type=3D"widget" data-hs-cos-type=3D"module"><table a=
+lign=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"pr=
+esentation" style=3D"border-collapse:separate!important">
+    <tbody><tr>
+      <td align=3D"center" valign=3D"middle" bgcolor=3D"#FF5B00" style=3D"f=
+ont-family:Arial, sans-serif; font-size:15px; color:#2e2e2e; word-break:bre=
+ak-word; border-radius:24px; cursor:auto; background-color:#FF5B00; mso-pad=
+ding-alt:12px 18px">
+        <a href=3D"https://mail.icivics.org/e3t/Ctc/W4+113/d2G-0t04/VVWsxp3=
+mzsNvW7ZkB5c8WPgq7W5d86_w5sBkyXMBB8Vd3qgyTW8wLKSR6lZ3mMVtXsn53pYDLCVBMDP_39=
+m159F8z_v_GVj71W83z4RK7z5VhzW40CjMS1Ff6PhV2YByt4qFX3QW7M3g0W3_XqX2W8l7LK92_=
+PL4CMZrmPT540vrW1rH0xC6XRd_fW90T61k2PRG-pW8mlCFX7_KMn8W7ndmK71TJcTFW42DFML1=
+0-y7wN4kKvNKR337HW1sddLS9cYRz-W7pfS_D2J0XGyVPlDg74sqHWNW3jGp4y27Srj5W4GvJy8=
+2xX_nGW71styt2SDtTWW4sWvRR7VqPd2W3ckMxJ1h8wkjW5sN3b044Hx9jW22H1-j860v4fW2_b=
+ZRB4W6WQ-W94P8LC1XWGB8W3DSNrw7jv3pmd8dg4j04" target=3D"_blank" style=3D"col=
+or:#00a4bd; font-size:16px; font-family:Arial, sans-serif; Margin:0; text-t=
+ransform:none; text-decoration:none; padding:12px 18px; display:block" data=
+-hs-link-id=3D"0">
+          <strong style=3D"color:#ffffff;font-weight:bold;text-decoration:n=
+one;font-style:normal;">Register</strong>
+        </a>
+      </td>
+    </tr>
+  </tbody></table></div></td></tr></tbody></table>
+</div>
+<!--[if gte mso 9]></table><![endif]-->
+<!--[if (mso)|(IE)]></td><![endif]-->
+    <!--[if (mso)|(IE)]></tr></table><![endif]-->
+    </div>
+  =20
+  </div>
+  <div id=3D"section_1740505046773" class=3D"hse-section" style=3D"padding-=
+left:10px; padding-right:10px">
+   =20
+   =20
+   =20
+    <!--[if !((mso)|(IE))]><!-- -->
+   =20
+      <div class=3D"hse-column-container" style=3D"min-width:280px; max-wid=
+th:600px; Margin-left:auto; Margin-right:auto; background-color:#ffffff" bg=
+color=3D"#ffffff">
+   =20
+    <!--<![endif]-->
+   =20
+   =20
+    <!--[if (mso)|(IE)]>
+     =20
+      <div class=3D"hse-column-container" style=3D"min-width:280px;max-widt=
+h:600px;width:100%;Margin-left:auto;Margin-right:auto;">
+     =20
+      <table align=3D"center" style=3D"width:600px;" cellpadding=3D"0" cell=
+spacing=3D"0" role=3D"presentation" width=3D"600" bgcolor=3D"#ffffff">
+      <tr style=3D"background-color:#ffffff;">
+    <![endif]-->
+    <!--[if (mso)|(IE)]>
+  <td valign=3D"top" style=3D"width:600px;">
+<![endif]-->
+<!--[if gte mso 9]>
+  <table role=3D"presentation" width=3D"600" cellpadding=3D"0" cellspacing=
+=3D"0" style=3D"width:600px">
+<![endif]-->
+<div id=3D"column_1740505046773_0" class=3D"hse-column hse-size-12">
+    <table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" width=
+=3D"100%" class=3D"" style=3D""><tbody><tr><td class=3D"hs_padded" style=3D=
+"font-family:Arial, sans-serif; font-size:15px; color:#2e2e2e; word-break:b=
+reak-word; padding:10px 30px"><div id=3D"hs_cos_wrapper_module_174050504674=
+24" class=3D"hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_modul=
+e" style=3D"color: inherit; font-size: inherit; line-height: inherit;" data=
+-hs-cos-general-type=3D"widget" data-hs-cos-type=3D"module"><div id=3D"hs_c=
+os_wrapper_module_17405050467424_" class=3D"hs_cos_wrapper hs_cos_wrapper_w=
+idget hs_cos_wrapper_type_rich_text" style=3D"color: inherit; font-size: in=
+herit; line-height: inherit;" data-hs-cos-general-type=3D"widget" data-hs-c=
+os-type=3D"rich_text"><p style=3D"mso-line-height-rule:exactly; line-height=
+:150%; font-weight:bold"><span style=3D"color: #480066;">National Forum: Ci=
+vic Learning: Many Voices, One Nation</span></p>
+<p style=3D"mso-line-height-rule:exactly; line-height:150%"><em>Thursday, M=
+arch 13 | Hoover Institution, Stanford, CA and livestreamed</em></p>
+<p style=3D"mso-line-height-rule:exactly; line-height:150%">&nbsp;</p>
+<p style=3D"mso-line-height-rule:exactly; line-height:150%">Join us in pers=
+on or livestream at the National Forum on Thursday, March 13, starting at 9=
+:00 a.m. PT. Together, we will explore the importance of a pluralistic civi=
+c education, what that looks like in practice, and the leadership needed to=
+ make high-quality civic education a nationwide priority.&nbsp;</p>
+<p style=3D"mso-line-height-rule:exactly; line-height:150%">&nbsp;</p>
+<p style=3D"mso-line-height-rule:exactly; line-height:150%">Featured speake=
+rs include Condoleezza Rice, Director, Hoover Institution and 66th U.S. Sec=
+retary of State; The Honorable Spencer Cox, Governor of Utah; Sharon McMaho=
+n, =E2=80=9CAmerica=E2=80=99s Government Teacher,=E2=80=9D author, and podc=
+ast host; and many more.</p></div></div></td></tr></tbody></table>
+</div>
+<!--[if gte mso 9]></table><![endif]-->
+<!--[if (mso)|(IE)]></td><![endif]-->
+    <!--[if (mso)|(IE)]></tr></table><![endif]-->
+    </div>
+  =20
+  </div>
+  <div id=3D"section_1740505152104" class=3D"hse-section" style=3D"padding-=
+left:10px; padding-right:10px">
+   =20
+   =20
+   =20
+    <!--[if !((mso)|(IE))]><!-- -->
+   =20
+      <div class=3D"hse-column-container" style=3D"min-width:280px; max-wid=
+th:600px; Margin-left:auto; Margin-right:auto; background-color:#ffffff" bg=
+color=3D"#ffffff">
+   =20
+    <!--<![endif]-->
+   =20
+   =20
+    <!--[if (mso)|(IE)]>
+     =20
+      <div class=3D"hse-column-container" style=3D"min-width:280px;max-widt=
+h:600px;width:100%;Margin-left:auto;Margin-right:auto;">
+     =20
+      <table align=3D"center" style=3D"width:600px;" cellpadding=3D"0" cell=
+spacing=3D"0" role=3D"presentation" width=3D"600" bgcolor=3D"#ffffff">
+      <tr style=3D"background-color:#ffffff;">
+    <![endif]-->
+    <!--[if (mso)|(IE)]>
+  <td valign=3D"top" style=3D"width:600px;">
+<![endif]-->
+<!--[if gte mso 9]>
+  <table role=3D"presentation" width=3D"600" cellpadding=3D"0" cellspacing=
+=3D"0" style=3D"width:600px">
+<![endif]-->
+<div id=3D"column_1740505152104_0" class=3D"hse-column hse-size-12">
+    <table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" width=
+=3D"100%" class=3D"" style=3D""><tbody><tr><td class=3D"hs_padded" style=3D=
+"font-family:Arial, sans-serif; font-size:15px; color:#2e2e2e; word-break:b=
+reak-word; padding:10px 20px 20px 32px"><div id=3D"hs_cos_wrapper_module_17=
+405051449215" class=3D"hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_=
+type_module" style=3D"color: inherit; font-size: inherit; line-height: inhe=
+rit;" data-hs-cos-general-type=3D"widget" data-hs-cos-type=3D"module"><tabl=
+e align=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D=
+"presentation" style=3D"border-collapse:separate!important">
+    <tbody><tr>
+      <td align=3D"center" valign=3D"middle" bgcolor=3D"#FF5B00" style=3D"f=
+ont-family:Arial, sans-serif; font-size:15px; color:#2e2e2e; word-break:bre=
+ak-word; border-radius:24px; cursor:auto; background-color:#FF5B00; mso-pad=
+ding-alt:12px 18px">
+        <a href=3D"https://mail.icivics.org/e3t/Ctc/W4+113/d2G-0t04/VVWsxp3=
+mzsNvW7ZkB5c8WPgq7W5d86_w5sBkyXMBB8TY3qgyTW7Y8-PT6lZ3nlVZcMVj58y1-RN7Yd_jlf=
+SRJNN5nTP0LxDJ0rVkPvBf33Vtg6W2KLbd48DYB81N1y48WfLsgBqW4KPMls8R-_sqW1B25fx2Y=
+vGg9N38R-K3NXwtrW630nrV7SSRHCN51XT3bDM0xPW5KwQBQ57Y3QkW3SpyXr1MgffqN4stGwDN=
+9zJ7W5DYC1f4-T_M5V-hd456jbqhpW2tJBRL8Dnw94W4cjcPM2c-5NCW2sB-6b5JgDR3W9kb3w3=
+2qwyPjVbSVLv1WnV5CN9dH4qhkH02QVZnJ0070WBWWW7Fp8Zw74L8_kW8TX6nm73m5wYW4WtyPS=
+7Xm_Blf6Y-rC404" target=3D"_blank" style=3D"color:#00a4bd; font-size:16px; =
+font-family:Arial, sans-serif; Margin:0; text-transform:none; text-decorati=
+on:none; padding:12px 18px; display:block" data-hs-link-id=3D"0">
+          <strong style=3D"color:#ffffff;font-weight:bold;text-decoration:n=
+one;font-style:normal;">Register</strong>
+        </a>
+      </td>
+    </tr>
+  </tbody></table></div></td></tr></tbody></table>
+</div>
+<!--[if gte mso 9]></table><![endif]-->
+<!--[if (mso)|(IE)]></td><![endif]-->
+    <!--[if (mso)|(IE)]></tr></table><![endif]-->
+    </div>
+  =20
+  </div>
+  <div id=3D"module_1740505320836" class=3D"hse-section" style=3D"padding-l=
+eft:10px; padding-right:10px">
+   =20
+   =20
+   =20
+    <!--[if !((mso)|(IE))]><!-- -->
+   =20
+      <div class=3D"hse-column-container" style=3D"min-width:280px; max-wid=
+th:600px; Margin-left:auto; Margin-right:auto; background-color:#ffffff" bg=
+color=3D"#ffffff">
+   =20
+    <!--<![endif]-->
+   =20
+   =20
+    <!--[if (mso)|(IE)]>
+     =20
+      <div class=3D"hse-column-container" style=3D"min-width:280px;max-widt=
+h:600px;width:100%;Margin-left:auto;Margin-right:auto;">
+     =20
+      <table align=3D"center" style=3D"width:600px;" cellpadding=3D"0" cell=
+spacing=3D"0" role=3D"presentation" width=3D"600" bgcolor=3D"#ffffff">
+      <tr style=3D"background-color:#ffffff;">
+    <![endif]-->
+    <!--[if (mso)|(IE)]>
+  <td valign=3D"top" style=3D"width:600px;">
+<![endif]-->
+<!--[if gte mso 9]>
+  <table role=3D"presentation" width=3D"600" cellpadding=3D"0" cellspacing=
+=3D"0" style=3D"width:600px">
+<![endif]-->
+<div id=3D"module_1740505320836_0" class=3D"hse-column hse-size-12">
+    <table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" width=
+=3D"100%" class=3D"" style=3D""><tbody><tr><td class=3D"hs_padded" style=3D=
+"font-family:Arial, sans-serif; font-size:15px; color:#2e2e2e; word-break:b=
+reak-word; padding:10px 30px"><div id=3D"hs_cos_wrapper_module_174050532083=
+16" class=3D"hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_modul=
+e" style=3D"color: inherit; font-size: inherit; line-height: inherit;" data=
+-hs-cos-general-type=3D"widget" data-hs-cos-type=3D"module"><div id=3D"hs_c=
+os_wrapper_module_17405053208316_" class=3D"hs_cos_wrapper hs_cos_wrapper_w=
+idget hs_cos_wrapper_type_rich_text" style=3D"color: inherit; font-size: in=
+herit; line-height: inherit;" data-hs-cos-general-type=3D"widget" data-hs-c=
+os-type=3D"rich_text"><div data-v-4b98cb00=3D"" style=3D"mso-line-height-ru=
+le:exactly; line-height:150%">
+<h1 style=3D"margin:0; mso-line-height-rule:exactly; color:#480066; font-si=
+ze:15px; line-height:150%" data-v-4b98cb00=3D""><span style=3D"color: #4800=
+66;">America 250 and the Landscape of History Education</span></h1>
+</div>
+<p style=3D"mso-line-height-rule:exactly; line-height:150%"><em>Tuesday, Ma=
+rch 11 | Virtual</em></p>
+<p style=3D"mso-line-height-rule:exactly; line-height:150%">&nbsp;</p>
+<p style=3D"mso-line-height-rule:exactly; line-height:150%">Join iCivics Ch=
+ief Education Officer Emma Humphries and leading historians on Tuesday, Mar=
+ch 11, at 7:00 p.m. ET for an engaging discussion on how teachers are prepa=
+ring to use the 250th anniversary of the country=E2=80=99s founding to enga=
+ge students in civics and a deeper understanding of our past.&nbsp;</p>
+<p style=3D"mso-line-height-rule:exactly; line-height:150%">&nbsp;</p>
+<p style=3D"mso-line-height-rule:exactly; line-height:150%">Moderated by Sa=
+rah Weicksel from the American Historical Association, the panel will explo=
+re findings from AHA's groundbreaking report, <a href=3D"https://mail.icivi=
+cs.org/e3t/Ctc/W4+113/d2G-0t04/VVWsxp3mzsNvW7ZkB5c8WPgq7W5d86_w5sBkyXMBB8Vd=
+3qgyTW8wLKSR6lZ3pRW6dqCpb3FndTYW18wGY937XQFvW34TtJg8L3l3WW13DWKg4Cy0n2N8TgZ=
+xm9q22RW2QQWGG5-Rh5cW3RrVjN3CYrGgW5FxC2x5sSVmsW3L98k-2yGtj7VNGqs37hl2m_W18P=
+49z7B1B0KW1MdpfY7CddmzW7qb0xs3h7k7mW6nrM8G2n-1QCW6rPddx52QZJ4W6j-kFl4YmK61W=
+2NXKhM1LKTdvW3_dDHB11lNt2W6QFqz75rXCZXW71F64k44K5r7W5QrXTW5TY-QNW7vs2Jm4N7d=
+DGVZ1Yfn7kMYx-W2gBMJd1DWJmtW30zRWG7S0z-0VRDQXL3PkG-nW2vxN7D3FSQRqW4wB-dJ2cz=
+8RWf5XRZm204" rel=3D"noopener" style=3D"color:#ff5b00" data-hs-link-id=3D"0=
+" target=3D"_blank"><em>AMERICAN LESSON PLAN</em></a>, which surveyed 3,000=
+ secondary school teachers.&nbsp;</p></div></div></td></tr></tbody></table>
+</div>
+<!--[if gte mso 9]></table><![endif]-->
+<!--[if (mso)|(IE)]></td><![endif]-->
+    <!--[if (mso)|(IE)]></tr></table><![endif]-->
+    </div>
+  =20
+  </div>
+  <div id=3D"module_1740505660830" class=3D"hse-section" style=3D"padding-l=
+eft:10px; padding-right:10px">
+   =20
+   =20
+   =20
+    <!--[if !((mso)|(IE))]><!-- -->
+   =20
+      <div class=3D"hse-column-container" style=3D"min-width:280px; max-wid=
+th:600px; Margin-left:auto; Margin-right:auto; background-color:#ffffff" bg=
+color=3D"#ffffff">
+   =20
+    <!--<![endif]-->
+   =20
+   =20
+    <!--[if (mso)|(IE)]>
+     =20
+      <div class=3D"hse-column-container" style=3D"min-width:280px;max-widt=
+h:600px;width:100%;Margin-left:auto;Margin-right:auto;">
+     =20
+      <table align=3D"center" style=3D"width:600px;" cellpadding=3D"0" cell=
+spacing=3D"0" role=3D"presentation" width=3D"600" bgcolor=3D"#ffffff">
+      <tr style=3D"background-color:#ffffff;">
+    <![endif]-->
+    <!--[if (mso)|(IE)]>
+  <td valign=3D"top" style=3D"width:600px;">
+<![endif]-->
+<!--[if gte mso 9]>
+  <table role=3D"presentation" width=3D"600" cellpadding=3D"0" cellspacing=
+=3D"0" style=3D"width:600px">
+<![endif]-->
+<div id=3D"module_1740505660830_0" class=3D"hse-column hse-size-12">
+    <table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" width=
+=3D"100%" class=3D"" style=3D""><tbody><tr><td class=3D"hs_padded" style=3D=
+"font-family:Arial, sans-serif; font-size:15px; color:#2e2e2e; word-break:b=
+reak-word; padding:20px 20px 30px 32px"><div id=3D"hs_cos_wrapper_module_17=
+405056608247" class=3D"hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_=
+type_module" style=3D"color: inherit; font-size: inherit; line-height: inhe=
+rit;" data-hs-cos-general-type=3D"widget" data-hs-cos-type=3D"module"><tabl=
+e align=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D=
+"presentation" style=3D"border-collapse:separate!important">
+    <tbody><tr>
+      <td align=3D"center" valign=3D"middle" bgcolor=3D"#FF5B00" style=3D"f=
+ont-family:Arial, sans-serif; font-size:15px; color:#2e2e2e; word-break:bre=
+ak-word; border-radius:24px; cursor:auto; background-color:#FF5B00; mso-pad=
+ding-alt:12px 18px">
+        <a href=3D"https://mail.icivics.org/e3t/Ctc/W4+113/d2G-0t04/VVWsxp3=
+mzsNvW7ZkB5c8WPgq7W5d86_w5sBkyXMBB8Vd3qgyTW8wLKSR6lZ3l3W2BRSYB7sNSRDN79qClH=
+tGGDQW59t0fC3JHSVHW3dv9b01lGzLKW3ldbbK1d3gNMW2mF-Sg2RLvHQN2MRY6kM6JT0W1yDM9=
+Z79_BCtW6PLxsy7_wk-1W3dsQ-45WKzK3W64nRRF7bxvVZW8wtkbs4W99ggVPZCbz4qZQ_HW6cq=
+GbN9gvYkTW1kCMCR5Y3_d4W2-Q7k22g24cPW8HKyHX6cBTHrW4st-2K3xKbvXN1tqM-cH10G4W1=
+WvFBn8WRgzqVN20Br3q5c10W4ZQMHS5wSPgxW2yZd_r5Kpq8DW4mhmCC8ymP6_W2t6nFg36tdrH=
+W523sqW26tP7SW7J5FzF5btSgfVykngS8GYQg2f6stfl804" target=3D"_blank" style=3D=
+"color:#00a4bd; font-size:16px; font-family:Arial, sans-serif; Margin:0; te=
+xt-transform:none; text-decoration:none; padding:12px 18px; display:block" =
+data-hs-link-id=3D"0">
+          <strong style=3D"color:#ffffff;font-weight:bold;text-decoration:n=
+one;font-style:normal;">Register</strong>
+        </a>
+      </td>
+    </tr>
+  </tbody></table></div></td></tr></tbody></table>
+</div>
+<!--[if gte mso 9]></table><![endif]-->
+<!--[if (mso)|(IE)]></td><![endif]-->
+    <!--[if (mso)|(IE)]></tr></table><![endif]-->
+    </div>
+  =20
+  </div>
+  <div id=3D"section_1740508082826" class=3D"hse-section" style=3D"padding-=
+left:10px; padding-right:10px">
+   =20
+   =20
+   =20
+    <!--[if !((mso)|(IE))]><!-- -->
+   =20
+      <div class=3D"hse-column-container" style=3D"min-width:280px; max-wid=
+th:600px; Margin-left:auto; Margin-right:auto; background-color:#e0dee1" bg=
+color=3D"#e0dee1">
+   =20
+    <!--<![endif]-->
+   =20
+   =20
+    <!--[if (mso)|(IE)]>
+     =20
+      <div class=3D"hse-column-container" style=3D"min-width:280px;max-widt=
+h:600px;width:100%;Margin-left:auto;Margin-right:auto;">
+     =20
+      <table align=3D"center" style=3D"width:600px;" cellpadding=3D"0" cell=
+spacing=3D"0" role=3D"presentation" width=3D"600" bgcolor=3D"#e0dee1">
+      <tr style=3D"background-color:#e0dee1;">
+    <![endif]-->
+    <!--[if (mso)|(IE)]>
+  <td valign=3D"top" style=3D"width:600px;">
+<![endif]-->
+<!--[if gte mso 9]>
+  <table role=3D"presentation" width=3D"600" cellpadding=3D"0" cellspacing=
+=3D"0" style=3D"width:600px">
+<![endif]-->
+<div id=3D"column_1740508082827_0" class=3D"hse-column hse-size-12">
+    <table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" width=
+=3D"100%" class=3D"" style=3D""><tbody><tr><td class=3D"hs_padded" style=3D=
+"font-family:Arial, sans-serif; font-size:15px; color:#2e2e2e; word-break:b=
+reak-word; padding:10px 30px"><div id=3D"hs_cos_wrapper_module_174050808271=
+31" class=3D"hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_modul=
+e" style=3D"color: inherit; font-size: inherit; line-height: inherit;" data=
+-hs-cos-general-type=3D"widget" data-hs-cos-type=3D"module"><div id=3D"hs_c=
+os_wrapper_module_17405080827131_" class=3D"hs_cos_wrapper hs_cos_wrapper_w=
+idget hs_cos_wrapper_type_rich_text" style=3D"color: inherit; font-size: in=
+herit; line-height: inherit;" data-hs-cos-general-type=3D"widget" data-hs-c=
+os-type=3D"rich_text"><h2 style=3D"margin:0; mso-line-height-rule:exactly; =
+font-size:15px; line-height:150%; text-align:center" align=3D"center">&nbsp=
+;</h2>
+<h2 style=3D"margin:0; mso-line-height-rule:exactly; font-size:18px; line-h=
+eight:150%; text-align:center" align=3D"center">Want to stay up-to-date on =
+all things Civic Learning Week?</h2>
+<p style=3D"mso-line-height-rule:exactly; line-height:150%; text-align:cent=
+er" align=3D"center">Follow Civic Learning Week on <a href=3D"https://mail.=
+icivics.org/e3t/Ctc/W4+113/d2G-0t04/VVWsxp3mzsNvW7ZkB5c8WPgq7W5d86_w5sBkyXM=
+BB8Tl3qgyTW6N1vHY6lZ3ptW8-VmPY8DVh07W2hqpyV6q16nqW6-1sMh8G97RCW2HYkC15C3Bx7=
+W76sXw258Qt-bW61vYGN8ysVWVW1y6xZs8YKfZrW15x2PS95X3L0N5wnMMWWhlxKW33t0b61QYc=
+RyW4BWGRt6LrbmxW1LQKgL2R64zrW8WC4H01rgynzW5B2xdl32jLRNW17yv7l5TTPFTW47BLNp8=
+p_j-_W7hR6s_2C4q88W7vcdsK7CzLvRW5thDyZ4Jqz0-W6zwgKR9kJQBrW81QWtR6PQY6YVtL-T=
+63fcv0vf44Xlds04" rel=3D"noopener" style=3D"color:#ff5b00" data-hs-link-id=
+=3D"0" target=3D"_blank">X</a>, <a href=3D"https://mail.icivics.org/e3t/Ctc=
+/W4+113/d2G-0t04/VVWsxp3mzsNvW7ZkB5c8WPgq7W5d86_w5sBkyXMBB8Tl3qgyTW6N1vHY6l=
+Z3nzW5P2m-b2qF-TzW5HCCFm350RjXW54hDzN21wpPSW2J7vQt7h2gHdW6HSksB4vPMsGW97kh_=
+B82YKhyW85P9ln4blY-WV8S6-Y1BTJflW8svnyp8W7ZLmW2lLtxR50p_wbW2TmP302G3hXQMVCQ=
+TTc9_vnW1cDXFg3BWS5_W2LQtQg1SXk2SV9mpTH77rmlDW50HZtB5N2DwqW31g-8W7SsqvFW5xB=
+nJN5sCwPqW9dHKq4436-BPN4GlqFvyLS3RW8CP2WS8LHG8VW3zYyLq7w6_rSf98wb8004" rel=
+=3D"noopener" style=3D"color:#ff5b00" data-hs-link-id=3D"1" target=3D"_blan=
+k">Facebook</a>, and <a href=3D"https://mail.icivics.org/e3t/Ctc/W4+113/d2G=
+-0t04/VVWsxp3mzsNvW7ZkB5c8WPgq7W5d86_w5sBkyXMBB8Tl3qgyTW6N1vHY6lZ3pjW2GhjhK=
+7qk9hcW5chn0p3Cp05JVqpMyy12px9SW5DKBr-5DJ6jVW8X8DQf6Hf7YMW40LbDc40f9rPW3vsG=
+Mx6ZgNm3N7JQhMJ1MzBJN24CVLyWW3-7W1YVtSy2pbKhqW5hhyD410Myg4W6vz8Vp3_1bG-W8WQ=
+pWs9clTw0W4kBhQt3hXtPwN38KDm6p8N0HW2Rncks11pQ1lW4WgqH16HpDNvW2fXq4L3pR9x8W3=
+8k-0c5nCclCN4V6NjMb7lpYW10mhvk3CRB1_W1-xgFh10T4wyf78nn0W04" rel=3D"noopener=
+" style=3D"color:#ff5b00" data-hs-link-id=3D"0" target=3D"_blank">Instagram=
+</a>.</p>
+<p style=3D"mso-line-height-rule:exactly; line-height:150%; text-align:cent=
+er" align=3D"center">&nbsp;</p></div></div></td></tr></tbody></table>
+</div>
+<!--[if gte mso 9]></table><![endif]-->
+<!--[if (mso)|(IE)]></td><![endif]-->
+    <!--[if (mso)|(IE)]></tr></table><![endif]-->
+    </div>
+  =20
+  </div>
+  <div id=3D"section_17240793707984" class=3D"hse-section" style=3D"padding=
+-left:10px; padding-right:10px">
+   =20
+   =20
+   =20
+    <!--[if !((mso)|(IE))]><!-- -->
+   =20
+      <div class=3D"hse-column-container" style=3D"min-width:280px; max-wid=
+th:600px; Margin-left:auto; Margin-right:auto; background-color:#480066" bg=
+color=3D"#480066">
+   =20
+    <!--<![endif]-->
+   =20
+   =20
+    <!--[if (mso)|(IE)]>
+     =20
+      <div class=3D"hse-column-container" style=3D"min-width:280px;max-widt=
+h:600px;width:100%;Margin-left:auto;Margin-right:auto;">
+     =20
+      <table align=3D"center" style=3D"width:600px;" cellpadding=3D"0" cell=
+spacing=3D"0" role=3D"presentation" width=3D"600" bgcolor=3D"#480066">
+      <tr style=3D"background-color:#480066;">
+    <![endif]-->
+    <!--[if (mso)|(IE)]>
+  <td valign=3D"top" style=3D"width:450px;">
+<![endif]-->
+<!--[if gte mso 9]>
+  <table role=3D"presentation" width=3D"450" cellpadding=3D"0" cellspacing=
+=3D"0" style=3D"width:450px">
+<![endif]-->
+<div id=3D"column-1724079370798-0" class=3D"hse-column hse-size-9">
+    <table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" width=
+=3D"100%" class=3D"" style=3D""><tbody><tr><td class=3D"hs_padded" style=3D=
+"font-family:Arial, sans-serif; font-size:15px; color:#2e2e2e; word-break:b=
+reak-word; padding:20px 30px 10px"><div id=3D"hs_cos_wrapper_module_1724079=
+3707972" class=3D"hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_=
+module" style=3D"color: inherit; font-size: inherit; line-height: inherit;"=
+ data-hs-cos-general-type=3D"widget" data-hs-cos-type=3D"module"><div id=3D=
+"hs_cos_wrapper_module_17240793707972_" class=3D"hs_cos_wrapper hs_cos_wrap=
+per_widget hs_cos_wrapper_type_rich_text" style=3D"color: inherit; font-siz=
+e: inherit; line-height: inherit;" data-hs-cos-general-type=3D"widget" data=
+-hs-cos-type=3D"rich_text"><p style=3D"mso-line-height-rule:exactly; font-w=
+eight:bold; font-size:18px; line-height:150%"><span style=3D"color: #ffffff=
+;">Have a question about iCivics or need help navigating our website? Visit=
+ our <a href=3D"https://mail.icivics.org/e3t/Ctc/W4+113/d2G-0t04/VVWsxp3mzs=
+NvW7ZkB5c8WPgq7W5d86_w5sBkyXMBB8Tl3qgyTW6N1vHY6lZ3mjW560zSP8cG4RjW3sG6pZ1kP=
+Rh7W5knYl11MWL02W6cwj7p4snwBSW4WGYZb8llRf4W9cYbT53LPTmhW5m6vgW78vjdfW6g0Fms=
+2109dLW7HFNQn8xVDY7W3-qWzV7cQLHGW1h2Vs57grMRWW67PnPR9gVynxW9f8Cx180KpFtW8nW=
+0VJ8lpwSBN22HTSjwMZFqW3Q0nzw3QmNPDW76NC5428xLg6W1-qKsk6D4vMsW3fY6FH5w3tM8M-=
+l8kGY-lwKW1hHL5W2wlcrbV_R0Jl8C2HrXf4XFBb804" style=3D"color:#ffffff; font-w=
+eight:bold" rel=3D"noopener" data-hs-link-id=3D"0" target=3D"_blank">Suppor=
+t Desk.</a></span></p></div></div></td></tr></tbody></table>
+</div>
+<!--[if gte mso 9]></table><![endif]-->
+<!--[if (mso)|(IE)]></td><![endif]-->
+<!--[if (mso)|(IE)]>
+  <td valign=3D"top" style=3D"width:150px;">
+<![endif]-->
+<!--[if gte mso 9]>
+  <table role=3D"presentation" width=3D"150" cellpadding=3D"0" cellspacing=
+=3D"0" style=3D"width:150px">
+<![endif]-->
+<div id=3D"column-1724079370798-1" class=3D"hse-column hse-size-3">
+  <div id=3D"hs_cos_wrapper_module_17240793707973" class=3D"hs_cos_wrapper =
+hs_cos_wrapper_widget hs_cos_wrapper_type_module" style=3D"color: inherit; =
+font-size: inherit; line-height: inherit;" data-hs-cos-general-type=3D"widg=
+et" data-hs-cos-type=3D"module"><table class=3D"hse-image-wrapper" role=3D"=
+presentation" width=3D"100%" cellpadding=3D"0" cellspacing=3D"0">
+  <tbody>
+    <tr>
+      <td class=3D"hs_padded" align=3D"right" valign=3D"top" style=3D"font-=
+family:Arial, sans-serif; color:#2e2e2e; word-break:break-word; text-align:=
+right; padding:10px 20px; font-size:0px">
+        <img alt=3D"Screenshot (160)" src=3D"https://mail.icivics.org/hs-fs=
+/hubfs/Screenshot%20(160).png?width=3D220&amp;upscale=3Dtrue&amp;name=3DScr=
+eenshot%20(160).png" style=3D"outline:none; text-decoration:none; max-width=
+:100%; font-size:16px" width=3D"110" align=3D"middle">
+      </td>
+    </tr>
+  </tbody>
+</table></div>
+</div>
+<!--[if gte mso 9]></table><![endif]-->
+<!--[if (mso)|(IE)]></td><![endif]-->
+    <!--[if (mso)|(IE)]></tr></table><![endif]-->
+    </div>
+  =20
+  </div>
+  <div id=3D"section_17240793731096" class=3D"hse-section" style=3D"padding=
+-left:10px; padding-right:10px">
+   =20
+   =20
+   =20
+    <!--[if !((mso)|(IE))]><!-- -->
+   =20
+      <div class=3D"hse-column-container" style=3D"min-width:280px; max-wid=
+th:600px; Margin-left:auto; Margin-right:auto; background-color:#480066" bg=
+color=3D"#480066">
+   =20
+    <!--<![endif]-->
+   =20
+   =20
+    <!--[if (mso)|(IE)]>
+     =20
+      <div class=3D"hse-column-container" style=3D"min-width:280px;max-widt=
+h:600px;width:100%;Margin-left:auto;Margin-right:auto;">
+     =20
+      <table align=3D"center" style=3D"width:600px;" cellpadding=3D"0" cell=
+spacing=3D"0" role=3D"presentation" width=3D"600" bgcolor=3D"#480066">
+      <tr style=3D"background-color:#480066;">
+    <![endif]-->
+    <!--[if (mso)|(IE)]>
+  <td valign=3D"top" style=3D"width:600px;">
+<![endif]-->
+<!--[if gte mso 9]>
+  <table role=3D"presentation" width=3D"600" cellpadding=3D"0" cellspacing=
+=3D"0" style=3D"width:600px">
+<![endif]-->
+<div id=3D"column-1724079373109-0" class=3D"hse-column hse-size-12">
+    <table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" width=
+=3D"100%" class=3D"" style=3D""><tbody><tr><td class=3D"hs_padded" style=3D=
+"font-family:Arial, sans-serif; font-size:15px; color:#2e2e2e; word-break:b=
+reak-word; padding:5px 20px 20px 32px"><div id=3D"hs_cos_wrapper_module_172=
+40793731095" class=3D"hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_t=
+ype_module" style=3D"color: inherit; font-size: inherit; line-height: inher=
+it;" data-hs-cos-general-type=3D"widget" data-hs-cos-type=3D"module"><table=
+ align=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"=
+presentation" style=3D"border-collapse:separate!important">
+    <tbody><tr>
+      <td align=3D"center" valign=3D"middle" bgcolor=3D"#BD26BF" style=3D"f=
+ont-family:Arial, sans-serif; font-size:15px; color:#2e2e2e; word-break:bre=
+ak-word; border-radius:24px; cursor:auto; background-color:#BD26BF; mso-pad=
+ding-alt:12px 18px">
+        <a href=3D"https://mail.icivics.org/e3t/Ctc/W4+113/d2G-0t04/VVWsxp3=
+mzsNvW7ZkB5c8WPgq7W5d86_w5sBkyXMBB8Tl3qgyTW6N1vHY6lZ3nNW9f-4YX6hDZv5W7g7dSF=
+3jRZ6hW6Rfv2L7rX8PpW1b9Bcs8G7B5rW7vM7n25LyQTMW6fMxPY14nWSqN8rrJvQmX27zW698X=
+w62LWzLpW3-tvkm2CtTjtVKrHtM17fYWQN4mxmBY8lXkKN3NpkhfDkr9GVZ3Wjv7cMZYsW7rzb9=
+_4ndVP5W1rQq2t89jP3WW8tNhwL1gxLvtW787pmT9gPZT2W35KglP53cN89W44h6908z7k4LW6T=
+pRPM6Ff-ZqW5YRHRM7v2bnyW6gM_4Q3XvcYkf5G196j04" target=3D"_blank" style=3D"c=
+olor:#00a4bd; font-size:16px; font-family:Arial, sans-serif; Margin:0; text=
+-transform:none; text-decoration:none; padding:12px 18px; display:block" da=
+ta-hs-link-id=3D"0">
+          <strong style=3D"color:#ffffff;font-weight:bold;text-decoration:n=
+one;font-style:normal;">Visit Our Support Desk</strong>
+        </a>
+      </td>
+    </tr>
+  </tbody></table></div></td></tr></tbody></table>
+</div>
+<!--[if gte mso 9]></table><![endif]-->
+<!--[if (mso)|(IE)]></td><![endif]-->
+    <!--[if (mso)|(IE)]></tr></table><![endif]-->
+    </div>
+  =20
+  </div>
+  <div id=3D"section-13" class=3D"hse-section" style=3D"padding-left:10px; =
+padding-right:10px">
+   =20
+   =20
+   =20
+    <!--[if !((mso)|(IE))]><!-- -->
+   =20
+      <div class=3D"hse-column-container" style=3D"min-width:280px; max-wid=
+th:600px; Margin-left:auto; Margin-right:auto; background-color:#e0dee1" bg=
+color=3D"#e0dee1">
+   =20
+    <!--<![endif]-->
+   =20
+   =20
+    <!--[if (mso)|(IE)]>
+     =20
+      <div class=3D"hse-column-container" style=3D"min-width:280px;max-widt=
+h:600px;width:100%;Margin-left:auto;Margin-right:auto;">
+     =20
+      <table align=3D"center" style=3D"width:600px;" cellpadding=3D"0" cell=
+spacing=3D"0" role=3D"presentation" width=3D"600" bgcolor=3D"#e0dee1">
+      <tr style=3D"background-color:#e0dee1;">
+    <![endif]-->
+    <!--[if (mso)|(IE)]>
+  <td valign=3D"top" style=3D"width:600px;">
+<![endif]-->
+<!--[if gte mso 9]>
+  <table role=3D"presentation" width=3D"600" cellpadding=3D"0" cellspacing=
+=3D"0" style=3D"width:600px">
+<![endif]-->
+<div id=3D"column-13-0" class=3D"hse-column hse-size-12">
+    <table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" width=
+=3D"100%" class=3D"" style=3D""><tbody><tr><td class=3D"hs_padded" style=3D=
+"font-family:Arial, sans-serif; font-size:15px; color:#2e2e2e; word-break:b=
+reak-word; padding:20px 20px 10px"><div id=3D"hs_cos_wrapper_module-13-0-0"=
+ class=3D"hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_module" =
+style=3D"color: inherit; font-size: inherit; line-height: inherit;" data-hs=
+-cos-general-type=3D"widget" data-hs-cos-type=3D"module"><table role=3D"pre=
+sentation" align=3D"center" style=3D"width: auto; text-align: center;" clas=
+s=3D"hs_cos_wrapper_type_social_module">
+  <tbody>
+    <tr align=3D"center">
+      <td class=3D"social-network-cell" style=3D"font-family:Arial, sans-se=
+rif; font-size:15px; color:#2e2e2e; word-break:break-word">
+        <table role=3D"presentation" align=3D"center" style=3D"width: auto;=
+ text-align: center;" class=3D"hs_cos_wrapper_type_social_module_single">
+          <tbody>
+            <tr align=3D"center">
+              <td class=3D"display_block_on_small_screens" style=3D"font-fa=
+mily:Arial, sans-serif; font-size:15px; color:#2e2e2e; word-break:break-wor=
+d; padding:8px 7px; line-height:1; vertical-align:middle" valign=3D"middle"=
+>
+                <a href=3D"https://mail.icivics.org/e3t/Ctc/W4+113/d2G-0t04=
+/VVWsxp3mzsNvW7ZkB5c8WPgq7W5d86_w5sBkyXMBB8SM5nR32W5BWr2F6lZ3pvW4LJTvv2KPzV=
+bW4m3CqN8S6B_BN2v-gvJpYjnRW4YdDbv1F74qbW1PMYVY19Yw_MW1k4m1r1ltCX9W4x5tYR71w=
+2CXW5CGQc27PwSv1W7zzZY115LhWbV3D_yn5jrDRwN5KWY4Pdnr81N6MJmy1sC4LwW54zyd05Fn=
+TqWW6FhClC5bsPgqW3jtrTR2sjM8LW2n9Zp88KD2FfVd2gt14TcsJTV3Fwrg2BMWd0VCNh8p4Vj=
+-PFW4z8MV488sY79W8kwFJ23Y5sPwW7J129m4p0p3HW5kFQbw3dTnY_W8z4GJV63DFksW3JLBrg=
+2h1lXtW2xVCBG9g8VQLW5RMGDD4Mfk57W5PrbK77ZpDkWW8nB-Th6zGD7BVvbQ3v3B7RxCN6WP6=
+2sTGb3yVlrbmR2PN5JsW3dT07R4vGf4dW1yMbnv2ygCT1f7Vym1q04" style=3D"color:#00a=
+4bd; text-decoration:none !important" data-hs-link-id=3D"0" target=3D"_blan=
+k"><img src=3D"https://mail.icivics.org/hs-fs/hubfs/iCivics-Facebook-1.png?=
+height=3D40&amp;upscale=3Dtrue&amp;name=3DiCivics-Facebook-1.png" alt=3D"iC=
+ivics-Facebook-1" height=3D"20" style=3D"outline:none; text-decoration:none=
+; border:none; width:auto!important; height:20px!important; vertical-align:=
+middle" valign=3D"middle" width=3D"auto">
+                </a>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </td><td class=3D"social-network-cell" style=3D"font-family:Arial, sa=
+ns-serif; font-size:15px; color:#2e2e2e; word-break:break-word">
+        <table role=3D"presentation" align=3D"center" style=3D"width: auto;=
+ text-align: center;" class=3D"hs_cos_wrapper_type_social_module_single">
+          <tbody>
+            <tr align=3D"center">
+              <td class=3D"display_block_on_small_screens" style=3D"font-fa=
+mily:Arial, sans-serif; font-size:15px; color:#2e2e2e; word-break:break-wor=
+d; padding:8px 7px; line-height:1; vertical-align:middle" valign=3D"middle"=
+>
+                <a  href=3D"https://mail.icivics.org/e3t/Ctc/W4+113/d2G-0t0=
+4/VVWsxp3mzsNvW7ZkB5c8WPgq7W5d86_w5sBkyXMBB8T23qgyTW69sMD-6lZ3kSN6c5Jlmbj2M=
+nN932_2DtMRLxW7QRSsw6pPj8MW5-PdvZ4SPJ43W3Ns36d3dlMC-W6P9b6j7_Q2ChW4vb64r4Zv=
+db4W45DK0x1MsB9MW3LBL2M4b6Tt_W6XW4DF8-B1QJW4NWrR45lJwlfW1PsVf55r-BvqW9dNLQn=
+2KlnldVCpLpd4vzXvcW2-0bTy3MTBMsV4Sx8f4hjvk9VRh2Z66XT_29W3b4nP77Th94jW5RznHs=
+4RBsn4W65GBn72gNtLCf760CcT04" style=3D"color:#00a4bd; text-decoration:none =
+!important" data-hs-link-id=3D"0" target=3D"_blank"><img src=3D"https://mai=
+l.icivics.org/hs-fs/hubfs/iCivics-X-gray-1.png?height=3D40&amp;upscale=3Dtr=
+ue&amp;name=3DiCivics-X-gray-1.png" alt=3D"iCivics-X-gray-1" height=3D"20" =
+style=3D"outline:none; text-decoration:none; border:none; width:auto!import=
+ant; height:20px!important; vertical-align:middle" valign=3D"middle" width=
+=3D"auto">
+                </a>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </td><td class=3D"social-network-cell" style=3D"font-family:Arial, sa=
+ns-serif; font-size:15px; color:#2e2e2e; word-break:break-word">
+        <table role=3D"presentation" align=3D"center" style=3D"width: auto;=
+ text-align: center;" class=3D"hs_cos_wrapper_type_social_module_single">
+          <tbody>
+            <tr align=3D"center">
+              <td class=3D"display_block_on_small_screens" style=3D"font-fa=
+mily:Arial, sans-serif; font-size:15px; color:#2e2e2e; word-break:break-wor=
+d; padding:8px 7px; line-height:1; vertical-align:middle" valign=3D"middle"=
+>
+                <a href=3D"https://mail.icivics.org/e3t/Ctc/W4+113/d2G-0t04=
+/VVWsxp3mzsNvW7ZkB5c8WPgq7W5d86_w5sBkyXMBB8Tl3qgyTW6N1vHY6lZ3mTW5d4dxt2CF3G=
+7W2Wml402KXtNbVCXWZF7zkHPRN7f4zDMHsstMW3zyvLs3pj8skW45d6lw8kBzdFW1z31dc5gJc=
+xXW2-MKts7sW_PQN5rJDrDxThCRW8rSPx_7Y65tCN3Trvyz2ktDrW5tDxM07r9HPvW4rxQYN35b=
+YvRW3s0dCK6TrfblW6JH4hr7hCTxVVjjy7k7rRTXWW42B5Cp92k4nhW1DLVw02nBpYhW45d4g-9=
+9m1yrW4t7fz632CNSKW7tDVqq26C0wHW8J5y4b4jn0Bxf7JJ4m604" style=3D"color:#00a4=
+bd; text-decoration:none !important" data-hs-link-id=3D"0" target=3D"_blank=
+"><img src=3D"https://mail.icivics.org/hs-fs/hubfs/iCivics-Instagram-gray.p=
+ng?height=3D40&amp;upscale=3Dtrue&amp;name=3DiCivics-Instagram-gray.png" al=
+t=3D"iCivics-Instagram-gray" height=3D"20" style=3D"outline:none; text-deco=
+ration:none; border:none; width:auto!important; height:20px!important; vert=
+ical-align:middle" valign=3D"middle" width=3D"auto">
+                </a>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </td><td class=3D"social-network-cell" style=3D"font-family:Arial, sa=
+ns-serif; font-size:15px; color:#2e2e2e; word-break:break-word">
+        <table role=3D"presentation" align=3D"center" style=3D"width: auto;=
+ text-align: center;" class=3D"hs_cos_wrapper_type_social_module_single">
+          <tbody>
+            <tr align=3D"center">
+              <td class=3D"display_block_on_small_screens" style=3D"font-fa=
+mily:Arial, sans-serif; font-size:15px; color:#2e2e2e; word-break:break-wor=
+d; padding:8px 7px; line-height:1; vertical-align:middle" valign=3D"middle"=
+>
+                <a href=3D"https://mail.icivics.org/e3t/Ctc/W4+113/d2G-0t04=
+/VVWsxp3mzsNvW7ZkB5c8WPgq7W5d86_w5sBkyXMBB8TF3qgyTW7lCdLW6lZ3nKW1nLxVL6ghWM=
+hW357-TD61B0nwW44QP6P14z7vJW3Tv1-l3HmFfFW5VyZWm3cqcjjW5PR8jG3vWkqZW5QnrFk4d=
+hk8QW3w3cYw2JGl56W7Lhp-N34X3wGW20Dm-Z5f7ssVVjvMcZ5SS1fwW5kgh443Sg1tVW965clw=
+50c34mW3lPQ8g2rWQ4lW400x-63nrxPYW7f8Xnk7S2lmnW7MKrNH1YD1VwW3MlB3G8DJDqmW98S=
+4Lj2mgscfW40pC4w2Z3K1SW9fnwX14fr4rFW1jw9Yj6TmwxbW3dhsxF1qhRcyW7Nhn2w5hh0cBf=
+4C5tLb04" style=3D"color:#00a4bd; text-decoration:none !important" data-hs-=
+link-id=3D"0" target=3D"_blank"><img src=3D"https://mail.icivics.org/hs-fs/=
+hubfs/iCivics-LinkedIn-gray.png?height=3D40&amp;upscale=3Dtrue&amp;name=3Di=
+Civics-LinkedIn-gray.png" alt=3D"iCivics-LinkedIn-gray" height=3D"20" style=
+=3D"outline:none; text-decoration:none; border:none; width:auto!important; =
+height:20px!important; vertical-align:middle" valign=3D"middle" width=3D"au=
+to">
+                </a>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </td>
+    </tr>
+  </tbody>
+</table>
+</div></td></tr></tbody></table>
+</div>
+<!--[if gte mso 9]></table><![endif]-->
+<!--[if (mso)|(IE)]></td><![endif]-->
+    <!--[if (mso)|(IE)]></tr></table><![endif]-->
+    </div>
+  =20
+  </div>
+  <div id=3D"section_17240738510663" class=3D"hse-section" style=3D"padding=
+-left:10px; padding-right:10px">
+   =20
+   =20
+   =20
+    <!--[if !((mso)|(IE))]><!-- -->
+   =20
+      <div class=3D"hse-column-container" style=3D"min-width:280px; max-wid=
+th:600px; Margin-left:auto; Margin-right:auto; background-color:#e0dee1" bg=
+color=3D"#e0dee1">
+   =20
+    <!--<![endif]-->
+   =20
+   =20
+    <!--[if (mso)|(IE)]>
+     =20
+      <div class=3D"hse-column-container" style=3D"min-width:280px;max-widt=
+h:600px;width:100%;Margin-left:auto;Margin-right:auto;">
+     =20
+      <table align=3D"center" style=3D"width:600px;" cellpadding=3D"0" cell=
+spacing=3D"0" role=3D"presentation" width=3D"600" bgcolor=3D"#e0dee1">
+      <tr style=3D"background-color:#e0dee1;">
+    <![endif]-->
+    <!--[if (mso)|(IE)]>
+  <td valign=3D"top" style=3D"width:600px;">
+<![endif]-->
+<!--[if gte mso 9]>
+  <table role=3D"presentation" width=3D"600" cellpadding=3D"0" cellspacing=
+=3D"0" style=3D"width:600px">
+<![endif]-->
+<div id=3D"column-1724073851065-0" class=3D"hse-column hse-size-12">
+    <table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" width=
+=3D"100%" class=3D"" style=3D""><tbody><tr><td class=3D"hs_padded" style=3D=
+"font-family:Arial, sans-serif; font-size:15px; color:#2e2e2e; word-break:b=
+reak-word; padding:10px 20px 0px"><div id=3D"hs_cos_wrapper_module_17240738=
+927232" class=3D"hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_m=
+odule" style=3D"color: inherit; font-size: inherit; line-height: inherit;" =
+data-hs-cos-general-type=3D"widget" data-hs-cos-type=3D"module"><div id=3D"=
+hs_cos_wrapper_module_17240738927232_" class=3D"hs_cos_wrapper hs_cos_wrapp=
+er_widget hs_cos_wrapper_type_rich_text" style=3D"color: inherit; font-size=
+: inherit; line-height: inherit;" data-hs-cos-general-type=3D"widget" data-=
+hs-cos-type=3D"rich_text"><h2 style=3D"margin:0; mso-line-height-rule:exact=
+ly; text-align:center; font-size:11px; line-height:150%; font-weight:bold" =
+align=3D"center">iCivics Education is a division of</h2></div></div></td></=
+tr></tbody></table>
+<div id=3D"hs_cos_wrapper_module_17240738510652" class=3D"hs_cos_wrapper hs=
+_cos_wrapper_widget hs_cos_wrapper_type_module" style=3D"color: inherit; fo=
+nt-size: inherit; line-height: inherit;" data-hs-cos-general-type=3D"widget=
+" data-hs-cos-type=3D"module"><table class=3D"hse-image-wrapper" role=3D"pr=
+esentation" width=3D"100%" cellpadding=3D"0" cellspacing=3D"0">
+  <tbody>
+    <tr>
+      <td class=3D"hs_padded" align=3D"center" valign=3D"top" style=3D"font=
+-family:Arial, sans-serif; color:#2e2e2e; word-break:break-word; text-align=
+:center; padding:10px 20px; font-size:0px">
+        <a href=3D"https://mail.icivics.org/e3t/Ctc/W4+113/d2G-0t04/VVWsxp3=
+mzsNvW7ZkB5c8WPgq7W5d86_w5sBkyXMBB8T23qgyTW69sMD-6lZ3mSW4m7J3h7qG37gW1-LFXz=
+7jZlDcW666DR42mxjWrW8XvQNJ4yphdRW74czhZ4t7ZYwW40YPxX8hr_DYW5SszCf3K8lb1W30f=
+Wvk5NV9_RVs_9Dc5dM2MsVFjLcw536zdsW3bvB5l4K30_YW7_X5zf5dyrSLN8h0SsSlfCyWW9jw=
+Gpm9c6JLCW2rPQKG2CQdK-W593C8329ZcSQW73zhlz75vtX8W2G-Bhm5hw5zTW2VGNg84JxwVJN=
+4LYp2v1zS-gf6GLD-d04" target=3D"_blank" style=3D"color:#00a4bd" data-hs-lin=
+k-id=3D"0">
+        <img alt=3D"iCivics_Logo_Rebrand" src=3D"https://mail.icivics.org/h=
+s-fs/hubfs/iCivics_Logo_Rebrand.png?width=3D330&amp;upscale=3Dtrue&amp;name=
+=3DiCivics_Logo_Rebrand.png" style=3D"outline:none; text-decoration:none; b=
+order:none; max-width:100%; font-size:16px" width=3D"165" align=3D"middle">
+        </a>
+      </td>
+    </tr>
+  </tbody>
+</table></div>
+</div>
+<!--[if gte mso 9]></table><![endif]-->
+<!--[if (mso)|(IE)]></td><![endif]-->
+    <!--[if (mso)|(IE)]></tr></table><![endif]-->
+    </div>
+  =20
+  </div>
+  <div id=3D"section-15" class=3D"hse-section" style=3D"padding-left:10px; =
+padding-right:10px">
+   =20
+   =20
+   =20
+    <!--[if !((mso)|(IE))]><!-- -->
+   =20
+      <div class=3D"hse-column-container" style=3D"min-width:280px; max-wid=
+th:600px; Margin-left:auto; Margin-right:auto; background-color:#e0dee1" bg=
+color=3D"#e0dee1">
+   =20
+    <!--<![endif]-->
+   =20
+   =20
+    <!--[if (mso)|(IE)]>
+     =20
+      <div class=3D"hse-column-container" style=3D"min-width:280px;max-widt=
+h:600px;width:100%;Margin-left:auto;Margin-right:auto;">
+     =20
+      <table align=3D"center" style=3D"width:600px;" cellpadding=3D"0" cell=
+spacing=3D"0" role=3D"presentation" width=3D"600" bgcolor=3D"#e0dee1">
+      <tr style=3D"background-color:#e0dee1;">
+    <![endif]-->
+    <!--[if (mso)|(IE)]>
+  <td valign=3D"top" style=3D"width:600px;">
+<![endif]-->
+<!--[if gte mso 9]>
+  <table role=3D"presentation" width=3D"600" cellpadding=3D"0" cellspacing=
+=3D"0" style=3D"width:600px">
+<![endif]-->
+<div id=3D"column-15-0" class=3D"hse-column hse-size-12">
+    <table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" width=
+=3D"100%" class=3D"" style=3D""><tbody><tr><td class=3D"hs_padded" style=3D=
+"font-family:Arial, sans-serif; font-size:15px; color:#2e2e2e; word-break:b=
+reak-word; padding:10px 20px"><div id=3D"hs_cos_wrapper_module-15-0-0" clas=
+s=3D"hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_module" style=
+=3D"color: inherit; font-size: inherit; line-height: inherit;" data-hs-cos-=
+general-type=3D"widget" data-hs-cos-type=3D"module"><div id=3D"hs_cos_wrapp=
+er_module-15-0-0_" class=3D"hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wra=
+pper_type_rich_text" style=3D"color: inherit; font-size: inherit; line-heig=
+ht: inherit;" data-hs-cos-general-type=3D"widget" data-hs-cos-type=3D"rich_=
+text"><div style=3D"mso-line-height-rule:exactly; line-height:150%">
+<div style=3D"mso-line-height-rule:exactly; line-height:150%">
+<div data-hs-cos-general-type=3D"widget" data-hs-cos-type=3D"module" style=
+=3D"mso-line-height-rule:exactly; line-height:150%">
+<div data-hs-cos-general-type=3D"widget" data-hs-cos-type=3D"rich_text" sty=
+le=3D"mso-line-height-rule:exactly; line-height:150%">
+<p style=3D"mso-line-height-rule:exactly; text-align:center; line-height:15=
+0%; font-size:13px" align=3D"center"><span style=3D"color: #480066;"><em>iC=
+ivics is a nonpartisan organization dedicated to advancing civic learning s=
+o young people have the confidence to shape the world around them and belie=
+ve in our country=E2=80=99s future.</em></span></p>
+</div>
+</div>
+</div>
+</div></div></div></td></tr></tbody></table>
+</div>
+<!--[if gte mso 9]></table><![endif]-->
+<!--[if (mso)|(IE)]></td><![endif]-->
+    <!--[if (mso)|(IE)]></tr></table><![endif]-->
+    </div>
+  =20
+  </div>
+  <div id=3D"section-16" class=3D"hse-section hse-section-last" style=3D"pa=
+dding-left:10px; padding-right:10px">
+   =20
+   =20
+   =20
+    <!--[if !((mso)|(IE))]><!-- -->
+   =20
+      <div class=3D"hse-column-container" style=3D"min-width:280px; max-wid=
+th:600px; Margin-left:auto; Margin-right:auto; background-color:#e0dee1" bg=
+color=3D"#e0dee1">
+   =20
+    <!--<![endif]-->
+   =20
+   =20
+    <!--[if (mso)|(IE)]>
+     =20
+      <div class=3D"hse-column-container" style=3D"min-width:280px;max-widt=
+h:600px;width:100%;Margin-left:auto;Margin-right:auto;">
+     =20
+      <table align=3D"center" style=3D"width:600px;" cellpadding=3D"0" cell=
+spacing=3D"0" role=3D"presentation" width=3D"600" bgcolor=3D"#e0dee1">
+      <tr style=3D"background-color:#e0dee1;">
+    <![endif]-->
+    <!--[if (mso)|(IE)]>
+  <td valign=3D"top" style=3D"width:600px;">
+<![endif]-->
+<!--[if gte mso 9]>
+  <table role=3D"presentation" width=3D"600" cellpadding=3D"0" cellspacing=
+=3D"0" style=3D"width:600px">
+<![endif]-->
+<div id=3D"column-16-0" class=3D"hse-column hse-size-12">
+    <table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" width=
+=3D"100%" class=3D"" style=3D""><tbody><tr><td class=3D"hs_padded" style=3D=
+"font-family:Arial, sans-serif; font-size:15px; color:#2e2e2e; word-break:b=
+reak-word; padding:10px 20px 20px"><div id=3D"hs_cos_wrapper_module-16-0-0"=
+ class=3D"hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_module" =
+style=3D"color: inherit; font-size: inherit; line-height: inherit;" data-hs=
+-cos-general-type=3D"widget" data-hs-cos-type=3D"module"><table role=3D"pre=
+sentation" class=3D"hse-footer hse-secondary" width=3D"100%" cellpadding=3D=
+"0" cellspacing=3D"0" style=3D"font-family:Arial, sans-serif; font-size:12p=
+x; line-height:135%; color:#23496d; margin-bottom:0; padding:0">
+  <tbody>
+    <tr>
+      <td align=3D"center" valign=3D"top" style=3D"font-family:Arial, sans-=
+serif; font-size:15px; color:#2e2e2e; word-break:break-word; text-align:cen=
+ter; margin-bottom:0; line-height:135%; padding:10px 20px">
+          <p style=3D"font-size: 12px; line-height: 125%;"><span style=3D"c=
+olor: #480066;">iCivics, 1035 Cambridge Street, Suite 1, Cambridge, MA 0214=
+1</span></p>
+<p style=3D"font-size: 12px; line-height: 125%;"><span style=3D"color: #480=
+066;">617-356-8311 | <a href=3D"https://mail.icivics.org/e3t/Ctc/W4+113/d2G=
+-0t04/VVWsxp3mzsNvW7ZkB5c8WPgq7W5d86_w5sBkyXMBB8Tl3qgyTW6N1vHY6lZ3mkW9kyQLT=
+3vmB-hW1RZzmb5ln7gKW9m4Jxc4Rgh9NW7YK6WP8lGhMrW6MqR1n1yxxL3VdhR1W7dP0c2W3D53=
+x_1Df57fW3RK7gT4qTYdDW1CfJSb4qrW0HW6xnjg45-mLm6VZCLvP89XzldW1bgjPz5RgF5cW2K=
+pPhH5QFG70N7yG-xvC57vKW6WGPYg1KBMWVW7cpLDx65yXwqW5Zvxyr2nfHfwN6mkJp6Ww3xRW4=
+64GNv8VgzJHW4vG4cN6vRNf_W8qTMvt5vKdlFW1MTkDB3zTjXbf61Y00004" style=3D"color=
+:#480066" rel=3D"noopener" data-hs-link-id=3D"0" target=3D"_blank">icivics.=
+org</a></span></p>
+<p style=3D"font-size: 12px; line-height: 125%;">&nbsp;</p>
+<p style=3D"font-size: 12px; line-height: 125%;"><span style=3D"color: #480=
+066;"><a href=3D"https://mail.icivics.org/e3t/Ctc/W4+113/d2G-0t04/VVWsxp3mz=
+sNvW7ZkB5c8WPgq7W5d86_w5sBkyXMBB8TF3qgyTW7lCdLW6lZ3q6W1XL5Fl2X6_1nW8Gb6vb3b=
+P5mmW7lT0Cz85cxs9W3d7jVp76g9HTW8GBh4q3SzrJXVJWnlT6JRCDxM80M24CPkHXW8Y60v88H=
+FzTqW21mp8N7H0TJPW4bDLXp8l3P7hW6sr2dc27CNx_N84Rk7NCpZPcW7DqY4D76xnG2W8YKPzp=
+1Xqw2NN3ywR30yNxZDN3zR3zPrtrx_W6GfCl25sbPkyW8ytwnQ81NXjnW4FpmgX66cp2PW6s7SQ=
+f4_q4scN5vRvxcXyZqBN3TD4s1Z3qTyW82D-b-4y7R7lW6Bd84P6Lhk5gf2jz31g04" style=
+=3D"color:#480066" rel=3D"noopener" data-hs-link-id=3D"0" target=3D"_blank"=
+>statement of academic integrity</a> | <a href=3D"https://mail.icivics.org/=
+e3t/Ctc/W4+113/d2G-0t04/VVWsxp3mzsNvW7ZkB5c8WPgq7W5d86_w5sBkyXMBB8Tl3qgyTW6=
+N1vHY6lZ3kCW1L4zdy4jR8TYW81LsH287XKX1M5CYK3YFzZJW7M7vDP4PY3FhN6zKQ4N2NmH6W3=
+JlPYq9lw6NKW4XQMr760VlCfW2Gwf239crTSYW5PVLjq5ClVvjVV3T5q70XLSSW47fnzm2fhwwZ=
+W7VBStp94_f-fN949FjYJmpmrN2ks231DHrFyW8F-pC24YrKbdN2n_cv76vBl4W31Y9Rl3k8pQP=
+W2pvsXN4Z23NMW2NgPqY7fh-9LW90646k5w7wydW9c60rB3FBj4vW5gs1Y88wWtKwf5-QwLl04"=
+ style=3D"color:#480066" rel=3D"noopener" data-hs-link-id=3D"0" target=3D"_=
+blank">privacy policy</a></span></p>
+<p style=3D"font-size: 12px; line-height: 125%;">&nbsp;</p>
+<p style=3D"font-size: 12px; line-height: 125%;"><span style=3D"color: #480=
+066;"><a href=3D"https://mail.icivics.org/hs/preferences-center/en/page?dat=
+a=3DW2nXS-N30h-MGW4hv9m73_wtq2W2CLSz236CVzHW2Tj21W2YDS8xW3LRdqQ4kLhbqW22Xgj=
+q2TqFt9W1VrMDF3BLgbyW36n0xk3SJqc0W2YfwYq3gs8JRW2KwDHV2-8lztW49DvJq43PQ4-W3G=
+_pV24kl0xKW1SvnwW3LJDc7W3QS81d2Yr30XW2zyjBj1QvbkZW1_6X4_2sZw31W45P-Lg1Nxt5h=
+W4pCHjS2Rvd7LW3GJz852HKFMdW1NtyZm1L8gbGW3XPlbg213Q2HW36pGy74pyHN3W47Bd492TK=
+4BRW2TMztn1SqJqkW2xWC3n3XP1d_W4cgBYJ3XzmZDW1LGhp81ZrlSxW4rGP7v2KNMT4W3XFtr-=
+4p9kVFW3J-LvM1Z5qwLW3R7Kxz3Vz8yTW3K5nMz1Npm8-W3LJbXl3ZxXbrW255nPp2RPVcWW3dx=
+rPx43BD83W3jv2xg2Pt8cSW3ZSV2p1Sz728W2KTLYn3jrwBxW2qPDbN2RRSKvW20X2Lv36BGh-W=
+3Hbh603GHm-wW3R6VN03_rh97W1V3M_c2PtCmzW364Bjm47NF6wW3GWP-L1Zm6XTW4tDxbs45S5=
+6NW47tht04fsfZkf2MNZ1304&amp;utm_campaign=3DNo%20campaign&amp;utm_source=3D=
+hs_email&amp;utm_medium=3Demail&amp;utm_content=3D349333414&amp;_hsenc=3Dp2=
+ANqtz-8Xm6ezYtU8Lx7ZZdFFgTTtsdDETXBpeofFAwsAV-H9koBCqU74E__hKeJClxaWdgS8IAp=
+XPisavGOqB6jYF0HfWfzLKNHNJFqIQaaSC5vsmKf7zJo&amp;_hsmi=3D349333414" style=
+=3D"color:#480066" rel=3D"noopener" data-unsubscribe=3D"true" data-hs-link-=
+id=3D"0" target=3D"_blank">manage email preferences</a></span></p>
+      </td>
+    </tr>
+  </tbody>
+</table></div></td></tr></tbody></table>
+</div>
+<!--[if gte mso 9]></table><![endif]-->
+<!--[if (mso)|(IE)]></td><![endif]-->
+    <!--[if (mso)|(IE)]></tr></table><![endif]-->
+    </div>
+  =20
+  </div></div>
+          </td>
+        </tr>
+      </tbody></table>
+    </div>
+ =20
+<img src=3D"https://mail.icivics.org/e3t/Cto/W4+113/d2G-0t04/VVWsxp3mzsNvW7=
+ZkB5c8WPgq7W5d86_w5sBkyXVBB8Dr3CNflh1b2" alt=3D"" width=3D"1" height=3D"1" =
+border=3D"0" style=3D"display:none!important;min-height:1px!important;width=
+:1px!important;border-width:0!important;margin-top:0!important;margin-botto=
+m:0!important;margin-right:0!important;margin-left:0!important;padding-top:=
+0!important;padding-bottom:0!important;padding-right:0!important;padding-le=
+ft:0!important"></body></html>
+------=_Part_3353845_319637020.1740748376868--
+

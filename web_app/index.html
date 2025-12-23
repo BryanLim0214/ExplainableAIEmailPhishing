@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VeriPhish AI - Advanced Phishing Detection Platform</title>
+    
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    
+    <!-- Particles.js -->
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Animated Background -->
+    <div id="particles-js"></div>
+    
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <div class="brand-icon">
+                    <i class="fas fa-shield-alt"></i>
+                </div>
+                <div class="brand-text">
+                    <h1>VeriPhish AI</h1>
+                    <span class="brand-subtitle">Advanced Threat Detection Platform</span>
+                </div>
+            </div>
+            
+            <div class="nav-badges">
+                <div class="badge gemini-badge">
+                    <i class="fas fa-brain"></i>
+                    <span>Gemini 2.5 Pro</span>
+                </div>
+                <div class="badge ml-badge">
+                    <i class="fas fa-robot"></i>
+                    <span>ML Enhanced</span>
+                </div>
+            </div>
+            
+            <div class="nav-menu">
+                <a href="#home" class="nav-link active" data-section="home">
+                    <i class="fas fa-home"></i>
+                    <span>Home</span>
+                </a>
+                <a href="#analyze" class="nav-link" data-section="analyze">
+                    <i class="fas fa-search"></i>
+                    <span>Analyze</span>
+                </a>
+                <a href="#compare" class="nav-link" data-section="compare">
+                    <i class="fas fa-balance-scale"></i>
+                    <span>Compare</span>
+                </a>
+                <a href="#dashboard" class="nav-link" data-section="dashboard">
+                    <i class="fas fa-chart-line"></i>
+                    <span>Dashboard</span>
+                </a>
+                <a href="#about" class="nav-link" data-section="about">
+                    <i class="fas fa-info-circle"></i>
+                    <span>About</span>
+                </a>
+            </div>
+            
+            <div class="nav-actions">
+                <button class="btn-icon" id="theme-toggle" title="Toggle Theme">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button class="btn-icon" id="settings-btn" title="Settings">
+                    <i class="fas fa-cog"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Home Section -->
+        <section id="home" class="section active">
+            <div class="home-container">
+                <div class="hero-section">
+                    <div class="hero-content">
+                        <h1 class="hero-title">
+                            <span class="title-line">Advanced</span>
+                            <span class="title-line accent">Phishing Detection</span>
+                            <span class="title-line">Powered by AI</span>
+                        </h1>
+                        <p class="hero-description">
+                            Leverage cutting-edge machine learning and Gemini AI to detect, analyze, and prevent sophisticated phishing attacks with unprecedented accuracy and explainable insights.
+                        </p>
+                        <div class="hero-actions">
+                            <button class="btn-primary" onclick="app.switchSection('analyze')">
+                                <i class="fas fa-play"></i>
+                                <span>Start Analysis</span>
+                            </button>
+                            <button class="btn-secondary" onclick="app.switchSection('dashboard')">
+                                <i class="fas fa-chart-line"></i>
+                                <span>View Dashboard</span>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="hero-visual">
+                        <div class="security-shield">
+                            <div class="shield-inner">
+                                <i class="fas fa-shield-alt"></i>
+                            </div>
+                            <div class="shield-particles"></div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="stats-section">
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="stat-content">
+                            <div class="stat-value" id="total-analyzed">0</div>
+                            <div class="stat-label">Emails Analyzed</div>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-percentage"></i>
+                        </div>
+                        <div class="stat-content">
+                            <div class="stat-value" id="accuracy-rate">99.7%</div>
+                            <div class="stat-label">Detection Accuracy</div>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-exclamation-triangle"></i>
+                        </div>
+                        <div class="stat-content">
+                            <div class="stat-value" id="threats-blocked">0</div>
+                            <div class="stat-label">Threats Blocked</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Analysis Section -->
+        <section id="analyze" class="section">
+            <div class="analysis-container">
+                <div class="analysis-header">
+                    <h2>Email Analysis</h2>
+                    <p>Analyze emails using dual AI engines for comprehensive threat detection</p>
+                </div>
+                
+                <div class="analysis-layout">
+                    <div class="input-panel">
+                        <div class="input-tabs">
+                            <button class="tab-btn active" data-tab="text">
+                                <i class="fas fa-keyboard"></i>
+                                <span>Text Input</span>
+                            </button>
+                            <button class="tab-btn" data-tab="file">
+                                <i class="fas fa-file-upload"></i>
+                                <span>File Upload</span>
+                            </button>
+                            <button class="tab-btn" data-tab="url">
+                                <i class="fas fa-link"></i>
+                                <span>URL Check</span>
+                            </button>
+                        </div>
+                        
+                        <div class="input-content">
+                            <div class="tab-panel active" id="text-panel">
+                                <div class="input-group">
+                                    <label for="email-text">Email Content</label>
+                                    <div class="textarea-container">
+                                        <textarea id="email-text" placeholder="Paste your email content here..." rows="8"></textarea>
+                                        <div class="char-counter">
+                                            <span id="char-count">0</span> characters
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="tab-panel" id="file-panel">
+                                <div class="file-upload-area" id="file-drop-zone">
+                                    <div class="upload-content">
+                                        <i class="fas fa-cloud-upload-alt"></i>
+                                        <h3>Drag & Drop Email File</h3>
+                                        <p>or <button class="upload-btn">Browse Files</button></p>
+                                        <small>Supports .txt, .eml, .msg files</small>
+                                    </div>
+                                    <input type="file" id="file-input" accept=".txt,.eml,.msg" hidden>
+                                </div>
+                            </div>
+                            
+                            <div class="tab-panel" id="url-panel">
+                                <div class="input-group">
+                                    <label for="url-input">Website URL</label>
+                                    <div class="url-input-container">
+                                        <input type="url" id="url-input" placeholder="https://example.com">
+                                        <button class="btn-icon" id="url-analyze-btn">
+                                            <i class="fas fa-search"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="sample-buttons">
+                            <button class="btn-sample phishing" onclick="app.loadSamplePhishing()">
+                                <i class="fas fa-exclamation-triangle"></i>
+                                <span>Phishing Sample</span>
+                            </button>
+                            <button class="btn-sample legitimate" onclick="app.loadSampleLegitimate()">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Legitimate Sample</span>
+                            </button>
+                            <button class="btn-sample clear" onclick="app.clearInput()">
+                                <i class="fas fa-trash"></i>
+                                <span>Clear</span>
+                            </button>
+                        </div>
+                        
+                        <div class="analysis-options">
+                            <h4>Analysis Options</h4>
+                            <div class="options-grid">
+                                <label class="checkbox-container">
+                                    <input type="checkbox" id="enable-gemini" checked>
+                                    <span class="checkmark"></span>
+                                    <span>Gemini AI Analysis</span>
+                                </label>
+                                <label class="checkbox-container">
+                                    <input type="checkbox" id="enable-xai" checked>
+                                    <span class="checkmark"></span>
+                                    <span>Explainable AI (LIME/SHAP)</span>
+                                </label>
+                                <label class="checkbox-container">
+                                    <input type="checkbox" id="enable-deep-scan">
+                                    <span class="checkmark"></span>
+                                    <span>Deep Scan Mode</span>
+                                </label>
+                            </div>
+                        </div>
+                        
+                        <button class="btn-analyze" id="analyze-btn" onclick="app.analyzeEmail()">
+                            <div class="btn-content">
+                                <i class="fas fa-search"></i>
+                                <span>Analyze with Dual AI</span>
+                            </div>
+                            <div class="btn-loading" style="display: none;">
+                                <div class="spinner"></div>
+                                <span>Analyzing...</span>
+                            </div>
+                        </button>
+                    </div>
+                    
+                    <div class="results-panel">
+                        <div class="results-header">
+                            <h3>Analysis Results</h3>
+                            <div class="results-actions">
+                                <button class="btn-icon" id="export-results" title="Export Results">
+                                    <i class="fas fa-download"></i>
+                                </button>
+                                <button class="btn-icon" id="share-results" title="Share Results">
+                                    <i class="fas fa-share"></i>
+                                </button>
+                            </div>
+                        </div>
+                        
+                        <div id="results-content" class="results-content">
+                            <div class="welcome-message">
+                                <div class="welcome-icon">
+                                    <i class="fas fa-shield-alt"></i>
+                                </div>
+                                <h4>Ready for Analysis</h4>
+                                <p>Enter an email above and click "Analyze with Dual AI" to begin comprehensive threat detection.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Compare Section -->
+        <section id="compare" class="section">
+            <div class="compare-container">
+                <div class="compare-header">
+                    <h2>Email Comparison</h2>
+                    <p>Compare two emails side-by-side for detailed analysis</p>
+                </div>
+                
+                <div class="compare-layout">
+                    <div class="compare-left">
+                        <h3>Email A</h3>
+                        <textarea id="compare-text-1" placeholder="First email content..."></textarea>
+                        <div class="compare-actions">
+                            <button class="btn-small" onclick="app.loadSamplePhishing('compare-text-1')">
+                                <i class="fas fa-exclamation-triangle"></i>
+                                Phishing Sample
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="compare-center">
+                        <div class="vs-badge">VS</div>
+                        <button class="btn-primary" onclick="app.compareEmails()">
+                            <i class="fas fa-balance-scale"></i>
+                            <span>Compare Emails</span>
+                        </button>
+                    </div>
+                    
+                    <div class="compare-right">
+                        <h3>Email B</h3>
+                        <textarea id="compare-text-2" placeholder="Second email content..."></textarea>
+                        <div class="compare-actions">
+                            <button class="btn-small" onclick="app.loadSampleLegitimate('compare-text-2')">
+                                <i class="fas fa-check-circle"></i>
+                                Legitimate Sample
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div id="compare-results" class="compare-results">
+                    <div class="welcome-message">
+                        <i class="fas fa-balance-scale"></i>
+                        <h4>Compare Two Emails</h4>
+                        <p>Enter two emails above to see detailed comparison analysis.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Dashboard Section -->
+        <section id="dashboard" class="section">
+            <div class="dashboard-container">
+                <div class="dashboard-header">
+                    <h2>Analytics Dashboard</h2>
+                    <p>Real-time insights and performance metrics</p>
+                </div>
+                
+                <div class="dashboard-grid">
+                    <div class="stats-overview">
+                        <div class="stat-card">
+                            <div class="stat-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="stat-content">
+                                <div class="stat-value" id="total-emails">0</div>
+                                <div class="stat-label">Total Analyzed</div>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon">
+                                <i class="fas fa-exclamation-triangle"></i>
+                            </div>
+                            <div class="stat-content">
+                                <div class="stat-value" id="phishing-count">0</div>
+                                <div class="stat-label">Phishing Detected</div>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon">
+                                <i class="fas fa-check-circle"></i>
+                            </div>
+                            <div class="stat-content">
+                                <div class="stat-value" id="legitimate-count">0</div>
+                                <div class="stat-label">Legitimate</div>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon">
+                                <i class="fas fa-percentage"></i>
+                            </div>
+                            <div class="stat-content">
+                                <div class="stat-value" id="accuracy-rate">99.7%</div>
+                                <div class="stat-label">Accuracy</div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="charts-section">
+                        <div class="chart-card">
+                            <h3>Detection Trends</h3>
+                            <div class="chart-wrapper">
+                                <canvas id="trendsChart"></canvas>
+                            </div>
+                        </div>
+                        <div class="chart-card">
+                            <h3>Threat Categories</h3>
+                            <div class="chart-wrapper">
+                                <canvas id="threatsChart"></canvas>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="activity-section">
+                        <div class="activity-card">
+                            <h3>Recent Activity</h3>
+                            <div class="activity-list" id="activity-list">
+                                <div class="activity-item">
+                                    <div class="activity-icon">
+                                        <i class="fas fa-info-circle"></i>
+                                    </div>
+                                    <div class="activity-content">
+                                        <div class="activity-text">System initialized</div>
+                                        <div class="activity-time">Just now</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section">
+            <div class="about-container">
+                <div class="about-header">
+                    <h2>About VeriPhish AI</h2>
+                    <p>Advanced phishing detection powered by cutting-edge AI technology</p>
+                </div>
+                
+                <div class="about-content">
+                    <div class="features-section">
+                        <h3>Key Features</h3>
+                        <div class="features-grid">
+                            <div class="feature-card">
+                                <div class="feature-icon">
+                                    <i class="fas fa-brain"></i>
+                                </div>
+                                <div class="feature-content">
+                                    <h4>Dual AI Engine</h4>
+                                    <p>Combines machine learning models with Gemini 2.5 Pro for comprehensive analysis</p>
+                                </div>
+                            </div>
+                            
+                            <div class="feature-card">
+                                <div class="feature-icon">
+                                    <i class="fas fa-search-plus"></i>
+                                </div>
+                                <div class="feature-content">
+                                    <h4>Explainable AI</h4>
+                                    <p>LIME and SHAP explanations provide transparency in decision-making</p>
+                                </div>
+                            </div>
+                            
+                            <div class="feature-card">
+                                <div class="feature-icon">
+                                    <i class="fas fa-shield-alt"></i>
+                                </div>
+                                <div class="feature-content">
+                                    <h4>Real-time Protection</h4>
+                                    <p>Instant analysis with sub-second response times for immediate threat detection</p>
+                                </div>
+                            </div>
+                            
+                            <div class="feature-card">
+                                <div class="feature-icon">
+                                    <i class="fas fa-chart-line"></i>
+                                </div>
+                                <div class="feature-content">
+                                    <h4>Advanced Analytics</h4>
+                                    <p>Comprehensive dashboards and reporting for security insights</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="tech-stack-section">
+                        <h3>Technology Stack</h3>
+                        <div class="tech-grid">
+                            <div class="tech-item">
+                                <i class="fab fa-python"></i>
+                                <span>Python</span>
+                            </div>
+                            <div class="tech-item">
+                                <i class="fas fa-brain"></i>
+                                <span>Scikit-learn</span>
+                            </div>
+                            <div class="tech-item">
+                                <i class="fas fa-robot"></i>
+                                <span>Gemini 2.5 Pro</span>
+                            </div>
+                            <div class="tech-item">
+                                <i class="fas fa-chart-bar"></i>
+                                <span>LIME/SHAP</span>
+                            </div>
+                            <div class="tech-item">
+                                <i class="fab fa-js"></i>
+                                <span>JavaScript</span>
+                            </div>
+                            <div class="tech-item">
+                                <i class="fab fa-html5"></i>
+                                <span>HTML5</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Notifications -->
+    <div id="notifications" class="notifications-container"></div>
+
+    <!-- Loading Overlay -->
+    <div id="loading-overlay" class="loading-overlay">
+        <div class="loading-content">
+            <div class="loading-spinner"></div>
+            <div class="loading-text">Processing Analysis...</div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>

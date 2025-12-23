@@ -1,0 +1,90 @@
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+.venv/
+venv/
+ENV/
+env/
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+
+# Machine Learning Models (too large for git)
+*.pkl
+*.h5
+*.model
+*.pth
+*.onnx
+
+# Generated files and outputs
+*.png
+*.jpg
+*.jpeg
+*.gif
+visualizations/
+reports/
+*.csv
+confusion_matrix.png
+feature_importance.png
+top_features.csv
+phishing_probability_distribution.png
+phishing_indicators.png
+threshold_analysis.png
+phishing_test_results.csv
+
+# Large data files (exceed GitHub's file size limit)
+data/*.csv
+data/*.txt
+
+# Test emails
+# test_phising/
+
+# OS specific
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+
+# Database
+*.db
+*.sqlite
+*.sqlite3

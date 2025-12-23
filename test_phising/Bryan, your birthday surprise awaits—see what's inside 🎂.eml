@@ -1,0 +1,677 @@
+Delivered-To: thepixelkidgamer@gmail.com
+Received: by 2002:a05:6a10:cad3:b0:5c7:a6da:4815 with SMTP id ea19csp267979pxb;
+        Fri, 14 Feb 2025 06:57:59 -0800 (PST)
+X-Google-Smtp-Source: AGHT+IFOd/rOBXB7ZLDx/rqiTLDM401dXryp+EnEscJiyHJtQW4wmD2TeWBnXrLanAixquDgMELK
+X-Received: by 2002:a05:6a00:3d46:b0:730:76a1:3935 with SMTP id d2e1a72fcca58-7322c383f82mr17868464b3a.6.1739545078824;
+        Fri, 14 Feb 2025 06:57:58 -0800 (PST)
+ARC-Seal: i=1; a=rsa-sha256; t=1739545078; cv=none;
+        d=google.com; s=arc-20240605;
+        b=WVgwQ1Wg8RP38kG8LcusPNcV0ZTG6o8HNoxe4yvrAyRkMXfuwdTwIDJOfyYgVAH/U3
+         xXj05QDtiZtWMdA8/piyHvSyBBuMc9MZRFFtKVrzveGulyQ8GYq+ZFBastX3bYDTqBfd
+         NJaj+RaY5IDbpUg05jE0QI5dAOBbmabq35Q7BYKgkhC8LVdD+lHPqhRGqwDkkOTi/PLh
+         OhSFaxXgIvHX7uvaax4p5Z2HMXleXv7nsI5UKM5N2Bpx2+fvvj/+OCEFr6AGfPUpLXa8
+         1wUgHBY5J77XuoAbAPVVHSZ/gmraTqN5SyHCIWsnCK7uo6rO2vJlGHLm+3MYX/3Yi4Uf
+         u8VA==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20240605;
+        h=content-transfer-encoding:list-unsubscribe-post:list-unsubscribe
+         :message-id:mime-version:reply-to:to:date:subject:from
+         :dkim-signature;
+        bh=wjU963Ft5ewQI+kpOa6enGxb5gOBAZJAFsVM+x1hweU=;
+        fh=55XXy9N4qNB/Y/mkeGE2APhxY+jQtqcsqhKEFBk8ONg=;
+        b=ZzH/5ozoepOfvX71GcwDVwYSl3JnAojYDYFDpO6fi6Av+NFkald65wyqfs5is/Di8i
+         oY82bXUE+Fpt6E017nFAqGDxT1kqlfqkybhc2fmtI4qao70dJUYgsJA4EhQkvV4yJuja
+         72Zmqa+tJjSW9s5NM/NVrQff7lVjn9roi/AJnz6sEr3wVpV5CN20MIep/KYCWz+GlQfG
+         9YAgDffrTuluYAIEDPchxN9RRpzO7/j+6F49D19kNgWU6Y5dxQBXX+PFqjFHPcVJTYwn
+         M94D1B7KzZQtbKKojuS+mLdoB8QYNd0OIFDAsIW3qwvr6Qv9VGSnmjaOeOQyePAX9LDG
+         iIjQ==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@samsunggalaxy.email header.s=neolane-rt header.b=CWsQwgEM;
+       spf=pass (google.com: domain of samsung-rt2@samsunggalaxy.email designates 130.248.238.86 as permitted sender) smtp.mailfrom=samsung-rt2@samsunggalaxy.email;
+       dmarc=pass (p=QUARANTINE sp=QUARANTINE dis=NONE) header.from=samsunggalaxy.email
+Return-Path: <samsung-rt2@samsunggalaxy.email>
+Received: from r86.samsunggalaxy.email (r86.samsunggalaxy.email. [130.248.238.86])
+        by mx.google.com with ESMTPS id d2e1a72fcca58-73242572aa5si4370578b3a.92.2025.02.14.06.57.58
+        for <thepixelkidgamer@gmail.com>
+        (version=TLS1_2 cipher=ECDHE-ECDSA-AES128-GCM-SHA256 bits=128/128);
+        Fri, 14 Feb 2025 06:57:58 -0800 (PST)
+Received-SPF: pass (google.com: domain of samsung-rt2@samsunggalaxy.email designates 130.248.238.86 as permitted sender) client-ip=130.248.238.86;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@samsunggalaxy.email header.s=neolane-rt header.b=CWsQwgEM;
+       spf=pass (google.com: domain of samsung-rt2@samsunggalaxy.email designates 130.248.238.86 as permitted sender) smtp.mailfrom=samsung-rt2@samsunggalaxy.email;
+       dmarc=pass (p=QUARANTINE sp=QUARANTINE dis=NONE) header.from=samsunggalaxy.email
+Return-Path: <samsung-rt2@samsunggalaxy.email>
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=samsunggalaxy.email;
+	s=neolane-rt; t=1739545078;
+	bh=wjU963Ft5ewQI+kpOa6enGxb5gOBAZJAFsVM+x1hweU=;
+	h=From:Subject:Date:To:MIME-Version:Message-ID:List-Unsubscribe:
+	 List-Unsubscribe-Post:Content-Type;
+	b=CWsQwgEMBxclyM0JR0m+gWKG/BmSqC5YLz7nPo+317IiReoIELYZziPWTYGkqF+zI
+	 JJ1q3kYtEv9XCc5tChJp7hfD/Xdr/f46Cm46FAC2TcLAiBe3aN1cwJPC9vq0zosahz
+	 6d4ukLs/11x8h09iTfoCiXt2IJLFl4zojVzjUTo4=
+X-MSFBL: SCYf5h3yoeLLozoJ0s07CN5IDI7M80QdVo+sm3xok30=|eyJyIjoidGhlcGl4ZWx
+	raWRnYW1lckBnbWFpbC5jb20iLCJyY3B0X21ldGEiOnsgImluIjogInNhbXN1bmd
+	fcnRfcHJvZDQiLCAiciI6ICJ0aGVwaXhlbGtpZGdhbWVyQGdtYWlsLmNvbSIsICJ
+	tIjogIjIxOTY4ODU3MSIsICJkIjogIjczMjg0MzUxIiwgImkiOiAiIiB9LCJnIjo
+	iZGVmYXVsdF85NTY5OWFhNi02NGZjLTRhYzAtYWJlNC03MmNmNzYzMDUwZmUiLCJ
+	iIjoiYXdzX3NhbXN1bmdlbGVjdHJvbmljc2FtZXJpY2FpbmNfcHJvZDRfZGVmYXV
+	sdF9tb21lbnR1bTI0X210YTAwMV8xMzAuMjQ4LjIzOC44NiJ9
+Received: from [10.139.37.161] ([10.139.37.161:11793] helo=r86.samsunggalaxy.email)
+	by momentum24.or1.cpt.adobe.net (envelope-from <samsung-rt2@samsunggalaxy.email>)
+	(ecelerity 4.2.38.999 r(:)) with ESMTP
+	id A5/58-32422-6F95FA76; Fri, 14 Feb 2025 06:57:58 -0800
+From: "Samsung" <samsung-rt1@samsunggalaxy.email>
+Subject: =?utf-8?B?QnJ5YW4sIHlvdXIgYmlydGhkYXkgc3VycHJpc2UgYXdhaXRz?=
+ =?utf-8?B?4oCUc2VlIHdoYXQncyBpbnNpZGUg8J+Ogg==?=
+Date: Fri, 14 Feb 2025 06:57:57 -0800
+To: <thepixelkidgamer@gmail.com>
+Reply-To: "Samsung" <noreply_samsung@samsunggalaxy.email>
+MIME-Version: 1.0
+X-mailer: nlserver, Build 6.7.0
+Message-ID: <NM60D182E7B045E3AFFsamsung_rt_prod4@samsunggalaxy.email>
+List-Unsubscribe: <https://t.info.samsungusa.com/webApp/samOneClickUnsubMC?id=%40Nx7l8pyFiTriwP9OnkejUDeeNvDNLi9wsBscTyjUDbI%3D>
+List-Unsubscribe-Post: List-Unsubscribe=One-Click
+Content-Type: text/html;
+	charset="windows-1252"
+Content-Transfer-Encoding: quoted-printable
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.=
+w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html lang=3D"en" xmlns=3D"http://www.w3.org/1999/xhtml" xmlns:v=3D"urn:sch=
+emas-microsoft-com:vml" xmlns:o=3D"urn:schemas-microsoft-com:office:office"=
+>
+<head>
+<meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3Dutf-8" />
+<!-- A little more standards friendly. utf-8 works for most cases -->
+<meta name=3D"viewport" content=3D"width=3Ddevice-width" />
+<!-- Forcing initial-scale shouldn't be necessary -->
+<meta http-equiv=3D"X-UA-Compatible" content=3D"IE=3Dedge" />
+<!-- Use the latest (edge) version of IE rendering engine -->
+<meta name=3D"x-apple-disable-message-reformatting" />
+<!-- Disable auto-scale in iOS 10 Mail entirely -->
+<title>SAMSUNG</title>
+<!-- The title tag shows in email notifications, like Android 4.4. --> 
+
+<!-- CSS Reset -->
+<style type=3D"text/css">
+/*prevent affecting line height:*/
+
+    
+/* What it does: Remove spaces around the email design added by some email =
+clients. */
+/* Beware: It can remove the padding / margin and add a background color to=
+ the compose a reply window. */
+
+html, body {
+  margin: 0 auto !important;
+  padding: 0 !important;
+  height: 100% !important;
+  width: 100% !important;
+}
+/* What it does: Stops email clients resizing small text. */
+* {
+  -ms-text-size-adjust: 100%;
+  -webkit-text-size-adjust: 100%;
+}
+/* What it does: Centers email on Android 4.4 */
+div[style*=3D"margin: 16px 0"] {
+  margin: 0 !important;
+}
+/* What it does: Stops Outlook from adding extra spacing to tables. */
+table, td {
+  mso-table-lspace: 0pt !important;
+  mso-table-rspace: 0pt !important;
+}
+/* What it does: Fixes webkit padding issue. Fix for Yahoo mail table align=
+ment bug. Applies table-layout to the first 2 tables then removes for anyth=
+ing nested deeper. */
+table {
+  border-spacing: 0 !important;
+  border-collapse: collapse !important;
+  table-layout: fixed !important;
+  margin: 0 auto !important;
+}
+table table table {
+  table-layout: auto;
+}
+/* What it does: Uses a better rendering method when resizing images in IE.=
+ */
+img {
+  -ms-interpolation-mode: bicubic;
+}
+/* Affects Address universal block, stopping blue linking*/
+=2EaddressColor {
+  color: #6d6e71 !important;
+}
+/* Prevents Links from Changing Color after Clicking. Mostly for Outlook*/
+a:visited {
+  color: #727272 !important;
+}
+span.msoHyperlink {
+  mso-style-priority: 99;
+  color: inherit;
+}
+span.msoHyperlinkFollowed {
+  mso-style-priority: 99;
+  color: inherit;
+}
+/* What it does: A work-around for email clients meddling in triggered link=
+s. */
+
+=2Ex-gmail-data-detectors,    /* Gmail */ .x-gmail-data-detectors *, .aBn {
+  border-bottom: 0 !important;
+  cursor: default !important;
+  color: inherit !important;
+  text-decoration: none !important;
+  font-size: inherit !important;
+  font-family: inherit !important;
+  font-weight: inherit !important;
+  line-height: inherit !important;
+}
+/*Fix for Outlook.com and 365 gaps*/
+div, button {
+  vertical-align: bottom;
+}
+
+@media screen and (max-width: 480px) {
+div.mobileBorder {
+  border-left: #f4f4f4 solid 10px !important;
+  border-right: #f4f4f4 solid 10px !important;
+}
+td.headline, a.headline {
+  font-size: 5.9vw !important;
+  line-height: 7.6vw !important;
+}
+td.headline {
+  padding-right: 25px !important;
+  padding-left: 25px !important;
+}
+td.subCopy, a.subCopy {
+  font-size: 3.5vw !important;
+  line-height: 5.4vw !important;
+}
+td.subCopy {
+  padding: 0px 25px !important;
+}
+td.subCopy.modules {
+  padding: 0px 25px 10px !important;
+}
+/* Add custom style classes for one-off elements */
+td.custom1, a.custom1 {
+/* Add custome VW font overrides here */
+}
+}
+</style>
+<style>
+/* What it does: A work-around for iOS meddling in triggered links. Gmail w=
+ill strip this. */
+*[x-apple-data-detectors]  /* iOS */ {
+  color: inherit !important;
+  text-decoration: none !important;
+  border-bottom: 0 !important;
+  cursor: default !important;
+  color: inherit !important;
+  text-decoration: none !important;
+  font-size: inherit !important;
+  font-family: inherit !important;
+  font-weight: inherit !important;
+  line-height: inherit !important;
+}
+</style>
+</head>
+
+
+
+<body width=3D"100%" bgcolor=3D"#f4f4f4" style=3D"margin:0; padding:0; widt=
+h:100% !important;">
+<center style=3D"width:100%; background:#f4f4f4;">
+  
+  <!-- Visually Hidden Preheader Text : BEGIN -->
+  <div style=3D"display:none;font-size:1px;line-height:1px;max-height:0px;m=
+ax-width:0px;opacity:0;overflow:hidden;mso-hide:all;font-family: sans-serif=
+;"> Enjoy a $25 e-certificate on us 
+    <!--This is for the five Pixel Tracking --> 
+    <img src=3D"https://samsungelectronicsamericainc.demdex.net/event=3Fd_c=
+id_ic=3Dmy_samus_crm%010215605440%011&d_cid_ic=3DAdobeCampaignID%0102156054=
+40%011&d_sid=3D19401505" width=3D"0" height=3D"0" />
+    
+
+<!--Tracking pixel -->
+
+<img border=3D'0' hspace=3D'0' vspace=3D'0' width=3D'1' height=3D'1' src=3D=
+'https://sr.rlcdn.com/404096.gif=3Fs256=3Da29bee6ecef6e2dba16d0e027b7896e8f=
+86b67523092334e21d376e528490b54&n=3D1'/>
+<img border=3D'0' hspace=3D'0' vspace=3D'0' width=3D'1' height=3D'1' src=3D=
+'https://sr.rlcdn.com/404096.gif=3Fs256=3Da29bee6ecef6e2dba16d0e027b7896e8f=
+86b67523092334e21d376e528490b54&n=3D2'/>
+<img border=3D'0' hspace=3D'0' vspace=3D'0' width=3D'1' height=3D'1' src=3D=
+'https://sr.rlcdn.com/404096.gif=3Fs256=3Da29bee6ecef6e2dba16d0e027b7896e8f=
+86b67523092334e21d376e528490b54&n=3D3'/>
+<img border=3D'0' hspace=3D'0' vspace=3D'0' width=3D'1' height=3D'1' src=3D=
+'https://sr.rlcdn.com/404096.gif=3Fs256=3Da29bee6ecef6e2dba16d0e027b7896e8f=
+86b67523092334e21d376e528490b54&n=3D4'/>
+<img border=3D'0' hspace=3D'0' vspace=3D'0' width=3D'1' height=3D'1' src=3D=
+'https://sr.rlcdn.com/404096.gif=3Fs256=3Da29bee6ecef6e2dba16d0e027b7896e8f=
+86b67523092334e21d376e528490b54&n=3D5'/> 
+  </div>
+  <!-- Visually Hidden Preheader Text : END -->
+  
+  <div style=3D"max-width:480px; margin:auto;" class=3D"mobileBorder"> 
+    <!--[if mso]>
+      <table role=3D"presentation" border=3D"0" cellpadding=3D"0" cellspaci=
+ng=3D"0" width=3D"100%" align=3D"center" style=3D"width:100%;" bgcolor=3D"#=
+f4f4f4">
+              <tr>
+                <td style=3D"line-height:0px;font-size:0px;mso-line-height-=
+rule:exactly;">
+               <table role=3D"presentation" border=3D"0" cellpadding=3D"0" =
+cellspacing=3D"0" width=3D"480" align=3D"center" style=3D"width:480px;">
+                  <tr>
+                      <td style=3D"line-height:0px;font-size:0px;mso-line-h=
+eight-rule:exactly;">
+                  <![endif]--> 
+    
+    <!-- 00_04_preheader_text_static : BEGIN -->
+    <table role=3D"presentation" cellspacing=3D"0" cellpadding=3D"0" border=
+=3D"0" align=3D"center" width=3D"100%" style=3D"max-width:480px;">
+      <tr>
+        <td style=3D"padding:20px 0 20px 0px; text-align:center;font:11px A=
+rial, Helvetica, sans-serif; mso-line-height-rule:exactly; line-height:14px=
+; color:#727272;"><a _label=3D"Preheader1" href=3D"https://rt2-t.samsunggal=
+axy.email/r/=3Fid=3Dhd182e7b,45e3aff,2753c&e=3DcDE9TEJaOEw2VUhSNCZwMj0wMjE1=
+NjA1NDQwJnAzPURNMTcwMCZwND0mcDU9U0wxJnA2PTAyMTU2MDU0NDA&s=3Dzun1Mj07bO1d1iL=
+g4XtfbxqqYS9bFr4cAvYVPZTuEc0" target=3D"_blank" style=3D"color:#727272; tex=
+t-decoration:underline;"> Enjoy a $25 e-certificate on us </a></td>
+      </tr>
+    </table>
+    <!-- 00_04_preheader_text_static : END --> 
+    
+    <!-- Email Body : BEGIN -->
+    <table role=3D"presentation" cellspacing=3D"0" cellpadding=3D"0" border=
+=3D"0" align=3D"center" width=3D"100%" style=3D"background-color:#f4f4f4; p=
+adding:0;">
+      <tr>
+        <td align=3D"left" valign=3D"top" bgcolor=3D"#f4f4f4" style=3D"back=
+ground-color:#f4f4f4; color:#000000;"><!-- Logo, Flush : BEGIN -->
+          
+          <table role=3D"presentation" cellspacing=3D"0" cellpadding=3D"0" =
+border=3D"0" align=3D"center" style=3D"max-width:480px; background-color:#f=
+4f4f4;" width=3D"100%">
+            <tr>
+              <td><a _label=3D"Logo_static" href=3D"https://rt2-t.samsungga=
+laxy.email/r/=3Fid=3Dhd182e7b,45e3aff,2753d&e=3DcDE9MDIxNTYwNTQ0MCZwMj1ETTE=
+3MDAmcDM9JnA0PVNMMQ&s=3DY8onG4niaseIuKG04hFuU1k89-lEeGa32mE4Bn1grAU" target=
+=3D"_blank" style=3D"color:#000000;"><img src=3D"https://res.info.samsungus=
+a.com/res/samsung_mkt_prod1/samsung_logo_0824.png" width=3D"480" alt=3D"Sam=
+sung Logo" border=3D"0" style=3D"display:block; width:100%; max-width:480px=
+;" /></a></td>
+            </tr>
+          </table>
+          
+          <!-- Logo, Flush : END --> 
+          
+          <!-- Module1 : BEGIN -->
+          
+          <table role=3D"presentation" cellspacing=3D"0" cellpadding=3D"0" =
+border=3D"0" align=3D"center" style=3D"max-width:480px; background-color:#f=
+4f4f4;" width=3D"100%">
+            <tr>
+              <td align=3D"left" valign=3D"top" style=3D"font:12px Arial, H=
+elvetica, sans-serif; color:#000000; padding:0;"><a _label=3D"Birthday_Refr=
+esh_Module1_Promo" href=3D"https://rt2-t.samsunggalaxy.email/r/=3Fid=3Dhd18=
+2e7b,45e3aff,2753e&e=3DcDE9MDIxNTYwNTQ0MCZwMj1MQlo4TDZVSFI0JnAzPSZwND0wMjE1=
+NjA1NDQwJnA1PSZwNj1TTDEmcDc9RE0xNzAwJnA4PTAyMTU2MDU0NDA&s=3DcY-2TJi5OEqSaO9=
+zJIGnX8e7IR94CFw9KB6qtUUKS7o" target=3D"_blank" style=3D"color:#000000;"><i=
+mg src=3D"https://mi.samsungusa.com/p/rp/18e35bd3a888cc2e.png=3Fmi_u=3D0215=
+605440&promoCode=3DLBZ8L6UHR4&date1=3D" width=3D"480" alt=3D"Enjoy a $25 e-=
+certificate" border=3D"0" style=3D"display:block; width:100%; max-width:480=
+px;" /></a></td>
+            </tr>
+          </table>
+          
+          <!-- Module1 : Ends -->
+          
+                    <table role=3D"presentation" cellspacing=3D"0" cellpadd=
+ing=3D"0" border=3D"0" align=3D"center" style=3D"max-width:480px; " width=
+=3D"100%">
+            <tr>
+              <td align=3D"left" valign=3D"top" style=3D"font:9px Arial, He=
+lvetica, sans-serif; color:#ffffff; padding:0;">
+                &nbsp;
+              </td>
+            </tr>
+          </table>
+          
+          <!-- Module2 : BEGIN -->
+        
+          
+          
+          
+          
+          
+          <table role=3D"presentation" cellspacing=3D"0" cellpadding=3D"0" =
+border=3D"0" align=3D"center" style=3D"max-width:480px; background-color:#f=
+4f4f4;" width=3D"100%">
+            <tr>
+              <td align=3D"left" valign=3D"top" style=3D"font:12px Arial, H=
+elvetica, sans-serif; color:#000000; padding:0;"><a _label=3D"Birthday_Refr=
+esh_Module2_Accessories" href=3D"https://rt2-t.samsunggalaxy.email/r/=3Fid=
+=3Dhd182e7b,45e3aff,27543&e=3DcDE9MDIxNTYwNTQ0MCZwMj1hY2Nlc3NvcmllcyZwMz1TT=
+DEmcDQ9TEJaOEw2VUhSNCZwNT0wMjE1NjA1NDQwJnA2PSZwNz1TTDEmcDg9RE0xNzAwJnA5PTAy=
+MTU2MDU0NDA&s=3DOyo4GJfkTe0nKg2VhFoKG1Zuwid_-2wn3hooUI5oTDs" target=3D"_bla=
+nk" style=3D"color:#000000;"><img src=3D"https://mi.samsungusa.com/p/rp/4a1=
+21302f8c0398b.png=3Fmi_u=3D0215605440&variable2=3Daccessories&segmentCode=
+=3DSL1&promoCode=3DLBZ8L6UHR4&bpid=3D0215605440&cid=3DSL1&mid=3DDM1700&rid=
+=3D0215605440&linkCategory=3Dgeneral:general" width=3D"480" alt=3D"Display =
+images to show real-time content" border=3D"0" style=3D"display:block; widt=
+h:100%; max-width:480px;" /></a></td>
+            </tr>
+          </table>
+                    <table role=3D"presentation" cellspacing=3D"0" cellpadd=
+ing=3D"0" border=3D"0" align=3D"center" style=3D"max-width:480px; " width=
+=3D"100%">
+            <tr>
+              <td align=3D"left" valign=3D"top" style=3D"font:9px Arial, He=
+lvetica, sans-serif; color:#ffffff; padding:0;">
+                &nbsp;
+              </td>
+            </tr>
+          </table>
+          
+          
+          
+          
+          
+          
+           
+          <!-- Module2 : Ends --> 
+          
+          <!-- Module3 : BEGIN -->  
+          <table role=3D"presentation" cellspacing=3D"0" cellpadding=3D"0" =
+border=3D"0" align=3D"center" style=3D"max-width:480px; background-color:#f=
+4f4f4;" width=3D"100%">
+            <tr>
+              <td align=3D"left" valign=3D"top" style=3D"font:12px Arial, H=
+elvetica, sans-serif; color:#000000; padding:0;"><a _label=3D"Birthday_Refr=
+esh_Module3_ecertpromo" href=3D"https://rt2-t.samsunggalaxy.email/r/=3Fid=
+=3Dhd182e7b,45e3aff,2754a&e=3DcDE9MDIxNTYwNTQ0MCZwMj1TTDEmcDM9TEJaOEw2VUhSN=
+CZwND0wMjE1NjA1NDQwJnA1PSZwNj1TTDEmcDc9RE0xNzAwJnA4PTAyMTU2MDU0NDA&s=3DvHtg=
+ZXA23eFgap1XQz_yZRYEIAOkeAjJsIu2vxk8ano" target=3D"_blank" style=3D"color:#=
+000000;"><img src=3D"https://mi.samsungusa.com/p/rp/df7f922b82947a37.png=3F=
+mi_u=3D0215605440&segmentCode=3DSL1&promoCode=3DLBZ8L6UHR4" width=3D"480" a=
+lt=3D"Display images to show real-time content" border=3D"0" style=3D"displ=
+ay:block; width:100%; max-width:480px;" /></a></td>
+            </tr>
+          </table>
+          
+          <!-- Module3 : Ends -->
+          
+                    <table role=3D"presentation" cellspacing=3D"0" cellpadd=
+ing=3D"0" border=3D"0" align=3D"center" style=3D"max-width:480px; " width=
+=3D"100%">
+            <tr>
+              <td align=3D"left" valign=3D"top" style=3D"font:9px Arial, He=
+lvetica, sans-serif; color:#ffffff; padding:0;">
+                &nbsp;
+              </td>
+            </tr>
+          </table>
+          
+          <!-- Module4 : BEGIN -->  
+          <table role=3D"presentation" cellspacing=3D"0" cellpadding=3D"0" =
+border=3D"0" align=3D"center" style=3D"max-width:480px; background-color:#f=
+4f4f4;" width=3D"100%">
+            <tr>
+              <td align=3D"left" valign=3D"top" style=3D"font:12px Arial, H=
+elvetica, sans-serif; color:#000000; padding:0;"><a _label=3D"Birthday_Refr=
+esh_Module4_Wishlist" href=3D"https://rt2-t.samsunggalaxy.email/r/=3Fid=3Dh=
+d182e7b,45e3aff,2754b&e=3DcDE9MDIxNTYwNTQ0MCZwMj0mcDM9JnA0PUxCWjhMNlVIUjQmc=
+DU9MDIxNTYwNTQ0MCZwNj0mcDc9U0wxJnA4PURNMTcwMCZwOT0wMjE1NjA1NDQw&s=3DaTIvY-9=
+m4GzruBklQ2MS3IuV-ChnJEbMgl5GimF3EzI" target=3D"_blank" style=3D"color:#000=
+000;"><img src=3D"https://mi.samsungusa.com/p/rp/7ed0fc38f01ee23a.png=3Fmi_=
+u=3D0215605440&variable4=3D&date1=3D&promoCode=3DLBZ8L6UHR4" width=3D"480" =
+alt=3D"Display images to show real-time content" border=3D"0" style=3D"disp=
+lay:block; width:100%; max-width:480px;" /></a></td>
+            </tr>
+          </table>
+          
+          <!-- Module4 : Ends -->
+           
+          
+          <!-- Module5 : BEGIN -->
+
+        <table role=3D"presentation" cellspacing=3D"0" cellpadding=3D"0" bo=
+rder=3D"0" align=3D"center" style=3D"max-width:480px; background-color:#f4f=
+4f4;" width=3D"100%">
+            <tr>
+              <td align=3D"left" valign=3D"top" style=3D"font:12px Arial, H=
+elvetica, sans-serif; color:#000000; padding:0;"><a _label=3D"Birthday_Refr=
+esh_Module5_SmartThings_CTA_static" href=3D"https://rt2-t.samsunggalaxy.ema=
+il/r/=3Fid=3Dhd182e7b,45e3aff,2754c&e=3DcDE9MDIxNTYwNTQ0MCZwMj0mcDM9TEJaOEw=
+2VUhSNCZwND1TTDEmcDU9MDIxNTYwNTQ0MCZwNj0mcDc9U0wxJnA4PURNMTcwMCZwOT0wMjE1Nj=
+A1NDQw&s=3DudVQ-vkcF3SqTTE12k-AwbjKRWgIxwzXb29DTp8g64Y" target=3D"_blank" s=
+tyle=3D"color:#000000;"><img src=3D"https://mi.samsungusa.com/p/rp/40249bf5=
+51142056.png=3Fmi_u=3D0215605440&variable5=3D&promoCode=3DLBZ8L6UHR4&segmen=
+tCode=3DSL1" width=3D"480" alt=3D"Display images to show real-time content"=
+ border=3D"0" style=3D"display:block; width:100%; max-width:480px;" /></a><=
+/td>
+            </tr>
+          </table>
+          
+          <!-- Module5 : Ends -->
+          
+                    <table role=3D"presentation" cellspacing=3D"0" cellpadd=
+ing=3D"0" border=3D"0" align=3D"center" style=3D"max-width:480px; " width=
+=3D"100%">
+            <tr>
+              <td align=3D"left" valign=3D"top" style=3D"font:9px Arial, He=
+lvetica, sans-serif; color:#ffffff; padding:0;">
+                &nbsp;
+              </td>
+            </tr>
+          </table>
+          
+          <!-- Module6 : BEGIN -->
+          
+          <table role=3D"presentation" cellspacing=3D"0" cellpadding=3D"0" =
+border=3D"0" align=3D"center" style=3D"max-width:480px; background-color:#f=
+4f4f4;" width=3D"100%">
+            <tr>
+              <td align=3D"left" valign=3D"top" style=3D"font:12px Arial, H=
+elvetica, sans-serif; color:#000000; padding:0;"><a _label=3D"Birthday_Refr=
+esh_Module6_Buy_Samsung" href=3D"https://rt2-t.samsunggalaxy.email/r/=3Fid=
+=3Dhd182e7b,45e3aff,2754d&e=3DcDE9MDIxNTYwNTQ0MCZwMj1ETTE3MDAmcDM9JnA0PVNMM=
+Q&s=3D5XBOxHnFabdK0NAYBxHvbBCpJCTj0856K8PqWR0kaAA" target=3D"_blank" style=
+=3D"color:#000000;"><img src=3D"https://res.info.samsungusa.com/res/samsung=
+_mkt_prod1/c317a383cfcb3bf4a2894ac14f14bafa339ee0147c94868a5d053f4d1d60c2cc=
+.png" width=3D"480" alt=3D"Buy on Samsung.com" border=3D"0" style=3D"displa=
+y:block; width:100%; max-width:480px;" /></a></td>
+            </tr>
+          </table></td>
+      </tr>
+    </table>
+    <!-- Module6 : Ends --> 
+    <!-- Email Body : END --> 
+    
+    <!-- Social Icons Footer_Mobile : BEGIN -->
+    
+    <!-- Social Icons Footer_Non-Mobile : BEGIN -->
+<table role=3D"presentation" cellspacing=3D"0" cellpadding=3D"0" border=3D"=
+0" align=3D"center" width=3D"100%" style=3D"max-width: 480px;">
+  <tr>
+    <td valign=3D"top" style=3D"font: 12px Arial, Helvetica, sans-serif; co=
+lor:#000000; padding:0 0 0 0; max-width: 480px;" width=3D"100%">
+      <table role=3D"presentation" cellpadding=3D"0" cellspacing=3D"0" bord=
+er=3D"0" width=3D"100%" style=3D"max-width:480px" bgcolor=3D"">
+        <tr>
+          <td align=3D"left" valign=3D"top" width=3D"10%">&nbsp;</td>
+          <td align=3D"left" valign=3D"top" width=3D"16%"><a _label=3D"99_9=
+9_social_facebook_graphic_static" href=3D"https://rt2-t.samsunggalaxy.email=
+/r/=3Fid=3Dhd182e7b,45e3aff,2754e" target=3D"_blank" style=3D"color:#000000=
+;"><img src=3D"https://res.info.samsungusa.com/res/samsung_mkt_prod1/Outlin=
+ed_fb.png" alt=3D"Facebook" width=3D"80" border=3D"0" style=3D"display:bloc=
+k; width:100%; height:auto;" /></a></td>
+          <td align=3D"left" valign=3D"top" width=3D"16%"><a _label=3D"99_9=
+9_social_instagram_graphic_static" href=3D"https://rt2-t.samsunggalaxy.emai=
+l/r/=3Fid=3Dhd182e7b,45e3aff,2754f" target=3D"_blank" style=3D"color:#00000=
+0;"><img src=3D"https://res.info.samsungusa.com/res/samsung_mkt_prod1/Outli=
+ned_Insta.png" alt=3D"Instagram" width=3D"80" border=3D"0" style=3D"display=
+:block;width:100%; height:auto;" /></a></td>
+          <td align=3D"left" valign=3D"top" width=3D"16%"><a _label=3D"99_9=
+9_social_twitter_graphic_static" href=3D"https://rt2-t.samsunggalaxy.email/=
+r/=3Fid=3Dhd182e7b,45e3aff,27550" target=3D"_blank" style=3D"color:#000000;=
+"><img src=3D"https://res.info.samsungusa.com/res/samsung_mkt_prod1/Outline=
+d_x.png" alt=3D"Twitter" width=3D"80" border=3D"0" style=3D"display:block;w=
+idth:100%; height:auto;" /></a></td>
+          <td align=3D"left" valign=3D"top" width=3D"16%"><a _label=3D"99_9=
+9_social_youtube_graphic_static" href=3D"https://rt2-t.samsunggalaxy.email/=
+r/=3Fid=3Dhd182e7b,45e3aff,27551" target=3D"_blank" style=3D"color:#000000;=
+"><img src=3D"https://res.info.samsungusa.com/res/samsung_mkt_prod1/Outline=
+d_Youtube.png" alt=3D"YouTube" width=3D"80" border=3D"0" style=3D"display:b=
+lock;width:100%; height:auto;" /></a></td>
+          <td align=3D"left" valign=3D"top" width=3D"16%"><a _label=3D"99_9=
+9_social_SMS_graphic_static" href=3D"https://rt2-t.samsunggalaxy.email/r/=
+=3Fid=3Dhd182e7b,45e3aff,27552" target=3D"_blank" style=3D"color:#000000;">=
+<img src=3D"https://res.info.samsungusa.com/res/samsung_mkt_prod1/Outlined_=
+SMS.png" alt=3D"SMS" width=3D"80" border=3D"0" style=3D"display:block;width=
+:100%; height:auto;" /></a></td>
+          <td align=3D"left" valign=3D"top" width=3D"10%">&nbsp;</td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+</table>
+<!-- Social Icons Footer_Non-Mobile : END -->
+    
+    <!-- Social Icons Footer_Mobile : END --> 
+    
+    <!-- Email Footer : BEGIN -->
+    <table role=3D"presentation" cellspacing=3D"0" cellpadding=3D"0" border=
+=3D"0" align=3D"center" width=3D"100%" style=3D"max-width: 480px;">
+      <tr>
+        <td style=3D"padding: 0px 10px 40px 10px;width: 100%;font-size: 12p=
+x; font-family: Arial, Helvetica, sans-serif; mso-height-rule: exactly; lin=
+e-height:16px; text-align: left; color: #727272;"><table role=3D"presentati=
+on" cellspacing=3D"0" cellpadding=3D"0" border=3D"0" align=3D"center" style=
+=3D"max-width:480px; background: transparent; padding-bottom:0px" width=3D"=
+100%">
+            <tr>
+              <td style=3D"font-size:12px; font-family:Arial, Helvetica, sa=
+ns-serif; line-height:16px; text-align:left; color:#727272;padding-bottom: =
+15px;"><sup style=3D"line-height: 0;font-size: 10px;">&#9651;</sup> Offer v=
+alid for 30 days from email receipt or until , whichever is earliest. Offer=
+ valid only on <a _label=3D"99_99_legal_static" href=3D"https://rt2-t.samsu=
+nggalaxy.email/r/=3Fid=3Dhd182e7b,45e3aff,27553&e=3DcDE9MDIxNTYwNTQ0MCZwMj1=
+ETTE3MDAmcDM9JnA0PVNMMQ&s=3DklqGU3hKAOzd7VrPezAKo1eaAKw9xdX_3-nce46j6Ho" ta=
+rget=3D"_blank" style=3D"text-decoration: underline; color: #727272;">Samsu=
+ng.com</a> and Shop Samsung App orders shipped within the U.S. and excludes=
+ bundles, non-Samsung original products and accessories and cannot be combi=
+ned with any other rebate, offer or discount unless specifically provided f=
+or in the terms and conditions of such offers. Taxes, shipping fees and oth=
+er costs may apply. Samsung reserves the right to modify or discontinue thi=
+s offer at any time.<br>
+                <br>
+                <sup style=3D"line-height: 0;font-size: 10px;">&#8224;</sup=
+> No Interest if Paid in Full within 12, 18 or 24 Months: Available on purc=
+hases of select products charged to a Samsung Financing account. Minimum pu=
+rchase: &#36;50. To avoid interest, you must pay the full promo balance bef=
+ore the promo period ends. If you do not, you will be charged interest from=
+ the purchase date at the standard Purchase APR. After the promo period end=
+s, the standard APR also applies to the remaining balance and the charged i=
+nterest. Minimum monthly payments required, but minimum payments will not p=
+ay off the balance on time. You must make larger payments to avoid the inte=
+rest. Advertised monthly payment, if any, is greater than your required min=
+imum monthly payment and may exclude taxes, delivery or other charges. Limi=
+ted Time Offer. Regular account terms apply to non-promo purchases. Standar=
+d Purchase APR: 29.99&#37;. Minimum interest charge: $1. Prior purchases ex=
+cluded. Account must be in good standing. Subject to credit approval. Samsu=
+ng Financing account issued by TD Bank, N.A. </td>
+            </tr>
+          </table>
+          You received this email as a valued subscriber of Samsung updates=
+ and<span>&nbsp;</span>promotions.<br /><br />
+                  To ensure delivery, please add <a href=3D"mailto:samsung@=
+innovations.samsungusa.com" target=3D"_blank" style=3D"color:#6d6e71; text-=
+decoration: none;">samsung@innovations.samsungusa.com</a> to your address&n=
+bsp;book. <br />
+                  <br />
+                  Please do not reply to this email. If you need to contact=
+ us with questions or feedback, please <a _label=3D"99_99_contact_zzz_text_=
+static" href=3D"https://rt2-t.samsunggalaxy.email/r/=3Fid=3Dhd182e7b,45e3af=
+f,27554" target=3D"_blank" style=3D"color:#6d6e71; text-decoration: underli=
+ne;">contact&nbsp;Customer&nbsp;Service.</a><br />
+                  <br />
+                  If you no longer wish to receive email from Samsung, <a _=
+label=3D"99_99_unsub_zzz_text_static" href=3D"https://rt2-t.samsunggalaxy.e=
+mail/r/=3Fid=3Dhd182e7b,45e3aff,27555" target=3D"_blank" style=3D"color:#6d=
+6e71; text-decoration: underline;">click&nbsp;here</a> to&nbsp;unsubscribe.=
+<br />
+                  <br />
+                  <a _label=3D"99_99_legal_zzz_text_static" href=3D"https:/=
+/rt2-t.samsunggalaxy.email/r/=3Fid=3Dhd182e7b,45e3aff,27556" target=3D"_bla=
+nk" style=3D"color:#6d6e71; text-decoration: underline;">Legal</a> | <a _la=
+bel=3D"99_99_privacy_zzz_text_static" href=3D"https://rt2-t.samsunggalaxy.e=
+mail/r/=3Fid=3Dhd182e7b,45e3aff,27557" target=3D"_blank" style=3D"color:#6d=
+6e71; text-decoration: underline;">Privacy&nbsp;Policy</a> <br />
+                  &copy; 2025
+          Samsung Electronics America, Inc. Samsung and all other trademark=
+s and service marks in the preceding are owned by Samsung Electronics Co., =
+Ltd. or its affiliates.
+           <br />
+<br />
+<span class=3D"addressColor" style=3D"color:#75787b; text-decoration:none;"=
+>Sams&zwj;ung E&#8203;l&#8203;e&#8203;ct&zwj;r&#8203;o&#8203;n&#8203;i&#820=
+3;c&#8203;s A&#8203;m&#8203;e&zwj;r&#8203;i&#8203;c&#8203;a<br />
+8&zwj;5 C&#8203;h&zwj;a&#8203;l&#8203;l&#8203;e&zwj;n&#8203;g&#8203;e&#8203=
+;r R&zwj;o&zwj;a&zwj;d<br />
+R&#8203;i&#8203;d&#8203;g&#8203;e&zwj;f&#8203;i&#8203;e&#8203;l&#8203;d P&#=
+8203;a&zwj;r&#8203;k, N&zwj;J 0&zwj;7&zwj;6&zwj;6&zwj;0</span></td>
+      </tr>
+    </table>
+    <!-- Email Footer : END --> 
+    
+    <!-- MI Tracking Pixel : BEGIN -->
+    <table width=3D"1" height=3D"1" cellpadding=3D"0" cellspacing=3D"0" bor=
+der=3D"0">
+      <tr>
+        <td style=3D"font-size:0px; line-height:0px;"><img src=3D"https://m=
+i.samsungusa.com/p/cp/7c8ccb01b3d0bc7f/o.gif=3Fmi_u=3D0215605440" width=3D"=
+1" height=3D"1" alt=3D"" aria-hidden=3D"true" /></td>
+      </tr>
+    </table>
+    <!-- MI Tracking Pixel : END --> 
+    
+    <!--[if mso]>
+      </td></tr></table>
+        </td></tr></table>
+           <![endif]--> 
+    
+  </div>
+</center>
+<img height=3D'0' width=3D'0' alt=3D'' src=3D'https://rt2-t.samsunggalaxy.e=
+mail/r/=3Fid=3Dhd182e7b,45e3aff,1'/></body>
+</html>
+

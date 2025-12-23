@@ -1,0 +1,1255 @@
+Delivered-To: thepixelkidgamer@gmail.com
+Received: by 2002:a05:6a10:e145:b0:5e1:1c23:8f90 with SMTP id b5csp1816376pxw;
+        Sat, 1 Mar 2025 16:31:04 -0800 (PST)
+X-Google-Smtp-Source: AGHT+IH7omrJ1anlU1n8ByfUQMgxqcbYj8lsfA4wmBLnPGvV7f0bgBQ/LOO6lHql/cRpy+1aG53W
+X-Received: by 2002:a05:690c:340b:b0:6fd:3164:a65b with SMTP id 00721157ae682-6fd39601162mr139014857b3.18.1740875464142;
+        Sat, 01 Mar 2025 16:31:04 -0800 (PST)
+ARC-Seal: i=1; a=rsa-sha256; t=1740875464; cv=none;
+        d=google.com; s=arc-20240605;
+        b=KeRQhFmKszh10aqLHD+2RbLoB39n8NiVuf/aTym17a9Wat7ySxutyyL+QmBM3Y7hpz
+         J7gJgeqAXX3iK3lTihF/roTS3n4/f1KWVrTLNlhRiTgXuqN+eIiB7d8lZ3lZNIFEN+8m
+         P95cDMegrMgVUBG0FPk5opu9sCWz8f2Z8WAyGOQuzAkTw6UcPblxHHJUrpfxYXgDLAQW
+         AVsQJBTuPe6+Uvy17K1ZPqsKB6u5oufoCUjfHb0s9CGW3Bm5nn6jY4MPrA1eaDnjPdPm
+         ul/PxmlYMzd4aCNnhEDa+4hp7e0imf6E3rmsX1SWo0X5IQcKGLWpTxM1mEP+9XTfMRr1
+         8o5g==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20240605;
+        h=from:subject:list-unsubscribe-post:reply-to:list-unsubscribe
+         :mime-version:date:message-id:to:dkim-signature;
+        bh=/I4Dn0WGsS1GHRUjzgdxKl9pdulsKozPoml19g7coY0=;
+        fh=Fup0AneFsVJgS1FxtA9hyVWZZ/E2tP6fn5o9klp1FnA=;
+        b=e9tJ0EkosOBPcekJ9Vy2tOrID05JgtPjfK4MIErgtuexdkyaB35MzHhHQyCG/0Y5Bg
+         dBMWrrF9ssfaIP4/hwWJGKjirS/qmIfceSTYEDROP8IMcSED7iJzfbrymql/kVrduMr8
+         i4XVTsl4Ww6uFg6NtYSh7SuC53XBK7LVA+K8BLjaWs3djS08jAWeusIsbuDK68vd6NF8
+         8rEEz2qgE1K3FkoPAjucSDQmgw/Mbtoh/WobixQ+OqnOXFEC5dMLKKwTUk3wBRbS1Txo
+         zbhTBoz+TxpEquw/OrXTg9/olicW3NXesO0HKxRqS08FjoZG4JtJQHke+eYUvM/cSZSP
+         jjVA==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@inspiringquotes.com header.s=scph0221 header.b=jghcfT1R;
+       spf=pass (google.com: domain of msprvs1=20156tvkrca5j=bounces-270209-2@spmailtechnolo.com designates 156.70.12.156 as permitted sender) smtp.mailfrom="msprvs1=20156TVKRcA5j=bounces-270209-2@spmailtechnolo.com";
+       dmarc=pass (p=QUARANTINE sp=NONE dis=NONE) header.from=inspiringquotes.com
+Return-Path: <msprvs1=20156TVKRcA5j=bounces-270209-2@spmailtechnolo.com>
+Received: from mta-70-12-156.sparkpostmail.com (mta-70-12-156.sparkpostmail.com. [156.70.12.156])
+        by mx.google.com with ESMTPS id 00721157ae682-6fd3cb8171fsi52992277b3.288.2025.03.01.16.31.03
+        for <thepixelkidgamer@gmail.com>
+        (version=TLS1_2 cipher=ECDHE-ECDSA-AES128-GCM-SHA256 bits=128/128);
+        Sat, 01 Mar 2025 16:31:04 -0800 (PST)
+Received-SPF: pass (google.com: domain of msprvs1=20156tvkrca5j=bounces-270209-2@spmailtechnolo.com designates 156.70.12.156 as permitted sender) client-ip=156.70.12.156;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@inspiringquotes.com header.s=scph0221 header.b=jghcfT1R;
+       spf=pass (google.com: domain of msprvs1=20156tvkrca5j=bounces-270209-2@spmailtechnolo.com designates 156.70.12.156 as permitted sender) smtp.mailfrom="msprvs1=20156TVKRcA5j=bounces-270209-2@spmailtechnolo.com";
+       dmarc=pass (p=QUARANTINE sp=NONE dis=NONE) header.from=inspiringquotes.com
+Return-Path: <msprvs1=20156TVKRcA5j=bounces-270209-2@spmailtechnolo.com>
+X-MSFBL: UEUcjZ9rQKa4bFIRaCQcKn6fYR8PllZ6UbiJc+GgbCA=|eyJyIjoidGhlcGl4ZWx
+	raWRnYW1lckBnbWFpbC5jb20iLCJjdXN0b21lcl9pZCI6IjI3MDIwOSIsInRlbmF
+	udF9pZCI6InNwYyIsIm1lc3NhZ2VfaWQiOiI2N2JmYzdhNmMzNjc4OGY0M2U3YiI
+	sInN1YmFjY291bnRfaWQiOiIyIn0=
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=inspiringquotes.com;
+	s=scph0221; t=1740875463; i=@inspiringquotes.com;
+	bh=/I4Dn0WGsS1GHRUjzgdxKl9pdulsKozPoml19g7coY0=;
+	h=To:Message-ID:Date:Content-Type:List-Unsubscribe:
+	 List-Unsubscribe-Post:Subject:From:From:To:Cc:Subject;
+	b=jghcfT1RA3Sew281BTEFiyF0zsIX1PRa7LLUG/gRC2MYepa/+x0v9ui1xmG/BSR1b
+	 KqHYkjZQYZ7O6lC1dRd2RlZCWtT6RGkfi8TrDVJ+iSbhUnIWoHp5iOzAwRH+4QBLr6
+	 WNfVDUcBf4+2LnUoDDiRazvIVHq5P8hqiIxIoU44=
+Received: from [10.90.5.86] ([10.90.5.86])
+	by i-0c66f77c27b228b86.mta1vrest.sd.prd.sparkpost (ecelerity 4.8.0.74368 r(msys-ecelerity:tags/4.8.0.17)) with REST
+	id B7/EB-22567-7C6A3C76; Sun, 02 Mar 2025 00:31:03 +0000
+To: thepixelkidgamer@gmail.com
+Message-ID: <B7.EB.22567.7C6A3C76@i-0c66f77c27b228b86.mta1vrest.sd.prd.sparkpost>
+Date: Sun, 02 Mar 2025 00:31:03 +0000
+Content-Type: multipart/alternative; boundary="_----a0yiCv0H0CzwYErHlD4miA===_67/EB-22567-7C6A3C76"
+MIME-Version: 1.0
+X-Custom-Campaign-ID: 2679241941
+List-Unsubscribe: <https://track.inspiringquotes.com/?xul=33lpy68g8ow9tbx4xvuuuw9ns20b6s18i75fnegjy56wxxjo9qxsej63lmumw3b9p0gl96rktptlen37nb9j5uqhltf&amp;__stmp=ssh03q&amp;ei=thepixelkidgamer@gmail.com>
+X-JOB-ID: 2679241941
+Reply-To: hello@inspiringquotes.com
+List-Unsubscribe-Post: List-Unsubscribe=One-Click
+Subject: Funny Quotes About Getting Old
+From: "Inspiring Quotes" <hello@inspiringquotes.com>
+X-Campaign_ID: 2674487418-2679241941
+X-CampaignID: 82431740846662C2674487418E61821
+
+--_----a0yiCv0H0CzwYErHlD4miA===_67/EB-22567-7C6A3C76
+Content-Transfer-Encoding: quoted-printable
+Content-Type: text/plain; charset="UTF-8"
+
+This email contains dynamic content that is unsupported in Plain Text versi=
+on. To view it, please refer to the HTML version of this email.}} Inspiring=
+ Quotes is a celebration of what unites us =E2=80=93 the drive to live happ=
+ier, healthier, more fulfilling lives. It=E2=80=99s the human goal, and we =
+could all use a little inspiration for the journey.=C2=A0=E2=80=8C=C2=A0=E2=
+=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=
+=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=
+=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=
+=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=
+=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=
+=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=
+=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=
+=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=
+=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=
+=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=
+=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=
+=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=
+=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=
+=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=
+=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=
+=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=
+=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=
+=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=
+=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=
+=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=
+=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=
+=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=
+=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=
+=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C   =0A=0Ahttps://tracker=
+.inspiringquotes.com/tc=3Fd=3D34ae34700135623d533391973a5eeb89aa724ed87fc3=
+ee37cfbf1104627deebd2872c2f006ec8fae9a0bc2c4c93914fa4ed3c3a89d678fac359b9be=
+aedea1b979ba4c07ce72d396cdf8e6f941920b35b72cf8d564c41999ad0f41840d103c0039c=
+9632bb55279783dfb305e3119d34cca0056584543318d5a247110bcf05af11775d795d75033=
+1aee039076108b9b56cce0d8c3ab1cb0525db8c76429fa3988d&i=3Dgl-1&t=3Dhttps%3A%2=
+F%2Fwww.inspiringquotes.com%2F%3Fliu%3D49ccc6a372611f80cf74a31a5e6bff0c=0A=
+=0ASaturday, March 1, 2025=0A=0Ahttps://tracker.inspiringquotes.com/tc=3Fd=
+=3D34ae34700135623d533391973a5eeb89aa724ed87fc3ee37cfbf1104627deebd2872c2f0=
+06ec8fae9a0bc2c4c93914fa4ed3c3a89d678fac359b9beaedea1b979ba4c07ce72d396cdf8=
+e6f941920b35b72cf8d564c41999ad0f41840d103c0039c9632bb55279783dfb305e3119d34=
+cca0056584543318d5a247110bcf05af11775d795d750331aee039076108b9b56cce0d8c3ab=
+1cb0525db8c76429fa3988d&i=3Dfa-1&t=3Dhttps%3A%2F%2Fwww.inspiringquotes.com%=
+2Fredirect%2Farticle%3Faid%3D6210067423e280000739fdf1%26e%3Dthepixelkidgame=
+r%40gmail.com%26mcid%3D2674487418%26mcs%3DInspiring+Quotes%26pc%3D%26psc%3D=
+%26mcoid%3D61821%26mmid%3D17936032%26msid%3D1105230636%26liu%3D49ccc6a37261=
+1f80cf74a31a5e6bff0c=0A=0Ahttps://tracker.inspiringquotes.com/tc=3Fd=3D34ae=
+34700135623d533391973a5eeb89aa724ed87fc3ee37cfbf1104627deebd2872c2f006ec8fa=
+e9a0bc2c4c93914fa4ed3c3a89d678fac359b9beaedea1b979ba4c07ce72d396cdf8e6f9419=
+20b35b72cf8d564c41999ad0f41840d103c0039c9632bb55279783dfb305e3119d34cca0056=
+584543318d5a247110bcf05af11775d795d750331aee039076108b9b56cce0d8c3ab1cb0525=
+db8c76429fa3988d&i=3Dfa-2&t=3Dhttps%3A%2F%2Fwww.inspiringquotes.com%2Fredir=
+ect%2Farticle%3Faid%3D6210067423e280000739fdf1%26e%3Dthepixelkidgamer%40gma=
+il.com%26mcid%3D2674487418%26mcs%3DInspiring+Quotes%26pc%3D%26psc%3D%26mcoi=
+d%3D61821%26mmid%3D17936032%26msid%3D1105230636%26liu%3D49ccc6a372611f80cf7=
+4a31a5e6bff0c=0A=0A=C2=A0=0A=0A10 Historic Quotes From the State of the Uni=
+on=0Ahttps://tracker.inspiringquotes.com/tc=3Fd=3D34ae34700135623d533391973=
+a5eeb89aa724ed87fc3ee37cfbf1104627deebd2872c2f006ec8fae9a0bc2c4c93914fa4ed3=
+c3a89d678fac359b9beaedea1b979ba4c07ce72d396cdf8e6f941920b35b72cf8d564c41999=
+ad0f41840d103c0039c9632bb55279783dfb305e3119d34cca0056584543318d5a247110bcf=
+05af11775d795d750331aee039076108b9b56cce0d8c3ab1cb0525db8c76429fa3988d&i=3D=
+fa-3&t=3Dhttps%3A%2F%2Fwww.inspiringquotes.com%2Fredirect%2Farticle%3Faid%3=
+D6210067423e280000739fdf1%26e%3Dthepixelkidgamer%40gmail.com%26mcid%3D26744=
+87418%26mcs%3DInspiring+Quotes%26pc%3D%26psc%3D%26mcoid%3D61821%26mmid%3D17=
+936032%26msid%3D1105230636%26liu%3D49ccc6a372611f80cf74a31a5e6bff0c=0A=0ASo=
+me of the most memorable presidential statements can be found within these =
+annual political screeds.=0A=0ARead Article=0Ahttps://tracker.inspiringquot=
+es.com/tc=3Fd=3D34ae34700135623d533391973a5eeb89aa724ed87fc3ee37cfbf1104627=
+deebd2872c2f006ec8fae9a0bc2c4c93914fa4ed3c3a89d678fac359b9beaedea1b979ba4c0=
+7ce72d396cdf8e6f941920b35b72cf8d564c41999ad0f41840d103c0039c9632bb55279783d=
+fb305e3119d34cca0056584543318d5a247110bcf05af11775d795d750331aee039076108b9=
+b56cce0d8c3ab1cb0525db8c76429fa3988d&i=3Dfa-4&t=3Dhttps%3A%2F%2Fwww.inspiri=
+ngquotes.com%2Fredirect%2Farticle%3Faid%3D6210067423e280000739fdf1%26e%3Dth=
+epixelkidgamer%40gmail.com%26mcid%3D2674487418%26mcs%3DInspiring+Quotes%26p=
+c%3D%26psc%3D%26mcoid%3D61821%26mmid%3D17936032%26msid%3D1105230636%26liu%3=
+D49ccc6a372611f80cf74a31a5e6bff0c=0A=0Ahttps://tracker.inspiringquotes.com/=
+tc=3Fd=3D34ae34700135623d533391973a5eeb89aa724ed87fc3ee37cfbf1104627deebd28=
+72c2f006ec8fae9a0bc2c4c93914fa4ed3c3a89d678fac359b9beaedea1b979ba4c07ce72d3=
+96cdf8e6f941920b35b72cf8d564c41999ad0f41840d103c0039c9632bb55279783dfb305e3=
+119d34cca0056584543318d5a247110bcf05af11775d795d750331aee039076108b9b56cce0=
+d8c3ab1cb0525db8c76429fa3988d&i=3Dgl-2&clt=3Dad&clst=3Dliveintent&t=3Dhttps=
+%3A%2F%2Fsli.inspiringquotes.com%2Fclick%3Fs%3D814300%26li%3D2674487418%26e=
+%3Dthepixelkidgamer%40gmail.com%26p%3D17936032%26stpe%3Ddefault%26liu%3D49c=
+cc6a372611f80cf74a31a5e6bff0c%26liu%3D49ccc6a372611f80cf74a31a5e6bff0c=0A=
+=0Ahttps://tracker.inspiringquotes.com/tc=3Fd=3D34ae34700135623d533391973a5=
+eeb89aa724ed87fc3ee37cfbf1104627deebd2872c2f006ec8fae9a0bc2c4c93914fa4ed3c3=
+a89d678fac359b9beaedea1b979ba4c07ce72d396cdf8e6f941920b35b72cf8d564c41999ad=
+0f41840d103c0039c9632bb55279783dfb305e3119d34cca0056584543318d5a247110bcf05=
+af11775d795d750331aee039076108b9b56cce0d8c3ab1cb0525db8c76429fa3988d&i=3Dta=
+-1&t=3Dhttps%3A%2F%2Fwww.inspiringquotes.com%2Fredirect%2Farticle%3Faid%3D6=
+51d77c7c83d20000782b8b1%26e%3Dthepixelkidgamer%40gmail.com%26mcid%3D2674487=
+418%26mcs%3DInspiring+Quotes%26pc%3D%26psc%3D%26mcoid%3D61821%26mmid%3D1793=
+6032%26msid%3D1105230636%26liu%3D49ccc6a372611f80cf74a31a5e6bff0c=0A=0Ahttp=
+s://tracker.inspiringquotes.com/tc=3Fd=3D34ae34700135623d533391973a5eeb89aa=
+724ed87fc3ee37cfbf1104627deebd2872c2f006ec8fae9a0bc2c4c93914fa4ed3c3a89d678=
+fac359b9beaedea1b979ba4c07ce72d396cdf8e6f941920b35b72cf8d564c41999ad0f41840=
+d103c0039c9632bb55279783dfb305e3119d34cca0056584543318d5a247110bcf05af11775=
+d795d750331aee039076108b9b56cce0d8c3ab1cb0525db8c76429fa3988d&i=3Dta-2&t=3D=
+https%3A%2F%2Fwww.inspiringquotes.com%2Fredirect%2Farticle%3Faid%3D651d77c7=
+c83d20000782b8b1%26e%3Dthepixelkidgamer%40gmail.com%26mcid%3D2674487418%26m=
+cs%3DInspiring+Quotes%26pc%3D%26psc%3D%26mcoid%3D61821%26mmid%3D17936032%26=
+msid%3D1105230636%26liu%3D49ccc6a372611f80cf74a31a5e6bff0c=0A=0AThe 13 Most=
+ Romantic Lines in Literature=0Ahttps://tracker.inspiringquotes.com/tc=3Fd=
+=3D34ae34700135623d533391973a5eeb89aa724ed87fc3ee37cfbf1104627deebd2872c2f0=
+06ec8fae9a0bc2c4c93914fa4ed3c3a89d678fac359b9beaedea1b979ba4c07ce72d396cdf8=
+e6f941920b35b72cf8d564c41999ad0f41840d103c0039c9632bb55279783dfb305e3119d34=
+cca0056584543318d5a247110bcf05af11775d795d750331aee039076108b9b56cce0d8c3ab=
+1cb0525db8c76429fa3988d&i=3Dta-3&t=3Dhttps%3A%2F%2Fwww.inspiringquotes.com%=
+2Fredirect%2Farticle%3Faid%3D651d77c7c83d20000782b8b1%26e%3Dthepixelkidgame=
+r%40gmail.com%26mcid%3D2674487418%26mcs%3DInspiring+Quotes%26pc%3D%26psc%3D=
+%26mcoid%3D61821%26mmid%3D17936032%26msid%3D1105230636%26liu%3D49ccc6a37261=
+1f80cf74a31a5e6bff0c=0A=0ARead Article=0Ahttps://tracker.inspiringquotes.co=
+m/tc=3Fd=3D34ae34700135623d533391973a5eeb89aa724ed87fc3ee37cfbf1104627deebd=
+2872c2f006ec8fae9a0bc2c4c93914fa4ed3c3a89d678fac359b9beaedea1b979ba4c07ce72=
+d396cdf8e6f941920b35b72cf8d564c41999ad0f41840d103c0039c9632bb55279783dfb305=
+e3119d34cca0056584543318d5a247110bcf05af11775d795d750331aee039076108b9b56cc=
+e0d8c3ab1cb0525db8c76429fa3988d&i=3Dta-4&t=3Dhttps%3A%2F%2Fwww.inspiringquo=
+tes.com%2Fredirect%2Farticle%3Faid%3D651d77c7c83d20000782b8b1%26e%3Dthepixe=
+lkidgamer%40gmail.com%26mcid%3D2674487418%26mcs%3DInspiring+Quotes%26pc%3D%=
+26psc%3D%26mcoid%3D61821%26mmid%3D17936032%26msid%3D1105230636%26liu%3D49cc=
+c6a372611f80cf74a31a5e6bff0c=0A=0Ahttps://tracker.inspiringquotes.com/tc=3F=
+d=3D34ae34700135623d533391973a5eeb89aa724ed87fc3ee37cfbf1104627deebd2872c2f=
+006ec8fae9a0bc2c4c93914fa4ed3c3a89d678fac359b9beaedea1b979ba4c07ce72d396cdf=
+8e6f941920b35b72cf8d564c41999ad0f41840d103c0039c9632bb55279783dfb305e3119d3=
+4cca0056584543318d5a247110bcf05af11775d795d750331aee039076108b9b56cce0d8c3a=
+b1cb0525db8c76429fa3988d&i=3Dta-5&t=3Dhttps%3A%2F%2Fwww.inspiringquotes.com=
+%2Fredirect%2Farticle%3Faid%3D6329231f3146070007e591d2%26e%3Dthepixelkidgam=
+er%40gmail.com%26mcid%3D2674487418%26mcs%3DInspiring+Quotes%26pc%3D%26psc%3=
+D%26mcoid%3D61821%26mmid%3D17936032%26msid%3D1105230636%26liu%3D49ccc6a3726=
+11f80cf74a31a5e6bff0c=0A=0Ahttps://tracker.inspiringquotes.com/tc=3Fd=3D34a=
+e34700135623d533391973a5eeb89aa724ed87fc3ee37cfbf1104627deebd2872c2f006ec8f=
+ae9a0bc2c4c93914fa4ed3c3a89d678fac359b9beaedea1b979ba4c07ce72d396cdf8e6f941=
+920b35b72cf8d564c41999ad0f41840d103c0039c9632bb55279783dfb305e3119d34cca005=
+6584543318d5a247110bcf05af11775d795d750331aee039076108b9b56cce0d8c3ab1cb052=
+5db8c76429fa3988d&i=3Dta-6&t=3Dhttps%3A%2F%2Fwww.inspiringquotes.com%2Fredi=
+rect%2Farticle%3Faid%3D6329231f3146070007e591d2%26e%3Dthepixelkidgamer%40gm=
+ail.com%26mcid%3D2674487418%26mcs%3DInspiring+Quotes%26pc%3D%26psc%3D%26mco=
+id%3D61821%26mmid%3D17936032%26msid%3D1105230636%26liu%3D49ccc6a372611f80cf=
+74a31a5e6bff0c=0A=0AFunny Quotes About Getting Old=0Ahttps://tracker.inspir=
+ingquotes.com/tc=3Fd=3D34ae34700135623d533391973a5eeb89aa724ed87fc3ee37cfbf=
+1104627deebd2872c2f006ec8fae9a0bc2c4c93914fa4ed3c3a89d678fac359b9beaedea1b9=
+79ba4c07ce72d396cdf8e6f941920b35b72cf8d564c41999ad0f41840d103c0039c9632bb55=
+279783dfb305e3119d34cca0056584543318d5a247110bcf05af11775d795d750331aee0390=
+76108b9b56cce0d8c3ab1cb0525db8c76429fa3988d&i=3Dta-7&t=3Dhttps%3A%2F%2Fwww.=
+inspiringquotes.com%2Fredirect%2Farticle%3Faid%3D6329231f3146070007e591d2%2=
+6e%3Dthepixelkidgamer%40gmail.com%26mcid%3D2674487418%26mcs%3DInspiring+Quo=
+tes%26pc%3D%26psc%3D%26mcoid%3D61821%26mmid%3D17936032%26msid%3D1105230636%=
+26liu%3D49ccc6a372611f80cf74a31a5e6bff0c=0A=0ARead Article=0Ahttps://tracke=
+r.inspiringquotes.com/tc=3Fd=3D34ae34700135623d533391973a5eeb89aa724ed87fc3=
+ee37cfbf1104627deebd2872c2f006ec8fae9a0bc2c4c93914fa4ed3c3a89d678fac359b9be=
+aedea1b979ba4c07ce72d396cdf8e6f941920b35b72cf8d564c41999ad0f41840d103c0039c=
+9632bb55279783dfb305e3119d34cca0056584543318d5a247110bcf05af11775d795d75033=
+1aee039076108b9b56cce0d8c3ab1cb0525db8c76429fa3988d&i=3Dta-8&t=3Dhttps%3A%2=
+F%2Fwww.inspiringquotes.com%2Fredirect%2Farticle%3Faid%3D6329231f3146070007=
+e591d2%26e%3Dthepixelkidgamer%40gmail.com%26mcid%3D2674487418%26mcs%3DInspi=
+ring+Quotes%26pc%3D%26psc%3D%26mcoid%3D61821%26mmid%3D17936032%26msid%3D110=
+5230636%26liu%3D49ccc6a372611f80cf74a31a5e6bff0c=0A=0Ahttps://tracker.inspi=
+ringquotes.com/tc=3Fd=3D34ae34700135623d533391973a5eeb89aa724ed87fc3ee37cfb=
+f1104627deebd2872c2f006ec8fae9a0bc2c4c93914fa4ed3c3a89d678fac359b9beaedea1b=
+979ba4c07ce72d396cdf8e6f941920b35b72cf8d564c41999ad0f41840d103c0039c9632bb5=
+5279783dfb305e3119d34cca0056584543318d5a247110bcf05af11775d795d750331aee039=
+076108b9b56cce0d8c3ab1cb0525db8c76429fa3988d&i=3Dgl-3&clt=3Dad&clst=3Dlivei=
+ntent&t=3Dhttps%3A%2F%2Fsli.inspiringquotes.com%2Fclick%3Fs%3D814304%26li%3=
+D2674487418%26e%3Dthepixelkidgamer%40gmail.com%26p%3D17936032%26stpe%3Ddefa=
+ult%26liu%3D49ccc6a372611f80cf74a31a5e6bff0c%26liu%3D49ccc6a372611f80cf74a3=
+1a5e6bff0c=0A=0Ahttps://tracker.inspiringquotes.com/tc=3Fd=3D34ae3470013562=
+3d533391973a5eeb89aa724ed87fc3ee37cfbf1104627deebd2872c2f006ec8fae9a0bc2c4c=
+93914fa4ed3c3a89d678fac359b9beaedea1b979ba4c07ce72d396cdf8e6f941920b35b72cf=
+8d564c41999ad0f41840d103c0039c9632bb55279783dfb305e3119d34cca0056584543318d=
+5a247110bcf05af11775d795d750331aee039076108b9b56cce0d8c3ab1cb0525db8c76429f=
+a3988d&i=3Dgl-4&t=3Dhttps%3A%2F%2Fwww.inspiringquotes.com%2F%3Fliu%3D49ccc6=
+a372611f80cf74a31a5e6bff0c=0A=0AHome=0Ahttps://tracker.inspiringquotes.com/=
+tc=3Fd=3D34ae34700135623d533391973a5eeb89aa724ed87fc3ee37cfbf1104627deebd28=
+72c2f006ec8fae9a0bc2c4c93914fa4ed3c3a89d678fac359b9beaedea1b979ba4c07ce72d3=
+96cdf8e6f941920b35b72cf8d564c41999ad0f41840d103c0039c9632bb55279783dfb305e3=
+119d34cca0056584543318d5a247110bcf05af11775d795d750331aee039076108b9b56cce0=
+d8c3ab1cb0525db8c76429fa3988d&i=3Dgl-5&t=3Dhttps%3A%2F%2Fwww.inspiringquote=
+s.com%2F%3Fliu%3D49ccc6a372611f80cf74a31a5e6bff0c=0A=C2=A0=C2=A0=C2=A0=0AQu=
+otes=0Ahttps://tracker.inspiringquotes.com/tc=3Fd=3D34ae34700135623d5333919=
+73a5eeb89aa724ed87fc3ee37cfbf1104627deebd2872c2f006ec8fae9a0bc2c4c93914fa4e=
+d3c3a89d678fac359b9beaedea1b979ba4c07ce72d396cdf8e6f941920b35b72cf8d564c419=
+99ad0f41840d103c0039c9632bb55279783dfb305e3119d34cca0056584543318d5a247110b=
+cf05af11775d795d750331aee039076108b9b56cce0d8c3ab1cb0525db8c76429fa3988d&i=
+=3Dgl-6&t=3Dhttps%3A%2F%2Fwww.inspiringquotes.com%2Fredirect%2Fcustom%3Fema=
+il%3Dthepixelkidgamer%40gmail.com%26customEndpoint%3D%2Finspirations%26liu%=
+3D49ccc6a372611f80cf74a31a5e6bff0c=0A=C2=A0=C2=A0=C2=A0=0AGames=0Ahttps://t=
+racker.inspiringquotes.com/tc=3Fd=3D34ae34700135623d533391973a5eeb89aa724ed=
+87fc3ee37cfbf1104627deebd2872c2f006ec8fae9a0bc2c4c93914fa4ed3c3a89d678fac35=
+9b9beaedea1b979ba4c07ce72d396cdf8e6f941920b35b72cf8d564c41999ad0f41840d103c=
+0039c9632bb55279783dfb305e3119d34cca0056584543318d5a247110bcf05af11775d795d=
+750331aee039076108b9b56cce0d8c3ab1cb0525db8c76429fa3988d&i=3Dgl-7&t=3Dhttps=
+%3A%2F%2Fwww.inspiringquotes.com%2Fredirect%2Fcustom%3Femail%3Dthepixelkidg=
+amer%40gmail.com%26customEndpoint%3D%2Fquestion%26liu%3D49ccc6a372611f80cf7=
+4a31a5e6bff0c=0A=C2=A0=C2=A0=C2=A0=0A=0Ahttps://tracker.inspiringquotes.com=
+/tc=3Fd=3D34ae34700135623d533391973a5eeb89aa724ed87fc3ee37cfbf1104627deebd2=
+872c2f006ec8fae9a0bc2c4c93914fa4ed3c3a89d678fac359b9beaedea1b979ba4c07ce72d=
+396cdf8e6f941920b35b72cf8d564c41999ad0f41840d103c0039c9632bb55279783dfb305e=
+3119d34cca0056584543318d5a247110bcf05af11775d795d750331aee039076108b9b56cce=
+0d8c3ab1cb0525db8c76429fa3988d&i=3Dgl-8&t=3Dhttps%3A%2F%2Fwww.inspiringquot=
+es.com%2F%3Fliu%3D49ccc6a372611f80cf74a31a5e6bff0c=0A=0AEmail Preferences=
+=0Ahttps://tracker.inspiringquotes.com/tc=3Fd=3D34ae34700135623d533391973a5=
+eeb89aa724ed87fc3ee37cfbf1104627deebd2872c2f006ec8fae9a0bc2c4c93914fa4ed3c3=
+a89d678fac359b9beaedea1b979ba4c07ce72d396cdf8e6f941920b35b72cf8d564c41999ad=
+0f41840d103c0039c9632bb55279783dfb305e3119d34cca0056584543318d5a247110bcf05=
+af11775d795d750331aee039076108b9b56cce0d8c3ab1cb0525db8c76429fa3988d&i=3Dgl=
+-9&clt=3Dpreferences&t=3Dhttps%3A%2F%2Fwww.inspiringquotes.com%2Fredirect%2=
+Fpreferences%3Femail%3Dthepixelkidgamer%40gmail.com%26liu%3D49ccc6a372611f8=
+0cf74a31a5e6bff0c=0A |=0AUnsubscribe=0Ahttps://tracker.inspiringquotes.com/=
+tc=3Fd=3D34ae34700135623d533391973a5eeb89aa724ed87fc3ee37cfbf1104627deebd28=
+72c2f006ec8fae9a0bc2c4c93914fa4ed3c3a89d678fac359b9beaedea1b979ba4c07ce72d3=
+96cdf8e6f941920b35b72cf8d564c41999ad0f41840d103c0039c9632bb55279783dfb305e3=
+119d34cca0056584543318d5a247110bcf05af11775d795d750331aee039076108b9b56cce0=
+d8c3ab1cb0525db8c76429fa3988d&i=3Dgl-10&clt=3Dunsubscribe&t=3Dhttps%3A%2F%2=
+Fwww.inspiringquotes.com%2Fredirect%2Funsubscribe%3Femail%3Dthepixelkidgame=
+r%40gmail.com%26utm_campaign%3D2674487418%26liu%3D49ccc6a372611f80cf74a31a5=
+e6bff0c=0A |=0APrivacy Policy=0Ahttps://tracker.inspiringquotes.com/tc=3Fd=
+=3D34ae34700135623d533391973a5eeb89aa724ed87fc3ee37cfbf1104627deebd2872c2f0=
+06ec8fae9a0bc2c4c93914fa4ed3c3a89d678fac359b9beaedea1b979ba4c07ce72d396cdf8=
+e6f941920b35b72cf8d564c41999ad0f41840d103c0039c9632bb55279783dfb305e3119d34=
+cca0056584543318d5a247110bcf05af11775d795d750331aee039076108b9b56cce0d8c3ab=
+1cb0525db8c76429fa3988d&i=3Dgl-11&t=3Dhttps%3A%2F%2Fwww.inspiringquotes.com=
+%2Fredirect%2Fforward%3Fendpoint%3Dprivacy%26email%3Dthepixelkidgamer%40gma=
+il.com%26liu%3D49ccc6a372611f80cf74a31a5e6bff0c=0A |=0ATerms of Use=0Ahttps=
+://tracker.inspiringquotes.com/tc=3Fd=3D34ae34700135623d533391973a5eeb89aa7=
+24ed87fc3ee37cfbf1104627deebd2872c2f006ec8fae9a0bc2c4c93914fa4ed3c3a89d678f=
+ac359b9beaedea1b979ba4c07ce72d396cdf8e6f941920b35b72cf8d564c41999ad0f41840d=
+103c0039c9632bb55279783dfb305e3119d34cca0056584543318d5a247110bcf05af11775d=
+795d750331aee039076108b9b56cce0d8c3ab1cb0525db8c76429fa3988d&i=3Dgl-12&t=3D=
+https%3A%2F%2Fwww.inspiringquotes.com%2Fredirect%2Fforward%3Fendpoint%3Dter=
+ms%26email%3Dthepixelkidgamer%40gmail.com%26liu%3D49ccc6a372611f80cf74a31a5=
+e6bff0c=0A=0AAdvertisements:=0APowered by=0Ahttps://tracker.inspiringquotes=
+.com/tc=3Fd=3D34ae34700135623d533391973a5eeb89aa724ed87fc3ee37cfbf1104627d=
+eebd2872c2f006ec8fae9a0bc2c4c93914fa4ed3c3a89d678fac359b9beaedea1b979ba4c07=
+ce72d396cdf8e6f941920b35b72cf8d564c41999ad0f41840d103c0039c9632bb55279783df=
+b305e3119d34cca0056584543318d5a247110bcf05af11775d795d750331aee039076108b9b=
+56cce0d8c3ab1cb0525db8c76429fa3988d&i=3Dgl-13&clt=3Dad&clst=3Dliveintent&t=
+=3Dhttps%3A%2F%2Fsli.inspiringquotes.com%2Fclick%3Fs%3D814305%26li%3D267448=
+7418%26e%3Dthepixelkidgamer%40gmail.com%26p%3D17936032%26stpe%3Dstatic%26li=
+u%3D49ccc6a372611f80cf74a31a5e6bff0c=0A=0AAdChoices=0Ahttps://tracker.inspi=
+ringquotes.com/tc=3Fd=3D34ae34700135623d533391973a5eeb89aa724ed87fc3ee37cfb=
+f1104627deebd2872c2f006ec8fae9a0bc2c4c93914fa4ed3c3a89d678fac359b9beaedea1b=
+979ba4c07ce72d396cdf8e6f941920b35b72cf8d564c41999ad0f41840d103c0039c9632bb5=
+5279783dfb305e3119d34cca0056584543318d5a247110bcf05af11775d795d750331aee039=
+076108b9b56cce0d8c3ab1cb0525db8c76429fa3988d&i=3Dgl-14&clt=3Dad&clst=3Dlive=
+intent&t=3Dhttps%3A%2F%2Fsli.inspiringquotes.com%2Fclick%3Fs%3D814307%26li%=
+3D2674487418%26e%3Dthepixelkidgamer%40gmail.com%26p%3D17936032%26stpe%3Dsta=
+tic%26liu%3D49ccc6a372611f80cf74a31a5e6bff0c=0A=0AWe love to collaborate. T=
+o learn more about our sponsorship opportunities,=0Aplease connect with us=
+=0Ahere=0Ahttps://track.inspiringquotes.com/=3Fxtl=3D33f3hij1grqsas6cvrfqwk=
+hb63p96td9z03snkaf9dl4306up3q9e292ba5a6czlasztu31ena14l5pagqwosul84qnl56rmj=
+brytrj3zcm2x9t9vsowjxa592iiqbf5nhadyibs69tpma0oj55pxi9ao4u6y17iwqookgo3ltji=
+gju8i0rusldcy45dvrbng1q3653mj39auhzotajrm0oldaafqc58zt8hrsa7x0kiwml99g41fdv=
+x521m3jk&eih=3D11xypz0ajruq4ewpdk7mjse06cdclrbkvfqubqjr55&__stmp=3Dssh03q&_=
+_onlt=3Dt&emc_click_data=3D34ae34700135623d533391973a5eeb89aa724ed87fc3ee37=
+cfbf1104627deebd2872c2f006ec8fae9a0bc2c4c93914fa4ed3c3a89d678fac359b9beaede=
+a1b979ba4c07ce72d396cdf8e6f941920b35b72cf8d564c41999ad0f41840d103c0039c9632=
+bb55279783dfb305e3119d34cca0056584543318d5a247110bcf05af11775d795d750331aee=
+039076108b9b56cce0d8c3ab1cb0525db8c76429fa3988d=0A.=0A=0A1550 Larimer Stree=
+t, Suite 431, Denver, CO 80202=0Ahttps://tracker.inspiringquotes.com/tc=3Fd=
+=3D34ae34700135623d533391973a5eeb89aa724ed87fc3ee37cfbf1104627deebd2872c2f0=
+06ec8fae9a0bc2c4c93914fa4ed3c3a89d678fac359b9beaedea1b979ba4c07ce72d396cdf8=
+e6f941920b35b72cf8d564c41999ad0f41840d103c0039c9632bb55279783dfb305e3119d34=
+cca0056584543318d5a247110bcf05af11775d795d750331aee039076108b9b56cce0d8c3ab=
+1cb0525db8c76429fa3988d&i=3Dgl-16&t=3Dhttps%3A%2F%2Fwww.inspiringquotes.com=
+%2F%3Fliu%3D49ccc6a372611f80cf74a31a5e6bff0c
+--_----a0yiCv0H0CzwYErHlD4miA===_67/EB-22567-7C6A3C76
+Content-Transfer-Encoding: quoted-printable
+Content-Type: text/html; charset="UTF-8"
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.=
+w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">=0A<html><head><meta content=
+=3D"text/html; charset=3Dutf-8" http-equiv=3D"Content-Type"><meta content=
+=3D"telephone=3Dno" name=3D"format-detection"><meta content=3D"width=3Ddevi=
+ce-width;initial-scale=3D1;maximum-scale=3D1;user-scalable=3Dno;" name=3D"v=
+iewport"><meta content=3D"IE=3D9; IE=3D8; IE=3D7; IE=3DEDGE" http-equiv=3D"=
+X-UA-Compatible"><title>Inspiring Quotes</title><!--[if !mso]><!--><link hr=
+ef=3D"https://fonts.gstatic.com" rel=3D"preconnect"><link href=3D"https://f=
+onts.googleapis.com/css2=3Ffamily=3DMulish:wght@400;700;800&display=3Dswap"=
+ rel=3D"stylesheet"><!--<![endif]--><!--[if gte mso 9]>=0A      <xml>=0A   =
+      <o:OfficeDocumentSettings>=0A            <o:AllowPNG/>=0A            =
+<o:PixelsPerInch>96</o:PixelsPerInch>=0A         </o:OfficeDocumentSettings=
+>=0A      </xml>=0A    <![endif]--><style type=3D"text/css">/* Some resets =
+and issue fixes */=0A=09=09body {=0A=09=09=09width: 100%;=0A=09=09=09margin=
+: 0 auto;=0A=09=09=09font-family: 'Mulish', Helvetica, Arial, sans-serif;=
+=0A=09=09}=0A=09=09img {=0A=09=09=09border: 0;=0A=09=09=09max-width: 100%;=
+=0A=09=09}=0A=09=09p {=0A=09=09=09margin: 1em 0;=0A=09=09}=0A=09=09/*This r=
+esolves the Outlook 07, 10, and Gmail td padding issue fix*/=0A=09=09table =
+td {=0A=09=09=09border-collapse: collapse;=0A=09=09}=0A=09=09/*viewport wid=
+th scaling for all devices*/=0A=09=09@-ms-viewport {=0A=09=09=09width: devi=
+ce-width;=0A=09=09}=0A=09=09/*This resolves the issue when iphone puts link=
+s on dates, etc.*/=0A=09=09.appleLinks {=0A=09=09=09color: inherit;=0A=09=
+=09=09text-decoration: none;=0A=09=09}=0A=09=09.appleLinks a {=0A=09=09=09c=
+olor: inherit;=0A=09=09=09text-decoration: none;=0A=09=09}=0A=09=09a:visite=
+d {=0A=09=09=09color: inherit !important;=0A=09=09}=0A=09=09.mobile-only {=
+=0A=09=09=09display: none !important;=0A=09=09}=0A=09</style><style type=3D=
+"text/css">@media only screen and (max-width:620px) {=0A=09=09=09.mobile-on=
+ly {=0A=09=09=09=09display: block !important;=0A=09=09=09=09max-height: non=
+e !important;=0A=09=09=09=09font-size: inherit !important;=0A=09=09=09=09fl=
+oat: none !important;=0A=09=09=09=09width: inherit !important;=0A=09=09=09}=
+=0A=09=09=09.hide {=0A=09=09=09=09display: none !important;=0A=09=09=09}=0A=
+=09=09=09.main-table {=0A=09=09=09=09width: 100% !important;=0A=09=09=09}=
+=0A=09=09}=0A=09</style><style type=3D"text/css">@media only screen and (ma=
+x-width:620px) {=0A=09=09=09.stack-me {=0A=09=09=09=09width: 100% !importan=
+t;=0A=09=09=09=09display: block !important;=0A=09=09=09=09padding: 0px !imp=
+ortant;=0A=09=09=09=09text-align: center !important;=0A=09=09=09=09box-sizi=
+ng: border-box!important;=0A=09=09=09}=0A=09=09}=0A=09</style><style type=
+=3D"text/css">@media only screen and (max-width:620px) {=0A=09=09=09.center=
+-me {=0A=09=09=09=09text-align: center !important;=0A=09=09=09}=0A=09=09=09=
+.center-me {=0A=09=09=09=09margin: 0 auto!important;=0A=09=09=09}=0A=09=09=
+=09.full-width {=0A=09=09=09=09width: 100% !important;=0A=09=09=09}=0A=09=
+=09=09.align-left {=0A=09=09=09=09text-align: left!important;=0A=09=09=09}=
+=0A=09=09}=0A=09</style><style type=3D"text/css">@media only screen and (ma=
+x-width:620px) {=0A=09=09=09.pad-0 {=0A=09=09=09=09padding: 0px 0px 0px 0px=
+!important=0A=09=09=09}=0A=09=09=09.pad-1 {=0A=09=09=09=09padding: 24px 32p=
+x 24px 32px!important;=0A=09=09=09}=0A=09=09=09.pad-2 {=0A=09=09=09=09paddi=
+ng: 32px 16px 32px 16px!important;=0A=09=09=09}=0A=09=09=09.pad-3 {=0A=09=
+=09=09=09padding: 8px 0px 0px 0px!important;=0A=09=09=09}=0A=09=09=09.pad-4=
+ {=0A=09=09=09=09padding: 0px 0px 16px 0px!important=0A=09=09=09}=0A=09=09=
+=09.pad-5 {=0A=09=09=09=09padding: 20px 30px 20px 30px!important=0A=09=09=
+=09}=0A=09=09=09.pad-6 {=0A=09=09=09=09padding: 0px 30px 20px 30px!importan=
+t;=0A=09=09=09}=0A=09=09=09.pad-7 {=0A=09=09=09=09padding: 20px 36px 20px 3=
+6px!important;=0A=09=09=09}=0A=09=09=09.pad-8 {=0A=09=09=09=09padding: 14px=
+ 0px 4px 0px!important;=0A=09=09=09}=0A=09=09=09.pad-footer {=0A=09=09=09=
+=09padding:24px 8px 14px 8px!important;=0A=09=09=09}=0A=09=09}=0A=09</style=
+><style type=3D"text/css">@media only screen and (max-width:620px) {=0A=09=
+=09=09.ht-15 {=0A=09=09=09=09font-size: 15px!important;=0A=09=09=09=09line-=
+height: 15px!important;=0A=09=09=09=09height: 15px!important;=0A=09=09=09}=
+=0A=09=09=09.ht-20 {=0A=09=09=09=09font-size: 20px!important;=0A=09=09=09=
+=09line-height: 20px!important;=0A=09=09=09=09height: 20px!important;=0A=09=
+=09=09}=0A=09=09=09.ht-auto {=0A=09=09=09=09height: auto!important;=0A=09=
+=09=09}=0A=09=09=09.wd-65 {=0A=09=09=09=09width: 65px!important;=0A=09=09=
+=09}=0A=09=09=09.wd-250 {=0A=09=09=09=09width: 250px!important;=0A=09=09=09=
+}=0A=09=09=09.wd-210 {=0A=09=09=09=09width: 210px!important;=0A=09=09=09}=
+=0A=09=09}=0A=09</style><style type=3D"text/css">@media only screen and (ma=
+x-width:620px) {=0A=09=09=09.ft-13 {=0A=09=09=09=09font-size:13px!important=
+;=0A=09=09=09=09line-height: 15px!important=0A=09=09=09}=0A=09=09=09.ft-18 =
+{=0A=09=09=09=09font-size:18px!important;=0A=09=09=09=09line-height: 22px!i=
+mportant=0A=09=09=09}=0A=09=09}=0A=09</style><style type=3D"text/css">a[x-a=
+pple-data-detectors] {=0A=09=09=09color: inherit !important;=0A=09=09=09tex=
+t-decoration: none !important;=0A=09=09=09font-size: inherit !important;=0A=
+=09=09=09font-family: inherit !important;=0A=09=09=09font-weight: inherit !=
+important;=0A=09=09=09line-height: inherit !important;=0A=09=09}=0A=09</sty=
+le><style type=3D"text/css">@media screen and (max-width: 620px) {=0A=09=09=
+  u + .body {=0A=09=09=09min-width: 100vw;=0A=09=09  }=0A=09=09}=0A=09</sty=
+le></head><body bgcolor=3D"#F7FAFB" class=3D"body" style=3D"padding:0; marg=
+in:0;">=0D=0A<div style=3D"color:transparent;visibility:hidden;opacity:0;fo=
+nt-size:0px;border:0;max-height:1px;width:1px;margin:0px;padding:0px;border=
+-width:0px!important;display:none!important;line-height:0px!important;"><im=
+g border=3D"0" width=3D"1" height=3D"1" src=3D"https://post.spmailtechnolo.=
+com/q/a1VPYPmwlX3iD1DHFkUs9g~~/AAQfgRA~/K6iuTtn_7YXV35Df8_tSyguixojTI4Ckd_F=
+xyNT3_zgBPUrQFJJfN_EVBWtBvx1x-4RaKL09eMtmILL1uXGjfw~~" alt=3D""/></div>=0D=
+=0A<img style=3D"display: none;overflow: hidden" border=3D"0" height=3D"1" =
+width=3D"1" alt=3D"" src=3D"https://tracker.inspiringquotes.com/to=3Fd=3De3=
+0b45cbd8ade67ab3c321cf166badc61fa9c4092efd9aa49b2219d93a31ce33d8b7014c440b8=
+a3b12b892e2241dce92b8f9a4ec4bda65df98f849b30ec89317a5ce8c300eae97404c5e105b=
+a784051f92c91d97e4a5eec344a0522f4d3997767230e3fe7367f5aca902511419039676287=
+9b52e7161f3911a5a2be0405f2558fabdcc59118329a7ee48a439e78e406dddf62cf0fb1130=
+8856ac3cd73b05e69076addad6ac62992dff4286fce7a853c96e68bae2401e55bc86c2be0ad=
+86b2dc6a29ea6b4e3209efb688abebe2c45d1532aa82a63faf3267e23e745c92ae89cb3">=
+=0A<meta name=3D"ocx_field_emc_click_data" content=3D"34ae34700135623d53339=
+1973a5eeb89aa724ed87fc3ee37cfbf1104627deebd2872c2f006ec8fae9a0bc2c4c93914fa=
+4ed3c3a89d678fac359b9beaedea1b979ba4c07ce72d396cdf8e6f941920b35b72cf8d564c4=
+1999ad0f41840d103c0039c9632bb55279783dfb305e3119d34cca0056584543318d5a24711=
+0bcf05af11775d795d750331aee039076108b9b56cce0d8c3ab1cb0525db8c76429fa3988d"=
+>=0A<meta name=3D"ocx_field_emc_campaign_type" content=3D"blog">=0A<meta na=
+me=3D"ocx_field_emc_split_test_id" content=3D"">=0A<meta name=3D"ocx_field_=
+emc_email_id" content=3D"67c3a6c68e144a1f101bc638">=0A <span style=3D"displ=
+ay:none !important; visibility:hidden; mso-hide:all; font-size:1px; color:#=
+ffffff; line-height:1px; max-height:0; max-width:0; opacity:0; overflow:hid=
+den;">Inspiring Quotes is a celebration of what unites us =E2=80=93 the dri=
+ve to live happier, healthier, more fulfilling lives. It=E2=80=99s the huma=
+n goal, and we could all use a little inspiration for the journey.=C2=A0=E2=
+=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=
+=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=
+=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=
+=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=
+=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=
+=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=
+=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=
+=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=
+=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=
+=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=
+=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=
+=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=
+=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=
+=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=
+=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=
+=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=
+=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=
+=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=
+=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=
+=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=
+=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=
+=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=
+=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=
+=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C=C2=A0=E2=80=8C</span>  =
+  <img border=3D"0" height=3D"1" src=3D"http://traverse.inspiringquotes.com=
+/v1/eac95b1b-06c6-4be8-9687-3704d5d9439f/0.gif=3FemailMd5Lower=3D16cbb9c66d=
+6c28fb3717e681b94d04a0&emailSha1Lower=3Dd35710377ac25836b87202c128cac473e17=
+57bc2&emailSha256Lower=3Da29bee6ecef6e2dba16d0e027b7896e8f86b67523092334e21=
+d376e528490b54" style=3D"display:none;overflow:hidden" width=3D"1"><img bor=
+der=3D"0" height=3D"1" src=3D"http://traverse.inspiringquotes.com/v1/eac95b=
+1b-06c6-4be8-9687-3704d5d9439f/1.gif=3FemailMd5Lower=3D16cbb9c66d6c28fb3717=
+e681b94d04a0&emailSha1Lower=3Dd35710377ac25836b87202c128cac473e1757bc2&emai=
+lSha256Lower=3Da29bee6ecef6e2dba16d0e027b7896e8f86b67523092334e21d376e52849=
+0b54" style=3D"display:none;overflow:hidden" width=3D"1"><img border=3D"0" =
+height=3D"1" src=3D"http://traverse.inspiringquotes.com/v1/eac95b1b-06c6-4b=
+e8-9687-3704d5d9439f/2.gif=3FemailMd5Lower=3D16cbb9c66d6c28fb3717e681b94d04=
+a0&emailSha1Lower=3Dd35710377ac25836b87202c128cac473e1757bc2&emailSha256Low=
+er=3Da29bee6ecef6e2dba16d0e027b7896e8f86b67523092334e21d376e528490b54" styl=
+e=3D"display:none;overflow:hidden" width=3D"1"><img border=3D"0" height=3D"=
+1" src=3D"http://traverse.inspiringquotes.com/v1/eac95b1b-06c6-4be8-9687-37=
+04d5d9439f/3.gif=3FemailMd5Lower=3D16cbb9c66d6c28fb3717e681b94d04a0&emailSh=
+a1Lower=3Dd35710377ac25836b87202c128cac473e1757bc2&emailSha256Lower=3Da29be=
+e6ecef6e2dba16d0e027b7896e8f86b67523092334e21d376e528490b54" style=3D"displ=
+ay:none;overflow:hidden" width=3D"1"><img border=3D"0" height=3D"1" src=3D"=
+http://traverse.inspiringquotes.com/v1/eac95b1b-06c6-4be8-9687-3704d5d9439f=
+/4.gif=3FemailMd5Lower=3D16cbb9c66d6c28fb3717e681b94d04a0&emailSha1Lower=3D=
+d35710377ac25836b87202c128cac473e1757bc2&emailSha256Lower=3Da29bee6ecef6e2d=
+ba16d0e027b7896e8f86b67523092334e21d376e528490b54" style=3D"display:none;ov=
+erflow:hidden" width=3D"1"><img border=3D"0" height=3D"1" src=3D"http://tra=
+verse.inspiringquotes.com/v1/eac95b1b-06c6-4be8-9687-3704d5d9439f/5.gif=3Fe=
+mailMd5Lower=3D16cbb9c66d6c28fb3717e681b94d04a0&emailSha1Lower=3Dd35710377a=
+c25836b87202c128cac473e1757bc2&emailSha256Lower=3Da29bee6ecef6e2dba16d0e027=
+b7896e8f86b67523092334e21d376e528490b54" style=3D"display:none;overflow:hid=
+den" width=3D"1"><img border=3D"0" height=3D"1" src=3D"http://traverse.insp=
+iringquotes.com/v1/eac95b1b-06c6-4be8-9687-3704d5d9439f/6.gif=3FemailMd5Low=
+er=3D16cbb9c66d6c28fb3717e681b94d04a0&emailSha1Lower=3Dd35710377ac25836b872=
+02c128cac473e1757bc2&emailSha256Lower=3Da29bee6ecef6e2dba16d0e027b7896e8f86=
+b67523092334e21d376e528490b54" style=3D"display:none;overflow:hidden" width=
+=3D"1"><img border=3D"0" height=3D"1" src=3D"http://traverse.inspiringquote=
+s.com/v1/eac95b1b-06c6-4be8-9687-3704d5d9439f/7.gif=3FemailMd5Lower=3D16cbb=
+9c66d6c28fb3717e681b94d04a0&emailSha1Lower=3Dd35710377ac25836b87202c128cac4=
+73e1757bc2&emailSha256Lower=3Da29bee6ecef6e2dba16d0e027b7896e8f86b675230923=
+34e21d376e528490b54" style=3D"display:none;overflow:hidden" width=3D"1"><im=
+g border=3D"0" height=3D"1" src=3D"http://traverse.inspiringquotes.com/v1/e=
+ac95b1b-06c6-4be8-9687-3704d5d9439f/8.gif=3FemailMd5Lower=3D16cbb9c66d6c28f=
+b3717e681b94d04a0&emailSha1Lower=3Dd35710377ac25836b87202c128cac473e1757bc2=
+&emailSha256Lower=3Da29bee6ecef6e2dba16d0e027b7896e8f86b67523092334e21d376e=
+528490b54" style=3D"display:none;overflow:hidden" width=3D"1"><img border=
+=3D"0" height=3D"1" src=3D"http://traverse.inspiringquotes.com/v1/eac95b1b-=
+06c6-4be8-9687-3704d5d9439f/9.gif=3FemailMd5Lower=3D16cbb9c66d6c28fb3717e68=
+1b94d04a0&emailSha1Lower=3Dd35710377ac25836b87202c128cac473e1757bc2&emailSh=
+a256Lower=3Da29bee6ecef6e2dba16d0e027b7896e8f86b67523092334e21d376e528490b5=
+4" style=3D"display:none;overflow:hidden" width=3D"1"><table border=3D"0" c=
+ellpadding=3D"0" cellspacing=3D"0" style=3D"background-color:#0A0025" width=
+=3D"100%"><tbody><tr><td align=3D"center" style=3D"padding:24px 0px 24px 0p=
+x;">=0A=09=09=09<table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" cla=
+ss=3D"main-table" width=3D"616"><tbody><tr><td align=3D"center" valign=3D"m=
+iddle"><img border=3D"0" class=3D"center-me" src=3D"http://assets.inspiring=
+quotes.com/inspiringquotes/emails/images/popular-on-iq.png=3Fq=3Doriginal" =
+style=3D"display:block; border: none" width=3D"242"></td>=0A=09=09=09=09=09=
+</tr></tbody></table></td>=0A=09=09</tr></tbody></table><table border=3D"0"=
+ cellpadding=3D"0" cellspacing=3D"0" style=3D"background-color:#F7FAFB" wid=
+th=3D"100%"><tbody><tr><td align=3D"center" style=3D"padding:32px 16px 32px=
+ 16px;">=0A=09=09=09<table border=3D"0" cellpadding=3D"0" cellspacing=3D"0"=
+ class=3D"main-table" width=3D"616"><tbody><tr><td align=3D"center" class=
+=3D"stack-me" valign=3D"middle" width=3D"224">=0A=09=09=09=09=09=09<table b=
+order=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%"><tbody><tr><=
+td align=3D"center" class=3D"center-me" valign=3D"middle"><a data-id=3D"458=
+1718453" href=3D"https://track.inspiringquotes.com/=3Fxtl=3D3ij1aoia31k023w=
+w6ctrlhuebfxgulfsegjo9esblau5826x2jy463d8onnhezwx0x7nu7hd94dn60528f8jpbu6om=
+t2iix5etskc5bl7rceig9djk68tfwzhnz93stcpjc5slq2a24j5ndi7s6fl7skdvgqich6nmljr=
+nzvcmyss4yxhag8kj43ozhyebr43dmjohyxhrncjovuwz25w2uruv3dvuoxti06r5txfl5nhj97=
+sw6w82oz0ob53lb15915bk5gf0z0aa2sr4yqxhbxuepz67dffm9w90clc3512le6x9&eih=3D11=
+xypz0ajruq4ewpdk7mjse06cdclrbkvfqubqjr55&__stmp=3Dssh03q&__onlt=3Dh&emc_cli=
+ck_data=3D34ae34700135623d533391973a5eeb89aa724ed87fc3ee37cfbf1104627deebd2=
+872c2f006ec8fae9a0bc2c4c93914fa4ed3c3a89d678fac359b9beaedea1b979ba4c07ce72d=
+396cdf8e6f941920b35b72cf8d564c41999ad0f41840d103c0039c9632bb55279783dfb305e=
+3119d34cca0056584543318d5a247110bcf05af11775d795d750331aee039076108b9b56cce=
+0d8c3ab1cb0525db8c76429fa3988d&url_encode_li_user_id=3D49ccc6a372611f80cf74=
+a31a5e6bff0c" style=3D"display:block;" target=3D"_blank"><img border=3D"0" =
+class=3D"center-me" src=3D"http://assets.inspiringquotes.com/inspiringquote=
+s/emails/images/iq-logo.png" style=3D"display:block; border: none" width=3D=
+"224"></a></td>=0A=09=09=09=09=09=09=09=09</tr><tr><td align=3D"center" cla=
+ss=3D"center-me" style=3D"font-family:'Mulish', Helvetica, Arial, sans-seri=
+f; font-size:14px; line-height: 20px; color: #0A0025; font-weight:400; padd=
+ing: 8px 0px 0px 0px" valign=3D"middle">Saturday, March 1, 2025</td>=0A=09=
+=09=09=09=09=09=09=09</tr></tbody></table></td>=0A=09=09=09=09=09</tr></tbo=
+dy></table></td>=0A=09=09</tr></tbody></table><table border=3D"0" cellpaddi=
+ng=3D"0" cellspacing=3D"0" style=3D"background-color:#F7FAFB" width=3D"100%=
+"><tbody><tr><td align=3D"center" style=3D"padding:0px 16px 32px 16px;">=0A=
+=09=09=09<table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" class=3D"m=
+ain-table" width=3D"616"><tbody><tr><td style=3D"padding: 0px 0px 0px 0px">=
+=0A=09=09=09=09=09=09<table border=3D"0" cellpadding=3D"0" cellspacing=3D"0=
+" width=3D"100%"><tbody><tr><td class=3D"stack-me" width=3D"306">=0A<!-- De=
+sktop Only Starts -->=0A=09=09=09=09=09=09=09=09=09<div class=3D"hide">=0A=
+=09=09=09=09=09=09=09=09=09<table border=3D"0" cellpadding=3D"0" cellspacin=
+g=3D"0" width=3D"100%"><tbody><tr><td align=3D"center" background=3D"https:=
+//imgblog.inspiringquotes.com/2022/02/SILO-union--1-.jpg" style=3D"backgrou=
+nd-repeat: no-repeat; background-position: center center; background-size: =
+cover; background-color: #42DDFF;" valign=3D"middle" width=3D"306"><a data-=
+id=3D"4581718454" href=3D"https://track.inspiringquotes.com/=3Fxtl=3Dnal1gc=
+ih3xrju89lyz2ddc5v9t3hlv9x451feejaz2oqz3xvef3va4dn06s1p6w5vcoqsoxf2qoan8by1=
+4nqihmt3sdb7u1i2ivncv9c0tulrgfqdrvhsykdvfq8wuotc280kq3xn5u30ryur4v5vs469bz0=
+oqn2pe87ckwlqaxxxvi4gmp5x2gd25w16ha2ofcfhzgekv4azffp14g9fb45siw1rfoy4tnm6h7=
+7dtp941jevxopq6k5nx76y5f7qpg1vj3f9drggm657bqyrm01tuzjxvf4o6mvh4hh7775gm1u7a=
+vvw3a4xmnwac5z01h3ptvhm2t476c8h9wjx8d290xoqzdvo0t7d86pkeflm397qoxjst2d86q68=
+s3qfun3wux1xzpolw1jec4emtznamkr2qq9f83gomj6hk0iwccfkfjqrvg94q4uqph6kn959ehu=
+ki3nuylwmwj3ew2f9leht6p6scjl27e6zpby4cv7ksvhjbeo7lm5hpi28boaofc0h3uz1irz0le=
+g6bww2jhk4k5kxo3dfuot3gcihczp9nxm5mhmjfsj3odnu72hngqcivdhu1a1qryfwf18ksrkbt=
+kact1rrme9ejimxq5chifr16mnw0vaub50khizdxu79kmxddszpqc39h12lg2mdxm580a3vdzxl=
+m4gxp5uefw&eih=3D11xypz0ajruq4ewpdk7mjse06cdclrbkvfqubqjr55&__stmp=3Dssh03q=
+&__onlt=3Dh&emc_click_data=3D34ae34700135623d533391973a5eeb89aa724ed87fc3ee=
+37cfbf1104627deebd2872c2f006ec8fae9a0bc2c4c93914fa4ed3c3a89d678fac359b9beae=
+dea1b979ba4c07ce72d396cdf8e6f941920b35b72cf8d564c41999ad0f41840d103c0039c96=
+32bb55279783dfb305e3119d34cca0056584543318d5a247110bcf05af11775d795d750331a=
+ee039076108b9b56cce0d8c3ab1cb0525db8c76429fa3988d&url_encode_email=3Dthepix=
+elkidgamer%40gmail.com&url_encode_partnerCode=3D&url_encode_partnerSubcode=
+=3D&url_encode_li_user_id=3D49ccc6a372611f80cf74a31a5e6bff0c" target=3D"_bl=
+ank"><img alt=3D"" border=3D"0" src=3D"http://assets.inspiringquotes.com/in=
+spiringquotes/emails/images/hope-triangle-desk.png" style=3D"display:block;=
+ border: none" width=3D"306"></a></td>=0A=09=09=09=09=09=09=09=09=09=09=09<=
+/tr></tbody></table></div>=0A=09=09=09=09=09=09=09=09=09<!-- Desktop Only E=
+nds --><!-- Start Mobile --><!--[if !mso]><!-->=0A=0A=09=09=09=09=09=09=09=
+=09=09<div class=3D"mobile-only" style=3D"font-size: 0; max-height: 0; over=
+flow: hidden; display: none; float:left; width:0">=0A=09=09=09=09=09=09=09=
+=09=09<table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%=
+"><tbody><tr><td align=3D"center" background=3D"https://imgblog.inspiringqu=
+otes.com/2022/02/SILO-union--1-.jpg" style=3D"background-repeat: no-repeat;=
+ background-position: center center; background-size: cover; background-col=
+or: #42DDFF;" valign=3D"middle"><a data-id=3D"4581718455" href=3D"https://t=
+rack.inspiringquotes.com/=3Fxtl=3Dnal1gcih3xrju89lyz2ddc5v9t3hlv9x46te3psr9=
+ah539za3rnp6iby24nkljan7uu3204ee4ofyr8i32c0beigx7jyw527le540p1wtly1dvudw83b=
+snldkppo1s64v87xg27qxsaunt86toaji2hloshd504q9h23zcwn4iyoeuuvaq7ohal9laoirrh=
+mp4qp6gkfrh9ryjq0ztxtn7v3b0e5c3gopg08m2jvyv7n5w9zae6j3pc2nw8yzpwoy9tir2u9k7=
+jkrqyn4w007y93ebji60t9qr070m7r3mppwg909cqdpws0xbwnlavrdpc0ef4sj2l6974v5ccdi=
+zcdee146ddcet7l8mohhscfbhbu6ed1nr3xiv1zuxe6uxgcoyambpqe9wbtsd10nrqv4loys32g=
+p3fp67lzfctgbj6fgnve96dyipjopi8ur492vwqb64l8h91f5fi8vrfn9w365gzk7q4do7kaeii=
+89kn7p9zqg33n73swjggwj37bxat6u0wuib183jivta8lfsln1fgjhmybyjc5w1te3v4vnf44xa=
+wx7x3af35nn154zvbd8pcnzriah60jffjenldb02amrr2t3xfy10nb0whsbg2o5s9bfcgfs5ac8=
+s6t428pkhvkblsizxubdrl7mlam7sewtrj56in00u8mr5l71bn&eih=3D11xypz0ajruq4ewpdk=
+7mjse06cdclrbkvfqubqjr55&__stmp=3Dssh03q&__onlt=3Dh&emc_click_data=3D34ae34=
+700135623d533391973a5eeb89aa724ed87fc3ee37cfbf1104627deebd2872c2f006ec8fae9=
+a0bc2c4c93914fa4ed3c3a89d678fac359b9beaedea1b979ba4c07ce72d396cdf8e6f941920=
+b35b72cf8d564c41999ad0f41840d103c0039c9632bb55279783dfb305e3119d34cca005658=
+4543318d5a247110bcf05af11775d795d750331aee039076108b9b56cce0d8c3ab1cb0525db=
+8c76429fa3988d&url_encode_email=3Dthepixelkidgamer%40gmail.com&url_encode_p=
+artnerCode=3D&url_encode_partnerSubcode=3D&url_encode_li_user_id=3D49ccc6a3=
+72611f80cf74a31a5e6bff0c" target=3D"_blank"><img alt=3D"" border=3D"0" src=
+=3D"http://assets.inspiringquotes.com/inspiringquotes/emails/images/hope-tr=
+iangle-mob.png" style=3D"display:block; border: none" width=3D"100%"></a></=
+td>=0A=09=09=09=09=09=09=09=09=09=09=09</tr></tbody></table></div>=0A=09=09=
+=09=09=09=09=09=09=09<!--<![endif]--><!-- End Mobile -->=0A</td>=0A=09=09=
+=09=09=09=09=09=09=09<td class=3D"hide" style=3D"background: #F55D78;" widt=
+h=3D"4">=C2=A0</td>=0A=09=09=09=09=09=09=09=09=09<td align=3D"left" class=
+=3D"stack-me pad-1" style=3D"padding: 24px 24px 24px 24px; background-color=
+: #ffffff">=0A=09=09=09=09=09=09=09=09=09<table border=3D"0" cellpadding=3D=
+"0" cellspacing=3D"0" width=3D"100%"><tbody><tr><td align=3D"left" style=3D=
+"font-family:'Mulish', Helvetica, Arial, sans-serif; font-size:20px; line-h=
+eight: 26px; color: #0A0025; font-weight:800; padding:0px 0px 8px 0px" vali=
+gn=3D"middle"><a data-id=3D"4581718456" href=3D"https://track.inspiringquot=
+es.com/=3Fxtl=3Dnal1gcih3xrju89lyz2ddc5v9t3hlv9x47jcpjl5inphvrbeq1v6bazj427=
+iyaeshmzdzzzetgokjxe6514yucv82l3vie2vizcim6fqltb43884p0zvs10eojorupldoq76bc=
+n7hdgjyufgvwgc8bzer84tjxjc5jhlwuvyh4z3lt4kuu1w6n3ej75da02upr1iu22fj7q6y0ka9=
+goaebk1j50m0qo2z6b6pmzhtx1p72xufl1sewtlnvm2axntg55dm7icyas20v2t1qxplku63j7g=
+ct5qszbg5ruklpvxnqsune9l717iy4f3myj8ubwk84b2w3t8n7ufs7iy82ctovshkhdk8jkcbov=
+pe4za5a5el8i56p4swhb4edsk7bqp4cdvf3s7vxp14dj8op5cxzcffddqilui0524dukeh3yfbf=
+662fb0apc6pqxfhj8lfnjhpph67h4212hpmnvf94psgukbk1nvy856ks2gr636e2cjcsqm67z00=
+nf3xt2cgv8o4jyqdtyf6i08eyjrw02zkbvj595zsp3g088znnxbqmyl229htocsufvn3h7pl90d=
+w7adeg5onir22ggnbv3rmzpi4p3udigk92d3rdx6vdn99c943t5kpy8ru0smsukwzefna7t5jen=
+o90jny5m9zomlch66g0kq1cnc8kehmxv&eih=3D11xypz0ajruq4ewpdk7mjse06cdclrbkvfqu=
+bqjr55&__stmp=3Dssh03q&__onlt=3Dh&emc_click_data=3D34ae34700135623d53339197=
+3a5eeb89aa724ed87fc3ee37cfbf1104627deebd2872c2f006ec8fae9a0bc2c4c93914fa4ed=
+3c3a89d678fac359b9beaedea1b979ba4c07ce72d396cdf8e6f941920b35b72cf8d564c4199=
+9ad0f41840d103c0039c9632bb55279783dfb305e3119d34cca0056584543318d5a247110bc=
+f05af11775d795d750331aee039076108b9b56cce0d8c3ab1cb0525db8c76429fa3988d&url=
+_encode_email=3Dthepixelkidgamer%40gmail.com&url_encode_partnerCode=3D&url_=
+encode_partnerSubcode=3D&url_encode_li_user_id=3D49ccc6a372611f80cf74a31a5e=
+6bff0c" style=3D"color:#0A0025; font-weight:700; text-decoration:none;" tar=
+get=3D"_blank">10 Historic Quotes From the State of the Union</a></td>=0A=
+=09=09=09=09=09=09=09=09=09=09=09</tr><tr><td align=3D"left" style=3D"font-=
+family:'Mulish', Helvetica, Arial, sans-serif; font-size:14px; line-height:=
+ 20px; color: #0A0025; font-weight:400; padding:0px 0px 16px 0px" valign=3D=
+"middle">Some of the most memorable presidential statements can be found wi=
+thin these annual political screeds.</td>=0A=09=09=09=09=09=09=09=09=09=09=
+=09</tr><tr><td>=0A=09=09=09=09=09=09=09=09=09=09=09=09<table border=3D"0" =
+cellpadding=3D"0" cellspacing=3D"0"><tbody><tr><td align=3D"left" style=3D"=
+border-radius: 50px; background-color:#493FA1;" valign=3D"middle">=0A=09=09=
+=09=09=09=09=09=09=09=09=09=09=09=09=09<table border=3D"0" cellpadding=3D"0=
+" cellspacing=3D"0" width=3D"100%"><tbody><tr><td align=3D"left" style=3D"f=
+ont-family:'Mulish', Helvetica, Arial, sans-serif; font-size:14px; line-hei=
+ght: 20px; color: #ffffff; font-weight:700; display:block;" valign=3D"middl=
+e"><a data-id=3D"4581718457" href=3D"https://track.inspiringquotes.com/=3Fx=
+tl=3Dnal1gcih3xrju89lyz2ddc5v9t3hlv9x49paautiujixlxdiazd08sy8603g9riyv2fs9n=
+6e7wp48ens6lv8na5xwc9t9r2hfvoaw0x9sle6qijt5f7prc1edtnulnfq5w6dxqr1631ojwrux=
+f0uxorxtlp8c7d220bhtmukxozh6rdpoxhdsj8ngbkyiw9cpbbrf96gqvujx4vni73im8p0598q=
+mafeivq4suq7oyhr8wjpl5i0td9inunubf2z20fy5pn7n4k5xzuyk96demd8r4tfmjfvuirtmwg=
+uhsbf1ka0pg570tleyw1gxxn1m1rhzs9a73lmp7j3cb2svtc6imizcle5bqbu6qbhaewuxsy3db=
+191n5n98oy2j5biejliggeiftyfy0weefspmik2o517srlsh8qg24xbnrd0m2fxmevisyqspv0o=
+il5oc8j33t1wyd3wt6mingu17mn8azdv79taauni8nb3l9swph66hgsyfb95nfr2edy9gje3plt=
+dgamym8q9g3k3xxhmv60hx8ir7ax9etusqluv42hse5furl5d4p88vjmib9zmkndi1z7k8pleyf=
+6nhch32r5x83tfn4ws7imt56tgkmipaw6q08up7t3n2e4dwc3eladoc2ayrtr7l3kcxhrjmi937=
+fr0mr8t5xe2kr62dyvvtl&eih=3D11xypz0ajruq4ewpdk7mjse06cdclrbkvfqubqjr55&__st=
+mp=3Dssh03q&__onlt=3Dh&emc_click_data=3D34ae34700135623d533391973a5eeb89aa7=
+24ed87fc3ee37cfbf1104627deebd2872c2f006ec8fae9a0bc2c4c93914fa4ed3c3a89d678f=
+ac359b9beaedea1b979ba4c07ce72d396cdf8e6f941920b35b72cf8d564c41999ad0f41840d=
+103c0039c9632bb55279783dfb305e3119d34cca0056584543318d5a247110bcf05af11775d=
+795d750331aee039076108b9b56cce0d8c3ab1cb0525db8c76429fa3988d&url_encode_ema=
+il=3Dthepixelkidgamer%40gmail.com&url_encode_partnerCode=3D&url_encode_part=
+nerSubcode=3D&url_encode_li_user_id=3D49ccc6a372611f80cf74a31a5e6bff0c" sty=
+le=3D"color:#ffffff; font-weight:700; text-decoration:none; font-size:14px;=
+ line-height: 36px; padding: 0px 16px 0px 16px; display: block" target=3D"_=
+blank">Read Article</a></td>=0A=09=09=09=09=09=09=09=09=09=09=09=09=09=09=
+=09=09=09</tr></tbody></table></td>=0A=09=09=09=09=09=09=09=09=09=09=09=09=
+=09=09</tr></tbody></table></td>=0A=09=09=09=09=09=09=09=09=09=09=09</tr></=
+tbody></table></td>=0A=09=09=09=09=09=09=09=09</tr></tbody></table><table b=
+order=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%"><tbody><tr><=
+td align=3D"center" style=3D"padding: 32px 0px 0px 0px;" valign=3D"middle">=
+=0A=09=09=09=09=09=09=09=09=09<table align=3D"center" border=3D"0" cellpadd=
+ing=3D"0" cellspacing=3D"0"><tbody><tr><td colspan=3D"2"><a data-id=3D"4581=
+718458" href=3D"https://track.inspiringquotes.com/=3Fxtl=3D87p02ynaxx6dmsnq=
+dlg8xr02sxgh3t9g2e6r5zzu516ybff46zjpkrzi14na0tsq40v1z3s6v42eoutsrgz9sro0s6y=
+xmmdgxfrxiekjevxxj4wzfoguvbh9b02q3aue9qbieyhsuyz126vu2h6st6jv203izytrj2qef6=
+r3lxk9kmsm37yt5hkzk9rhvqeoqm3lpsqh2uke88te9bbjrmcue60zwgo5jwtlzs3f6oyo0nonu=
+m3i9d4qedqmp9w8rsuo98u6e0lkg7mmbpn3m84sleq67285lvhkzzwtc90jm2uktqn9lqu56x7e=
+x40dz207kq9i91vplrmis8ol3czefkmwvg2jpiw8c00womkreee33kikxzw4qwpjk2bphwmzfao=
+76h3f0bugx67hi9h58theafzqysjs97lqkd09kilyktrohma7farwp27eemir6itxhlgk9nrhua=
+xy0pmb302kuientc6rpr07gpcfbb2ss98kg89rgjrp7skmx9znowoxmtnpzc5afk611mhevewf3=
+&eih=3D11xypz0ajruq4ewpdk7mjse06cdclrbkvfqubqjr55&__stmp=3Dssh03q&__onlt=3D=
+h&emc_click_data=3D34ae34700135623d533391973a5eeb89aa724ed87fc3ee37cfbf1104=
+627deebd2872c2f006ec8fae9a0bc2c4c93914fa4ed3c3a89d678fac359b9beaedea1b979ba=
+4c07ce72d396cdf8e6f941920b35b72cf8d564c41999ad0f41840d103c0039c9632bb552797=
+83dfb305e3119d34cca0056584543318d5a247110bcf05af11775d795d750331aee03907610=
+8b9b56cce0d8c3ab1cb0525db8c76429fa3988d&url_encode_email=3Dthepixelkidgamer=
+%40gmail.com&url_encode_li_user_id=3D49ccc6a372611f80cf74a31a5e6bff0c" rel=
+=3D"nofollow"><img border=3D"0" src=3D"https://sli.inspiringquotes.com/imp=
+=3Fs=3D814300&li=3D2674487418&e=3Dthepixelkidgamer@gmail.com&p=3D17936032&p=
+c=3D&psc=3D&stpe=3Ddefault&liu=3D49ccc6a372611f80cf74a31a5e6bff0c" style=3D=
+"width: 100%; max-width: 616px !important; display:block;" width=3D"616"></=
+a></td>=0A=09=09=09=09=09=09=09=09=09=09=09</tr></tbody></table></td>=0A=09=
+=09=09=09=09=09=09=09</tr></tbody></table><table border=3D"0" cellpadding=
+=3D"0" cellspacing=3D"0" width=3D"100%"><tbody><tr><td align=3D"center" sty=
+le=3D"padding: 32px 0px 32px 0px" valign=3D"middle"><img alt=3D"Trending Ar=
+ticles" border=3D"0" src=3D"http://assets.inspiringquotes.com/inspiringquot=
+es/emails/images/trending-articles.png" style=3D"display:block; border: non=
+e" width=3D"200"></td>=0A=09=09=09=09=09=09=09=09</tr></tbody></table><tabl=
+e border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%"><tbody><t=
+r><td align=3D"left" class=3D"stack-me pad-4" valign=3D"top" width=3D"50%">=
+=0A=09=09=09=09=09=09=09=09=09<table border=3D"0" cellpadding=3D"0" cellspa=
+cing=3D"0" class=3D"full-width" width=3D"300"><tbody><tr><td align=3D"left"=
+ style=3D"box-shadow:0px 2px 7px rgba(0, 0, 0, 0.08); border-radius: 4px;" =
+valign=3D"middle">=0A=09=09=09=09=09=09=09=09=09=09=09=09<table border=3D"0=
+" cellpadding=3D"0" cellspacing=3D"0" class=3D"full-width" width=3D"300"><t=
+body><tr><td align=3D"right" background=3D"https://imgblog.inspiringquotes.=
+com/2023/10/IQ-article_romantic-lines-in-literature.jpg" style=3D"padding:0=
+px 0px 0px 0px; border-bottom: 4px solid #F55D78; border-radius: 4px 4px 0p=
+x 0px; background-repeat: no-repeat; background-position: center center; ba=
+ckground-size: cover; background-color: #42DDFF;" valign=3D"middle">=0A<a d=
+ata-id=3D"4581718459" href=3D"https://track.inspiringquotes.com/=3Fxtl=3Dna=
+l1gcih3xrju89lyz2ddc5v9t3hlv9x4o9x9zvpe6k2hji59i6zm0ug9hhbuk4jgz4fsy8dz0pqh=
+5q0miorjvqow8xnkb3vzmw93a4krlkn2mo6dqn1r43fwx9bj7szdi5jocyzete8pnv7taoqjpfx=
+6ils3u9o92dol7ph6prpfwntez2kyk1uqaxq0uc73q8438y95k4omgf5adiwdg6hi9mifyo1hmi=
+g0ag1jud192cuu0ap4zrwu9kvktnqj84m30v7cujsd1a0brhmfaeho6xrv894w05i2yt3s1bq77=
+8rtvn15xdlr7hbha3pd8ltan3bvdrxvy253mfpxx69sx68i1erf0pl7bi2ylkpq68eu32q809m4=
+iawrln3bcgd8yxm3obb3arr16i0r67gyc228o721c8g1m7dz689wvud2940f4ypu3jazpgt7z9e=
+jfq8ijva4stwv17hx4ipfjm8ierblqev005afigou0b7a9cjfsvv8175y97l5ipghe911glpt1e=
+a55hgp5oy3jz8d7sc4ahpl5cc3axppe165sx7ulmcnp5n0tou50wdovln16o87tkan0ukprmmta=
+96ekpl6948ojvmxsszxw0z9kistxs4obziw0wmnuu41osl1ywcn8v5nizxa61o092ym419q1kfj=
+uuujczbbditsfk&eih=3D11xypz0ajruq4ewpdk7mjse06cdclrbkvfqubqjr55&__stmp=3Dss=
+h03q&__onlt=3Dh&emc_click_data=3D34ae34700135623d533391973a5eeb89aa724ed87f=
+c3ee37cfbf1104627deebd2872c2f006ec8fae9a0bc2c4c93914fa4ed3c3a89d678fac359b9=
+beaedea1b979ba4c07ce72d396cdf8e6f941920b35b72cf8d564c41999ad0f41840d103c003=
+9c9632bb55279783dfb305e3119d34cca0056584543318d5a247110bcf05af11775d795d750=
+331aee039076108b9b56cce0d8c3ab1cb0525db8c76429fa3988d&url_encode_email=3Dth=
+epixelkidgamer%40gmail.com&url_encode_partnerCode=3D&url_encode_partnerSubc=
+ode=3D&url_encode_li_user_id=3D49ccc6a372611f80cf74a31a5e6bff0c" style=3D"d=
+isplay:block; padding:16px 16px 0px 0px" target=3D"_blank"><img border=3D"0=
+" src=3D"http://assets.inspiringquotes.com/inspiringquotes/emails/images/Ic=
+on.png" style=3D"display:inline-block; border: none" width=3D"24"></a> <a d=
+ata-id=3D"4581718460" href=3D"https://track.inspiringquotes.com/=3Fxtl=3Dna=
+l1gcih3xrju89lyz2ddc5v9t3hlv9x4pbvw824qfsfo3k9wuqseet5nfdz5b93urmu29ddocpw6=
+njmogd1ct0c1ld9no3hw661ptieju1ppl1vw6ghqf4fl58fq5mmx25u8qct2ekzap4hviu7m0xq=
+9a86i42a55x8hlp6ixs50ujiycj5jw61o7q992jr3ahzqrc9zm939kpfn4ze9oxg4pv13ife4zx=
+e3iwpewx3mx2pz7uifg7tu8lllb2w53e4k5jaqlrwo646ymsay11jzphq3aj9y8hv7dezo4hxjd=
+rjvx68l2vhrz4t6yt6uwgr3yan6djzxysrpdl7j05l0oy0a5ez9t4cae2wvzh7fkb3mv7u2km4f=
+9o1c4lhqgqq0cav72d4pb2kb7e8s3l23qs9y0hyxxkoh7m8wkb7bbkcjccqydvdm3cuyi7eas9c=
+7wjr46rxt2vfqm70o0yhftwvxsctc1lnm0o6ls0kz8t732gsbfgu75pwac6tgm8i4z06ae19ngq=
+983lva411gscxa35bqzqnex4qvho8xwuo7k41lp00x4e2c7ctjgz0a9mnp0maoi7ndcj2ys6fh7=
+wj3v3wh75m18wyfui20ccp3i5pxhruyrl1tt3lx2djpf75cvg39svqy3s85clsnqaxblvazt7hw=
+z5ikkd5vwc5bb5&eih=3D11xypz0ajruq4ewpdk7mjse06cdclrbkvfqubqjr55&__stmp=3Dss=
+h03q&__onlt=3Dh&emc_click_data=3D34ae34700135623d533391973a5eeb89aa724ed87f=
+c3ee37cfbf1104627deebd2872c2f006ec8fae9a0bc2c4c93914fa4ed3c3a89d678fac359b9=
+beaedea1b979ba4c07ce72d396cdf8e6f941920b35b72cf8d564c41999ad0f41840d103c003=
+9c9632bb55279783dfb305e3119d34cca0056584543318d5a247110bcf05af11775d795d750=
+331aee039076108b9b56cce0d8c3ab1cb0525db8c76429fa3988d&url_encode_email=3Dth=
+epixelkidgamer%40gmail.com&url_encode_partnerCode=3D&url_encode_partnerSubc=
+ode=3D&url_encode_li_user_id=3D49ccc6a372611f80cf74a31a5e6bff0c" style=3D"d=
+isplay:block;" target=3D"_blank"><img border=3D"0" height=3D"92" src=3D"htt=
+p://assets.inspiringquotes.com/inspiringquotes/emails/images/sp.gif" style=
+=3D"display:block; border: none" width=3D"100%"></a>=0A</td>=0A=09=09=09=09=
+=09=09=09=09=09=09=09=09=09=09</tr><tr><td align=3D"left" background=3D"htt=
+p://assets.inspiringquotes.com/inspiringquotes/emails/images/swirly-bg.png"=
+ style=3D"padding:0px 16px 0px 16px; background-repeat: no-repeat; backgrou=
+nd-position: center center; background-size: cover; background-color: #ffff=
+ff;" valign=3D"middle">=0A=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09<tab=
+le border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%"><tbody><=
+tr><td align=3D"center" class=3D"ht-auto pad-2" height=3D"200" style=3D"pad=
+ding:0px 0px 16px 0px" valign=3D"middle">=0A=09=09=09=09=09=09=09=09=09=09=
+=09=09=09=09=09=09=09=09<table border=3D"0" cellpadding=3D"0" cellspacing=
+=3D"0" width=3D"100%"><tbody><tr><td align=3D"center" style=3D"font-family:=
+'Mulish', Helvetica, Arial, sans-serif; font-size:20px; line-height: 26px; =
+color: #0A0025; font-weight:700; padding:0px 0px 16px 0px" valign=3D"middle=
+"><a data-id=3D"4581718461" href=3D"https://track.inspiringquotes.com/=3Fxt=
+l=3Dnal1gcih3xrju89lyz2ddc5v9t3hlv9x4r5tgewh1rlvem0ph4ymnwrspdzwesp967s6zjm=
+d2spbtuswqf5zvqz3vcj6zl47t1dfznazr04rbzciolqbqu5gpb7ih33jq85342gmp452lqcvy4=
+zlyzp7orsjabi018r4edouyfsi7twnsgdp86mw9c74tz4z3lv6bygm4ypg91ksjtqlch0eotd5q=
+7nuq0mc74mbzyr5o3q8eqpsv0lqu81s0ifbolrlfno53rjzjmwov522qpmlkx5oa5xqatx6oj47=
+881fanzrxz1sevnds2p8twgl9ibouk8iferbzygba9528r5aw41es9egbjhu5g92sne29d5q2lo=
+xjimltxlv0maz3jk0egdemeevzbcup8ast1c9w2gslbw75tzhb4obud65giqcf8oesqt523voyq=
+x4599ztosxnrnufay29v652ippf1ggm519sb63w0ub4l7wes96thjly75t69vld750ua3jptdon=
+b356ylgn238l2btwlfkwkgaaxj9y0u30233folumryircbmgiqgrk4tcab9lkxnag94umrl8tn6=
+ht3p8cizq3f6w56nbvxl1xnsrjs2jfqmc5qii6m6qjzagz1cc9jort3s7avzim8gznjwywmx5h2=
+3iisj7dfn06gxppvfkxs&eih=3D11xypz0ajruq4ewpdk7mjse06cdclrbkvfqubqjr55&__stm=
+p=3Dssh03q&__onlt=3Dh&emc_click_data=3D34ae34700135623d533391973a5eeb89aa72=
+4ed87fc3ee37cfbf1104627deebd2872c2f006ec8fae9a0bc2c4c93914fa4ed3c3a89d678fa=
+c359b9beaedea1b979ba4c07ce72d396cdf8e6f941920b35b72cf8d564c41999ad0f41840d1=
+03c0039c9632bb55279783dfb305e3119d34cca0056584543318d5a247110bcf05af11775d7=
+95d750331aee039076108b9b56cce0d8c3ab1cb0525db8c76429fa3988d&url_encode_emai=
+l=3Dthepixelkidgamer%40gmail.com&url_encode_partnerCode=3D&url_encode_partn=
+erSubcode=3D&url_encode_li_user_id=3D49ccc6a372611f80cf74a31a5e6bff0c" styl=
+e=3D"color:#0A0025; font-weight:700; text-decoration:none;" target=3D"_blan=
+k">The 13 Most Romantic Lines in Literature</a></td>=0A=09=09=09=09=09=09=
+=09=09=09=09=09=09=09=09=09=09=09=09=09=09</tr></tbody></table><table borde=
+r=3D"0" cellpadding=3D"0" cellspacing=3D"0"><tbody><tr><td align=3D"left" s=
+tyle=3D"border-radius: 50px; background-color:#ffffff; border: 1px solid #C=
+ACCCF;" valign=3D"middle">=0A=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=
+=09=09=09=09=09=09<table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" w=
+idth=3D"100%"><tbody><tr><td align=3D"left" style=3D"font-family:'Mulish', =
+Helvetica, Arial, sans-serif; font-size:14px; line-height: 20px; color: #0A=
+0025; font-weight:700; display:block;" valign=3D"middle"><a data-id=3D"4581=
+718462" href=3D"https://track.inspiringquotes.com/=3Fxtl=3Dnal1gcih3xrju89l=
+yz2ddc5v9t3hlv9x60hxxxqs6sejd0p5zfn36yvcvr4k2wlvxtduc2qrzovxidhcx1phadu39ju=
+8bvts05l8wqyuh3v0b3j4obs12nmmvi7daa19ehammh2ffvm38agfpcp3tkpprqjrvevotgoir1=
+i9c561fkcc57onoto0fv2xj70v9w86o71c38zfjno6foabi8rmhwppuh81uw1d74dgubbdr82t5=
+wepvent6p8sxt0w7nf9xy42r7pw5fpbyfsek5p1e53uwzyqg6bg4cpkpxfm2k4741x0hhggkylk=
+irz53b9g9q43uo65e4t49qfv598vrgga5x6ll98e40j57ssd6uefms63ayaogtx7cj6h6rzwf7i=
+j8k2ldisgho3ii21234cuv3wdac1ebpnyp1ozt7opxua57105jp9x35akxvficncugnpwvcjc9u=
+iw3t97g8hz3ov1wtfhh4e1mmzpd290txbp6rhy8a3i5bn9012t08jcqdvjrfsa4y1oze0uyglik=
+t72b82rarlerjubheuea8ygf5bzqo3uet0tp2n2d5ug6558besxz3o10hj62gvl1bvcfu7kc8fo=
+t31k31b2cxwlo9u2od3ah68e11ns2ie5a3330ajstqcue266817b4t1d4nsgoclv815zwaf9ifk=
+&eih=3D11xypz0ajruq4ewpdk7mjse06cdclrbkvfqubqjr55&__stmp=3Dssh03q&__onlt=3D=
+h&emc_click_data=3D34ae34700135623d533391973a5eeb89aa724ed87fc3ee37cfbf1104=
+627deebd2872c2f006ec8fae9a0bc2c4c93914fa4ed3c3a89d678fac359b9beaedea1b979ba=
+4c07ce72d396cdf8e6f941920b35b72cf8d564c41999ad0f41840d103c0039c9632bb552797=
+83dfb305e3119d34cca0056584543318d5a247110bcf05af11775d795d750331aee03907610=
+8b9b56cce0d8c3ab1cb0525db8c76429fa3988d&url_encode_email=3Dthepixelkidgamer=
+%40gmail.com&url_encode_partnerCode=3D&url_encode_partnerSubcode=3D&url_enc=
+ode_li_user_id=3D49ccc6a372611f80cf74a31a5e6bff0c" style=3D"color:#0A0025; =
+font-weight:700; text-decoration:none; font-size:14px; line-height: 36px; p=
+adding: 0px 16px 0px 16px; display: block" target=3D"_blank">Read Article</=
+a></td>=0A=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=
+=09=09</tr></tbody></table></td>=0A=09=09=09=09=09=09=09=09=09=09=09=09=09=
+=09=09=09=09=09=09=09</tr></tbody></table></td>=0A=09=09=09=09=09=09=09=09=
+=09=09=09=09=09=09=09=09=09</tr></tbody></table></td>=0A=09=09=09=09=09=09=
+=09=09=09=09=09=09=09=09</tr></tbody></table></td>=0A=09=09=09=09=09=09=09=
+=09=09=09=09</tr></tbody></table></td>=0A=09=09=09=09=09=09=09=09=09<td ali=
+gn=3D"right" class=3D"stack-me" valign=3D"top">=0A=09=09=09=09=09=09=09=09=
+=09<table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" class=3D"full-wi=
+dth" width=3D"300"><tbody><tr><td align=3D"left" style=3D"box-shadow:0px 2p=
+x 7px rgba(0, 0, 0, 0.08); border-radius: 4px;" valign=3D"middle">=0A=09=09=
+=09=09=09=09=09=09=09=09=09=09<table border=3D"0" cellpadding=3D"0" cellspa=
+cing=3D"0" class=3D"full-width" width=3D"300"><tbody><tr><td align=3D"right=
+" background=3D"https://imgblog.inspiringquotes.com/2022/09/SILO-sophia--1-=
+.jpg" style=3D"padding:0px 0px 0px 0px; border-bottom: 4px solid #42DDFF; =
+border-radius: 4px 4px 0px 0px; background-repeat: no-repeat; background-po=
+sition: center center; background-size: cover; background-color: #42DDFF;" =
+valign=3D"middle">=0A<a data-id=3D"4581718463" href=3D"https://track.inspir=
+ingquotes.com/=3Fxtl=3Dnal1gcih3xrju89lyz2ddc5v9t3hlv9x62nvi5j6f3na76r9krui=
+bqu1xp0hbo3b99j7nbjrp2vd7kr0ylettb4sdaa626tdj1x0g8qpoxy30eyt5tlh20nmks6h5xg=
+iy1zh6v6z3gsuvcstrkuhgx56u666oqoapj6enfhxsp6f0jp4ln6uz3svd1ht5d7d9ghbzq5cww=
+ewiqigrbrjpcg93axtf5bddicbmou6pdvfscqomdyj8l3q6o9iyt922odiur6n6jbat0fw1usoi=
+s28flrdg06qq970ly2o184a3tdpaaevzmvortq4113neimxku7w7vpy8v4r8rig5cer06btv1c6=
+p0wo995hc3zce5nxkiwpefetu52642jrjov4ufzwetfszcexg13ehrgw86w522wxlmh2j69oqcd=
+9hjze1dja0ttws3z9tno1lysx81ywiqmo85fi96hmv12z4jh9nu5tu2dvp2cjtpixrl1lo08cey=
+vij576bvdfd20mhvuuuj4rx5j3l4pgnq79yp1ui7jcustng6ug09fz3k2k6w4hpqe9l1g42je0y=
+tq155chwznu6jur9dkebqfed5vdsmkd51xk8567xe38roymhgd886i7nffz4dmbjdj7duzx6vi4=
+4h6v34xkmuso0t53o8xkoiti3y8vocddz49t7jw&eih=3D11xypz0ajruq4ewpdk7mjse06cdcl=
+rbkvfqubqjr55&__stmp=3Dssh03q&__onlt=3Dh&emc_click_data=3D34ae34700135623d5=
+33391973a5eeb89aa724ed87fc3ee37cfbf1104627deebd2872c2f006ec8fae9a0bc2c4c939=
+14fa4ed3c3a89d678fac359b9beaedea1b979ba4c07ce72d396cdf8e6f941920b35b72cf8d5=
+64c41999ad0f41840d103c0039c9632bb55279783dfb305e3119d34cca0056584543318d5a2=
+47110bcf05af11775d795d750331aee039076108b9b56cce0d8c3ab1cb0525db8c76429fa39=
+88d&url_encode_email=3Dthepixelkidgamer%40gmail.com&url_encode_partnerCode=
+=3D&url_encode_partnerSubcode=3D&url_encode_li_user_id=3D49ccc6a372611f80cf=
+74a31a5e6bff0c" style=3D"display:block; padding:16px 16px 0px 0px" target=
+=3D"_blank"><img border=3D"0" src=3D"http://assets.inspiringquotes.com/insp=
+iringquotes/emails/images/Icon.png" style=3D"display:inline-block; border: =
+none" width=3D"24"></a> <a data-id=3D"4581718464" href=3D"https://track.ins=
+piringquotes.com/=3Fxtl=3Dnal1gcih3xrju89lyz2ddc5v9t3hlv9x63du6crjrbgqzotq9=
+1cc86sozmifo37gj22hjpsr2eviv4kmak73mycg9rg3qfu3fj6f4267g3b5otnfkmvb1bonp05k=
+yvavr7zs27msq5yjge25u6aa77ilwjqj5060m00a8xgj6x7w7hlvfr0bjbx2awaoqnqlm5v8kx9=
+d1ijnhutu2274h997nefy3s7u19rzpw8u8fphu8c7rktsk5hn6nnozb07m8rdpwwdhq7e259bkp=
+1caenn56bcqsgvstia4dphjnmhg1khcczdsdn8riyhnlt4w85vpfe5gvhamvubuj2at5e4vk59n=
+5cpftn3cnopydwx7jdidobtzdfo6tbzq8y7ys2dmjcfi7ghjds5u200ipxdagkord96v6wxd3nf=
+ov88143dj9w1g4qk83s3sfbpsrsutf5d3z69wdi54rgr9if54u5w06s98bknz2jryj37x6fkcfo=
+9alghi9pxe0corrho4q9a5g6nrkub22tvyohboi4hf3yber09zxiusswuncw491zbfetw8fshea=
+60rnsmsh1hit9kond2cuoikrco4ahtchaoflylis7vfguygvo0be05oshxxw4e27gr7o713lpdh=
+t5t336epnqwe3qsnyd2e44pyncjcchjpkh7sj35sff&eih=3D11xypz0ajruq4ewpdk7mjse06c=
+dclrbkvfqubqjr55&__stmp=3Dssh03q&__onlt=3Dh&emc_click_data=3D34ae3470013562=
+3d533391973a5eeb89aa724ed87fc3ee37cfbf1104627deebd2872c2f006ec8fae9a0bc2c4c=
+93914fa4ed3c3a89d678fac359b9beaedea1b979ba4c07ce72d396cdf8e6f941920b35b72cf=
+8d564c41999ad0f41840d103c0039c9632bb55279783dfb305e3119d34cca0056584543318d=
+5a247110bcf05af11775d795d750331aee039076108b9b56cce0d8c3ab1cb0525db8c76429f=
+a3988d&url_encode_email=3Dthepixelkidgamer%40gmail.com&url_encode_partnerCo=
+de=3D&url_encode_partnerSubcode=3D&url_encode_li_user_id=3D49ccc6a372611f80=
+cf74a31a5e6bff0c" style=3D"display:block;" target=3D"_blank"><img border=3D=
+"0" height=3D"92" src=3D"http://assets.inspiringquotes.com/inspiringquotes/=
+emails/images/sp.gif" style=3D"display:block; border: none" width=3D"100%">=
+</a>=0A</td>=0A=09=09=09=09=09=09=09=09=09=09=09=09=09=09</tr><tr><td align=
+=3D"left" background=3D"http://assets.inspiringquotes.com/inspiringquotes/e=
+mails/images/swirly-bg.png" style=3D"padding:0px 16px 0px 16px; background-=
+repeat: no-repeat; background-position: center center; background-size: cov=
+er; background-color: #ffffff;" valign=3D"middle">=0A=09=09=09=09=09=09=09=
+=09=09=09=09=09=09=09=09<table border=3D"0" cellpadding=3D"0" cellspacing=
+=3D"0" width=3D"100%"><tbody><tr><td align=3D"center" class=3D"ht-auto pad-=
+2" height=3D"200" style=3D"padding:0px 0px 16px 0px" valign=3D"middle">=0A=
+=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09<table border=3D"0" c=
+ellpadding=3D"0" cellspacing=3D"0" width=3D"100%"><tbody><tr><td align=3D"c=
+enter" style=3D"font-family:'Mulish', Helvetica, Arial, sans-serif; font-si=
+ze:20px; line-height: 26px; color: #0A0025; font-weight:700; padding:0px 0p=
+x 16px 0px" valign=3D"middle"><a data-id=3D"4581718465" href=3D"https://tra=
+ck.inspiringquotes.com/=3Fxtl=3Dnal1gcih3xrju89lyz2ddc5v9t3hlv9x657stmka2op=
+53uvuvzkvckqzb8eckgo0wg8wv0lqeuw1gntwcixb3wp7d700dsurceexphk2nxe7a616d33v1q=
+pndw523tu68pz0jhq9asfp5fzfwqgsvgaezazzjxlo62gw5pg8if8nqgxkzugj8nbxy3t7yhy7m=
+s6e9epdv922gy25aqkooda5vj1cpcb8my4xsdkg3h7jvd22x5o0zoz86moeaidou43y8bl8vgbh=
+z9bhh7z4t4wpsplakjuaucyn9ibrfqt3wy6peeulm834snhyyjgjnw0sf5odtwpcovilfq8uewd=
+g3bx139cx9k1h7puhvrtrzc87vegxubg6ggp4aqmlnvyq31g2ljin7e3b62i8jnol5vovfrjd32=
+m4x0qmmnb66mvded6rzdoo038jso2aj8srdwajmi26jpkplafw0evz42rgagd0lp53j33jes9fc=
+qxk5yrexp5ghpw0gtah3fcpp90fed87md4m50x8jnw53r88blnb2pv7t1m6iznpvv1mnv6wm66g=
+ux3zuqw085uvewoi8n8qtblc78d17syhu8781spkuja1wd8i1ik19c1cvb92scglhmrilaq4sis=
+gss3kwqqg1n71zu779aowyep27lyehcllphvnr6kzmbifbbj&eih=3D11xypz0ajruq4ewpdk7m=
+jse06cdclrbkvfqubqjr55&__stmp=3Dssh03q&__onlt=3Dh&emc_click_data=3D34ae3470=
+0135623d533391973a5eeb89aa724ed87fc3ee37cfbf1104627deebd2872c2f006ec8fae9a0=
+bc2c4c93914fa4ed3c3a89d678fac359b9beaedea1b979ba4c07ce72d396cdf8e6f941920b3=
+5b72cf8d564c41999ad0f41840d103c0039c9632bb55279783dfb305e3119d34cca00565845=
+43318d5a247110bcf05af11775d795d750331aee039076108b9b56cce0d8c3ab1cb0525db8c=
+76429fa3988d&url_encode_email=3Dthepixelkidgamer%40gmail.com&url_encode_par=
+tnerCode=3D&url_encode_partnerSubcode=3D&url_encode_li_user_id=3D49ccc6a372=
+611f80cf74a31a5e6bff0c" style=3D"color:#0A0025; font-weight:700; text-decor=
+ation:none;" target=3D"_blank">Funny Quotes About Getting Old</a></td>=0A=
+=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09</tr></tbody></=
+table><table border=3D"0" cellpadding=3D"0" cellspacing=3D"0"><tbody><tr><t=
+d align=3D"left" style=3D"border-radius: 50px; background-color:#ffffff; bo=
+rder: 1px solid #CACCCF;" valign=3D"middle">=0A=09=09=09=09=09=09=09=09=09=
+=09=09=09=09=09=09=09=09=09=09=09=09<table border=3D"0" cellpadding=3D"0" c=
+ellspacing=3D"0" width=3D"100%"><tbody><tr><td align=3D"left" style=3D"font=
+-family:'Mulish', Helvetica, Arial, sans-serif; font-size:14px; line-height=
+: 20px; color: #0A0025; font-weight:700; display:block;" valign=3D"middle">=
+<a data-id=3D"4581718466" href=3D"https://track.inspiringquotes.com/=3Fxtl=
+=3Dnal1gcih3xrju89lyz2ddc5v9t3hlv9x66zqdhtqakhhvaxygm6p9cokd6aaxxs68yq94auq=
+u8w75u0geh0mitlx8k5k43udzaqpzbbif3h9lgcvvhzp13qo6445wrnf1vyxfvu2kdlesh9tyz0=
+8itsxcriqc7ea25as25fwz192xf8ptyb4ujg4vym2hrfrmcgnwlte0x6ffbyfmdbvgm33e19ga1=
+6kvkfvvlb5kj1lx9pjco6wovr569q8c4utbldt3hpb8n7l8q61e28u9sfrdx9zvq6fwlnkr20lb=
+tznn6phggq73ah0sd4pji8c2hhq8sjp4wheqwnm3hqp3ldvzt0ehpcecqeyarbps3qm3uauo8lb=
+pzh1v70xkvld0z60h5jo3zjcted8g3esk946y7cd74ynyjlzqjsd8464nslda8eftq9be31drgs=
+0q1sp1o83u4k4m00ygjeadam53yc5pv1ec0ni73mrjlsrhypjwrvntcsfgtcrikzpe7xqy3dlra=
+m35vbh7kak8m8wfknxyh0aoo25mszhog28dnusq0bqcvi4eocr84k00lwf49ziw56gz48pzl55s=
+tvqhduko13w7hb392m89lpraidspytlx0gq50d1j4jfcsczeig59na6lv7mjalfd9majjl1zh58=
+5691106bsr234uctkxb&eih=3D11xypz0ajruq4ewpdk7mjse06cdclrbkvfqubqjr55&__stmp=
+=3Dssh03q&__onlt=3Dh&emc_click_data=3D34ae34700135623d533391973a5eeb89aa724=
+ed87fc3ee37cfbf1104627deebd2872c2f006ec8fae9a0bc2c4c93914fa4ed3c3a89d678fac=
+359b9beaedea1b979ba4c07ce72d396cdf8e6f941920b35b72cf8d564c41999ad0f41840d10=
+3c0039c9632bb55279783dfb305e3119d34cca0056584543318d5a247110bcf05af11775d79=
+5d750331aee039076108b9b56cce0d8c3ab1cb0525db8c76429fa3988d&url_encode_email=
+=3Dthepixelkidgamer%40gmail.com&url_encode_partnerCode=3D&url_encode_partne=
+rSubcode=3D&url_encode_li_user_id=3D49ccc6a372611f80cf74a31a5e6bff0c" style=
+=3D"color:#0A0025; font-weight:700; text-decoration:none; font-size:14px; l=
+ine-height: 36px; padding: 0px 16px 0px 16px; display: block" target=3D"_bl=
+ank">Read Article</a></td>=0A=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09=
+=09=09=09=09=09=09=09=09</tr></tbody></table></td>=0A=09=09=09=09=09=09=09=
+=09=09=09=09=09=09=09=09=09=09=09=09=09</tr></tbody></table></td>=0A=09=09=
+=09=09=09=09=09=09=09=09=09=09=09=09=09=09=09</tr></tbody></table></td>=0A=
+=09=09=09=09=09=09=09=09=09=09=09=09=09=09</tr></tbody></table></td>=0A=09=
+=09=09=09=09=09=09=09=09=09=09</tr></tbody></table></td>=0A=09=09=09=09=09=
+=09=09=09</tr></tbody></table><table border=3D"0" cellpadding=3D"0" cellspa=
+cing=3D"0" width=3D"100%"><tbody><tr><td align=3D"center" style=3D"padding:=
+32px 0px 0px 0px;">=0A=09=09=09=09=09=09=09=09=09<table align=3D"center" bo=
+rder=3D"0" cellpadding=3D"0" cellspacing=3D"0"><tbody><tr><td colspan=3D"2"=
+><a data-id=3D"4581718467" href=3D"https://track.inspiringquotes.com/=3Fxtl=
+=3D87p02ynaxx6dmsnqdlg8xr02sxgh3t9g44e1k9s9tul2i78uv5wfssbp38vrpat8tilot0qs=
+ijefja57inusfw9mh4lpwd1pf61m71y2bc6pzo1xfs8wcardx7fn1umg6hj8smru9ihlmzc8dvq=
+ew5s6j6s10nwfs0xdcz2rrxxoe9up4m3j7ns6p76n2bggw8i8uk7zldsob0pjdwzia18blemf2w=
+q8awtbzs1xqjawl6vf0t4z3snchatdjiy1ojsop60pa2jqruir3xlxsw0xvua72afxoe4ef0aad=
+31eq359k5vt9245tw3kiyy2l5c7dm4q9i3uo4jtxidb4khx3vd2zfu90rkb12l6makp2b2sny0z=
+i2p0ncbhodbgf6knoh8o1u89o1b4xk3belpo159ttlwpjcm3nrqonb0iuq5ulwjuncbifwbkf37=
+rka62ag0r4ev737bdajcmwit7oyvjkgravurx9jr3fth3th5wrrixixue26wq1fpuv8ssggqae6=
+yol7hd1oc97mzm49wp7&eih=3D11xypz0ajruq4ewpdk7mjse06cdclrbkvfqubqjr55&__stmp=
+=3Dssh03q&__onlt=3Dh&emc_click_data=3D34ae34700135623d533391973a5eeb89aa724=
+ed87fc3ee37cfbf1104627deebd2872c2f006ec8fae9a0bc2c4c93914fa4ed3c3a89d678fac=
+359b9beaedea1b979ba4c07ce72d396cdf8e6f941920b35b72cf8d564c41999ad0f41840d10=
+3c0039c9632bb55279783dfb305e3119d34cca0056584543318d5a247110bcf05af11775d79=
+5d750331aee039076108b9b56cce0d8c3ab1cb0525db8c76429fa3988d&url_encode_email=
+=3Dthepixelkidgamer%40gmail.com&url_encode_li_user_id=3D49ccc6a372611f80cf7=
+4a31a5e6bff0c" rel=3D"nofollow"><img border=3D"0" src=3D"https://sli.inspir=
+ingquotes.com/imp=3Fs=3D814304&li=3D2674487418&e=3Dthepixelkidgamer@gmail.c=
+om&p=3D17936032&pc=3D&psc=3D&stpe=3Ddefault&liu=3D49ccc6a372611f80cf74a31a5=
+e6bff0c" style=3D"width: 100%; max-width: 616px !important; display:block;"=
+ width=3D"616"></a></td>=0A=09=09=09=09=09=09=09=09=09=09=09</tr></tbody></=
+table></td>=0A=09=09=09=09=09=09=09=09</tr></tbody></table></td>=0A=09=09=
+=09=09=09</tr></tbody></table></td>=0A=09=09</tr></tbody></table><table bor=
+der=3D"0" cellpadding=3D"0" cellspacing=3D"0" style=3D"background-color:#0A=
+0025" width=3D"100%"><tbody><tr><td align=3D"center" class=3D"pad-footer" s=
+tyle=3D"padding:46px 8px 46px 8px;">=0A<!-- Start Mobile --><!--[if !mso]><=
+!-->=0A=09=09=09<div class=3D"mobile-only" style=3D"font-size: 0; max-heigh=
+t: 0; overflow: hidden; display: none; float:left; width:0">=0A=09=09=09<ta=
+ble border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"36"><tbody><t=
+r><td align=3D"center" class=3D"center-me" style=3D"padding:0px 0px 6px 0px=
+" valign=3D"middle"><a data-id=3D"4581718468" href=3D"https://track.inspiri=
+ngquotes.com/=3Fxtl=3D3ij1aoia31k023ww6ctrlhuebfxgulfsfx0rj6eh96muztjw1ak2g=
+o4li1ns9p23urczr2pa9hve5nifff3yffglybhwut620ykg58c9fn9oj5jeip3fcitaa00ty5kl=
+oud29wgd6u34nxfsajs8rfhyp415iim08gfwklznuz15dxgp9w1hcyjs30np17bjcf340wajarx=
+zlvde1ogwqvmozcabozxlu5ttkbgvsnqphmtevozpih6adz5bpidnqtwl1w0g8zecji6hym8ili=
+3x1da0s4tur25c3s5yedrb1oenjo&eih=3D11xypz0ajruq4ewpdk7mjse06cdclrbkvfqubqjr=
+55&__stmp=3Dssh03q&__onlt=3Dh&emc_click_data=3D34ae34700135623d533391973a5e=
+eb89aa724ed87fc3ee37cfbf1104627deebd2872c2f006ec8fae9a0bc2c4c93914fa4ed3c3a=
+89d678fac359b9beaedea1b979ba4c07ce72d396cdf8e6f941920b35b72cf8d564c41999ad0=
+f41840d103c0039c9632bb55279783dfb305e3119d34cca0056584543318d5a247110bcf05a=
+f11775d795d750331aee039076108b9b56cce0d8c3ab1cb0525db8c76429fa3988d&url_enc=
+ode_li_user_id=3D49ccc6a372611f80cf74a31a5e6bff0c" style=3D"display:block;"=
+ target=3D"_blank"><img border=3D"0" src=3D"http://assets.inspiringquotes.c=
+om/inspiringquotes/emails/images/iq-logo-icon.png" style=3D"display:block; =
+border: none" width=3D"36"></a></td>=0A=09=09=09=09=09</tr></tbody></table>=
+</div>=0A=09=09=09<!--<![endif]--><!-- End Mobile -->=0A=0A=09=09=09<table =
+border=3D"0" cellpadding=3D"0" cellspacing=3D"0" class=3D"main-table" width=
+=3D"616"><tbody><tr><td align=3D"left" class=3D"stack-me" valign=3D"middle"=
+>=0A=09=09=09=09=09=09<table border=3D"0" cellpadding=3D"0" cellspacing=3D"=
+0" class=3D"center-me"><tbody><tr><td align=3D"left" style=3D"font-family:'=
+Mulish', Helvetica, Arial, sans-serif; font-size:16px; line-height: 24px; c=
+olor: #ffffff; font-weight:700;" valign=3D"middle">=0A<a data-id=3D"4581718=
+469" href=3D"https://track.inspiringquotes.com/=3Fxtl=3D3ij1aoia31k023ww6ct=
+rlhuebfxgulfsfxtflyqroaypws82104mfsmx2qsdl0736dz0n0m07i1z4zsao73vmexi68fg67=
+vdk4qu26em0pgpmu5wj01e52vyav4crgrkgtf2hrj2mgpd4q5qq70udqxdkmjga1ulf515k9d3e=
+yv6j9qfceui5a6sj7zqfonajrmm3oq7bliufw4bno3om6vfob561otb83rvsrwo5j13nxr6dvpl=
+5yeen29vg2jxdgym7n7kjqbg0ur8hqsbc8c3z4352ftw425e2eu6x47o1r04f2&eih=3D11xypz=
+0ajruq4ewpdk7mjse06cdclrbkvfqubqjr55&__stmp=3Dssh03q&__onlt=3Dh&emc_click_d=
+ata=3D34ae34700135623d533391973a5eeb89aa724ed87fc3ee37cfbf1104627deebd2872c=
+2f006ec8fae9a0bc2c4c93914fa4ed3c3a89d678fac359b9beaedea1b979ba4c07ce72d396c=
+df8e6f941920b35b72cf8d564c41999ad0f41840d103c0039c9632bb55279783dfb305e3119=
+d34cca0056584543318d5a247110bcf05af11775d795d750331aee039076108b9b56cce0d8c=
+3ab1cb0525db8c76429fa3988d&url_encode_li_user_id=3D49ccc6a372611f80cf74a31a=
+5e6bff0c" style=3D"color:#ffffff; font-weight:700; text-decoration:none;" t=
+arget=3D"_blank">Home</a>=C2=A0=C2=A0=C2=A0<a data-id=3D"4581718470" href=
+=3D"https://track.inspiringquotes.com/=3Fxtl=3Duy4j3y1on70x50v9nh48qt22glvr=
+b5hh3taje9p45byorzwbxxrryv4f8l3nzyw37cr4kexh8cc5jur6h8mjxbhjydcx2j4kzdgqxjp=
+in7ai4x0slxi4147i1htobnxood7mn2sjzxq2lpve3hlcc314n1wueurmpy17sx3pazi5mb0fd2=
+i91nqcnptv0kcdwub5fsutrql7hjkikb1ob6k7mbitx5y1wyp537dilerrv5xtv2nyvtwnxvvyb=
+9au314d3vjt4ap5kmz2jayhvwis6wn1p9atracwb9r5nipo9l0qovi3kv6n4wsigggplbjbmvn4=
+h735osyt06yrnijh0xl4m5cffvsp96uwp340iuulrlpayvju39ku9qox3pzni1i0upakqrjfsjo=
+988cvwmoa8jjvvuyrr37ujrzgve7q5g&eih=3D11xypz0ajruq4ewpdk7mjse06cdclrbkvfqub=
+qjr55&__stmp=3Dssh03q&__onlt=3Dh&emc_click_data=3D34ae34700135623d533391973=
+a5eeb89aa724ed87fc3ee37cfbf1104627deebd2872c2f006ec8fae9a0bc2c4c93914fa4ed3=
+c3a89d678fac359b9beaedea1b979ba4c07ce72d396cdf8e6f941920b35b72cf8d564c41999=
+ad0f41840d103c0039c9632bb55279783dfb305e3119d34cca0056584543318d5a247110bcf=
+05af11775d795d750331aee039076108b9b56cce0d8c3ab1cb0525db8c76429fa3988d&url_=
+encode_email=3Dthepixelkidgamer%40gmail.com&url_encode_li_user_id=3D49ccc6a=
+372611f80cf74a31a5e6bff0c" style=3D"color:#ffffff; font-weight:700; text-de=
+coration:none;" target=3D"_blank">Quotes</a>=C2=A0=C2=A0=C2=A0<a data-id=3D=
+"4581718471" href=3D"https://track.inspiringquotes.com/=3Fxtl=3D9rz1492dy41=
+mx8ec4tjddsiru3uu24u28dwaniu988d33zmn85exed6l3pwmd8jlo0rpy4pxu6pgdq7q234nbs=
+c0knjya758hsr5lzo99cz45jwf39fk5au60jydbm60z1a7v87qikq5hsisggs1va4na7dwvm84v=
+6mhweclxigr2mgvbww7hprsntc3iae0od89nzfcl6m6j2vlvl4vyouhz9ffgfkl1a8asi2lkz1g=
+4r1mgtoj9ldgsy00831zv845j73q6z2ic7bxit8axc7utq79kxaf4jlnto5j5mh8w0l0fykdc6d=
+hg4ny5arebqkst8f13dijws4jdq14vgr50xqh6408q1arcq8uh61i4wxe19mlzypxa2zeukqq21=
+p44wj001ngo30kx8uqwt3j4azjwsl1ur8o5cw5syxm&eih=3D11xypz0ajruq4ewpdk7mjse06c=
+dclrbkvfqubqjr55&__stmp=3Dssh03q&__onlt=3Dh&emc_click_data=3D34ae3470013562=
+3d533391973a5eeb89aa724ed87fc3ee37cfbf1104627deebd2872c2f006ec8fae9a0bc2c4c=
+93914fa4ed3c3a89d678fac359b9beaedea1b979ba4c07ce72d396cdf8e6f941920b35b72cf=
+8d564c41999ad0f41840d103c0039c9632bb55279783dfb305e3119d34cca0056584543318d=
+5a247110bcf05af11775d795d750331aee039076108b9b56cce0d8c3ab1cb0525db8c76429f=
+a3988d&url_encode_email=3Dthepixelkidgamer%40gmail.com&url_encode_li_user_i=
+d=3D49ccc6a372611f80cf74a31a5e6bff0c" style=3D"color:#ffffff; font-weight:7=
+00; text-decoration:none;" target=3D"_blank">Games</a>=C2=A0=C2=A0=C2=A0</t=
+d>=0A=09=09=09=09=09=09=09=09</tr></tbody></table></td>=0A=09=09=09=09=09=
+=09<td align=3D"center" class=3D"hide" width=3D"64">=0A=09=09=09=09=09=09<t=
+able border=3D"0" cellpadding=3D"0" cellspacing=3D"0" width=3D"100%"><tbody=
+><tr><td align=3D"left" class=3D"center-me" valign=3D"middle"><a data-id=3D=
+"4581718472" href=3D"https://track.inspiringquotes.com/=3Fxtl=3D3ij1aoia31k=
+023ww6ctrlhuebfxgulfsfyk06j73z7xknn3vkjykcedoxtid3jy27do2kfl01jv82y47hp38ba=
+gxefaz5qajcwbtf0kmxxxqqueikihznwbsc4tsihgjoql4b13lzh9zud57tlbpc4e8bhzijt9kt=
+lzii42syx1mq8476tjjqdjvrfzw5c4kt9henzu1gaf3nx7t59fzj4o7rwuw3r4gpj9zjwbcmbj7=
+au7ps3xchjz2jnx36xsshjc7awfolzt38p4oyd43jmxzr5oukitb725k0fvfk6u91xzvtt&eih=
+=3D11xypz0ajruq4ewpdk7mjse06cdclrbkvfqubqjr55&__stmp=3Dssh03q&__onlt=3Dh&em=
+c_click_data=3D34ae34700135623d533391973a5eeb89aa724ed87fc3ee37cfbf1104627d=
+eebd2872c2f006ec8fae9a0bc2c4c93914fa4ed3c3a89d678fac359b9beaedea1b979ba4c07=
+ce72d396cdf8e6f941920b35b72cf8d564c41999ad0f41840d103c0039c9632bb55279783df=
+b305e3119d34cca0056584543318d5a247110bcf05af11775d795d750331aee039076108b9b=
+56cce0d8c3ab1cb0525db8c76429fa3988d&url_encode_li_user_id=3D49ccc6a372611f8=
+0cf74a31a5e6bff0c" style=3D"display:block;" target=3D"_blank"><img border=
+=3D"0" class=3D"center-me" src=3D"http://assets.inspiringquotes.com/inspiri=
+ngquotes/emails/images/iq-logo-icon.png" style=3D"display:block; border: no=
+ne" width=3D"64"></a></td>=0A=09=09=09=09=09=09=09=09</tr></tbody></table><=
+/td>=0A=09=09=09=09=09=09<td align=3D"right" class=3D"stack-me" style=3D"pa=
+dding:0px 0px 0px 100px" valign=3D"middle" width=3D"176">=0A=09=09=09=09=09=
+=09<table border=3D"0" cellpadding=3D"0" cellspacing=3D"0" class=3D"center-=
+me pad-3" width=3D"176"><tbody><tr><td align=3D"right" valign=3D"middle"><i=
+mg border=3D"0" src=3D"http://assets.inspiringquotes.com/inspiringquotes/em=
+ails/images/footer-quote.png" style=3D"display:block; border: none" width=
+=3D"176"></td>=0A=09=09=09=09=09=09=09=09</tr></tbody></table></td>=0A=09=
+=09=09=09=09</tr></tbody></table></td>=0A=09=09</tr></tbody></table><table =
+border=3D"0" cellpadding=3D"0" cellspacing=3D"0" style=3D"background-color:=
+#F7FAFB" width=3D"100%"><tbody><tr><td align=3D"center" style=3D"padding:16=
+px 8px 16px 8px;">=0A=09=09=09<table border=3D"0" cellpadding=3D"0" cellspa=
+cing=3D"0" class=3D"main-table" width=3D"616"><tbody><tr><td align=3D"cente=
+r" valign=3D"middle">=0A=09=09=09=09=09=09<table border=3D"0" cellpadding=
+=3D"0" cellspacing=3D"0" width=3D"100%"><tbody><tr><td align=3D"center" sty=
+le=3D"font-family:'Mulish', Helvetica, Arial, sans-serif; font-size:14px; l=
+ine-height: 20px; color: #0A0025; font-weight:400;" valign=3D"middle">=0A<a=
+ data-id=3D"4581718473" href=3D"https://track.inspiringquotes.com/=3Fxtl=3D=
+1c3jxd770r8e2f4t69b0v3bd32x12b6gkcgx0uzwim8xnv4f54wmh76w82htt36iud7e2vh9tl3=
+udml5kwtejlg043be77qr5h2rauww01xisksmoynlajinpnpxmdp9pzxm6mgzkqlo9o56tbq2cd=
+fx88kbl43745v70l9ejvk2hxcuc8x4jyvevlcruw16x5mzpqiuetyrt33ds70146we2hg2w0q5t=
+f6r6vkm70knwvqamped9usdz9wjzz57ocn1x1upg09x1vzfs8gkrn8253is1ps07wufn6mfzc6l=
+cgahiq6gxbufp8pmmtdewlfbcfyjgnirtoj4p59fuat95dmf6bk9aih5i1oytyb2yb6peo8w8v7=
+92ezcgmyr4r6rinw7swdvtu92w2wbv6rwa1h1m&eih=3D11xypz0ajruq4ewpdk7mjse06cdclr=
+bkvfqubqjr55&__stmp=3Dssh03q&__onlt=3Dh&emc_click_data=3D34ae34700135623d53=
+3391973a5eeb89aa724ed87fc3ee37cfbf1104627deebd2872c2f006ec8fae9a0bc2c4c9391=
+4fa4ed3c3a89d678fac359b9beaedea1b979ba4c07ce72d396cdf8e6f941920b35b72cf8d56=
+4c41999ad0f41840d103c0039c9632bb55279783dfb305e3119d34cca0056584543318d5a24=
+7110bcf05af11775d795d750331aee039076108b9b56cce0d8c3ab1cb0525db8c76429fa398=
+8d&url_encode_email=3Dthepixelkidgamer%40gmail.com&url_encode_li_user_id=3D=
+49ccc6a372611f80cf74a31a5e6bff0c" style=3D"color:#0A0025; text-decoration:n=
+one;" target=3D"_blank">Email Preferences</a> | <a data-id=3D"4581718474" h=
+ref=3D"https://track.inspiringquotes.com/=3Fxtl=3D13a94ah6goc4lwbg3ohw1xrmp=
+gw9e2v604mqdgxpoq9w9610lkfzbpsd3zhyxx5v9ldmyoahaw7f5x93npvmd3jrdl85o0wauo2s=
+2dq7fcp6vdo1zq4hcpk307afbxycp4rk4unmn0ivf5d683nre60a9wjy0szii4z27xfdsa67219=
+l7kqahgqr98iisnybs1pxrq16okc7duamg1zub1ro191p999eg5wyyts86tvsfia1coauz20i18=
+2tzpc50exz9kk0b6cqkji1b7qobsbw4vfo2gc7ycuv1qcipkpb342m9nke02p5dlpytiwbg3ku6=
+1i70s5qmmca0cdcmx46nex64ts0uch2sfo5ryfcb26w0bpei5aek7q4nip0u5h7baymfuwctl8m=
+ia2vqt6jd7rsbpop7ul0mhafkv4ugjv9idwjntno5kn5hy4yt3zkv6ort7&eih=3D11xypz0ajr=
+uq4ewpdk7mjse06cdclrbkvfqubqjr55&__stmp=3Dssh03q&__onlt=3Dh&emc_click_data=
+=3D34ae34700135623d533391973a5eeb89aa724ed87fc3ee37cfbf1104627deebd2872c2f0=
+06ec8fae9a0bc2c4c93914fa4ed3c3a89d678fac359b9beaedea1b979ba4c07ce72d396cdf8=
+e6f941920b35b72cf8d564c41999ad0f41840d103c0039c9632bb55279783dfb305e3119d34=
+cca0056584543318d5a247110bcf05af11775d795d750331aee039076108b9b56cce0d8c3ab=
+1cb0525db8c76429fa3988d&url_encode_email=3Dthepixelkidgamer%40gmail.com&url=
+_encode_li_user_id=3D49ccc6a372611f80cf74a31a5e6bff0c" style=3D"color:#0A00=
+25; text-decoration:none;" target=3D"_blank">Unsubscribe</a> | <a data-id=
+=3D"4581718475" href=3D"https://track.inspiringquotes.com/=3Fxtl=3D2r8csyed=
+faugzqtzm8wijk0nwdo0nakc0ukpn6ugqnx8tiqehd2g7tm1ho8ivvk1flazlbnzqn3xc5pdlg9=
+bvug9t3pcy2leyd8hxugvblvbpru3v0pgna9n0kt0hct9pqb47k767m2y3nr2sfozmvxbxgluds=
+x7wo6eas7e1rbjfi4sxsnt1u6714fca6gudzy5qmzjuq83u14e8k08sjfttykmpb0lnmv5ihk1b=
+k49uovqjoit1qr2cm2pbcc7rb6flq5pl7urlus2sgajx1tb63gx1ohzjiy86panej80cm7kppjy=
+2m0753bbfgnd49egvvzure9aphwdx1fp9vz401bikazpgbm6pp8sxqlfn91dc5r065dg74pps5e=
+5mqtobey8nf3g5fn55vy5ncbavjqk4j9i&eih=3D11xypz0ajruq4ewpdk7mjse06cdclrbkvfq=
+ubqjr55&__stmp=3Dssh03q&__onlt=3Dh&emc_click_data=3D34ae34700135623d5333919=
+73a5eeb89aa724ed87fc3ee37cfbf1104627deebd2872c2f006ec8fae9a0bc2c4c93914fa4e=
+d3c3a89d678fac359b9beaedea1b979ba4c07ce72d396cdf8e6f941920b35b72cf8d564c419=
+99ad0f41840d103c0039c9632bb55279783dfb305e3119d34cca0056584543318d5a247110b=
+cf05af11775d795d750331aee039076108b9b56cce0d8c3ab1cb0525db8c76429fa3988d&ur=
+l_encode_email=3Dthepixelkidgamer%40gmail.com&url_encode_li_user_id=3D49ccc=
+6a372611f80cf74a31a5e6bff0c" style=3D"color:#0A0025; text-decoration:none;"=
+ target=3D"_blank">Privacy Policy</a> | <a data-id=3D"4581718476" href=3D"h=
+ttps://track.inspiringquotes.com/=3Fxtl=3D1c3jxd770r8e2f4t69b0v3bd32x12b6gk=
+dtwfek15jc9ggh1fx3uw9xe275bhsyxn64as9xavv0b5chrma4f10cdfo01rzwgcgd4srfqd1w5=
+hh0ewip2bqhar9vp4v6tchzxvfyhwdvsh4mfmah690e5dqudy10ybzhqojm0zaj39x35hv90k51=
+b8n02t5fardsvp5oi4wxet48x7dck0h2y9ycvz4ztcfw3s3cp89bbybki5yz0990notozmz6zpj=
+3ntpzlj7hdvu10zd5hbuhq67vuc2qtu32ytckbn7j8jtifov0zrf5zgn8fudkiege0jn5t8blxy=
+y1w362e07x0hatfps3xmiwufvz0xyqquupvufwtn0cty72zo2bgp9u0eyz4srm33ls7ccjebvp7=
+d2n1o&eih=3D11xypz0ajruq4ewpdk7mjse06cdclrbkvfqubqjr55&__stmp=3Dssh03q&__on=
+lt=3Dh&emc_click_data=3D34ae34700135623d533391973a5eeb89aa724ed87fc3ee37cfb=
+f1104627deebd2872c2f006ec8fae9a0bc2c4c93914fa4ed3c3a89d678fac359b9beaedea1b=
+979ba4c07ce72d396cdf8e6f941920b35b72cf8d564c41999ad0f41840d103c0039c9632bb5=
+5279783dfb305e3119d34cca0056584543318d5a247110bcf05af11775d795d750331aee039=
+076108b9b56cce0d8c3ab1cb0525db8c76429fa3988d&url_encode_email=3Dthepixelkid=
+gamer%40gmail.com&url_encode_li_user_id=3D49ccc6a372611f80cf74a31a5e6bff0c"=
+ style=3D"color:#0A0025; text-decoration:none;" target=3D"_blank">Terms of =
+Use</a>=0A</td>=0A=09=09=09=09=09=09=09=09</tr><tr><td align=3D"center" sty=
+le=3D"font-family: 'IBM Plex Sans Condensed', Verdana, Arial, sans-serif; f=
+ont-size:14px; line-height: 22px; color: #2E3236; padding: 20px 0px 0px 0px=
+" valign=3D"middle">=0A=09=09=09=09=09=09=09=09=09<table align=3D"center" b=
+order=3D"0" cellpadding=3D"0" cellspacing=3D"0"><tbody><tr><td style=3D"fon=
+t-family:'Mulish', Helvetica, Arial, sans-serif; font-size:14px; line-heigh=
+t: 14px; color: #2E3236; padding: 0px 5px 0px 0px">Advertisements:</td>=0A=
+=09=09=09=09=09=09=09=09=09=09=09=09<td align=3D"left" style=3D"padding: 0p=
+x 10px 0px 0px; border-right: 2px solid #ddd; font-family:'Mulish', Helveti=
+ca, Arial, sans-serif; font-size:14px; line-height: 14px; color: #2E3236; w=
+hite-space: nowrap"><a data-id=3D"4581718477" href=3D"https://track.inspiri=
+ngquotes.com/=3Fxtl=3Dikq05chxvqq3d1x64y5y01imub7ynzb30cr3yg111b12llyiy744o=
+g4092jc6mdk4jrrrt997mgfywcz6afffq6at8gkytgvflbxzad4o5o9fbe3mkxyu7smeocyxsme=
+h0t1i1zkvrgu39rwxeb7wsp0h9zcihuyzzzcrly9o7er7lelt00czab09vkak2q9r61mcviq6la=
+uv42w9unxyxpl8xeketnhb2fdem8ju0nfwvyg7quqif5egv9wiup3deerlhndithwc96g8luavc=
+9dqq5vow73eg49zalpdpx45w9a12ltru6xhxx1yo89af7fi3j7ixs73ab0obmxxfmx89vksr3ii=
+i1bpkv9qo7p28og4m3werc7e2r06ri6af0s2gctyciemd65epe1xpun1gnr0ijo7mcw631wbe7o=
+nx4wqsjchncfl7wm8dgih61nij9s1v98cy47tql58jft5r8kx8gix5zwmk5x&eih=3D11xypz0a=
+jruq4ewpdk7mjse06cdclrbkvfqubqjr55&__stmp=3Dssh03q&__onlt=3Dh&emc_click_dat=
+a=3D34ae34700135623d533391973a5eeb89aa724ed87fc3ee37cfbf1104627deebd2872c2f=
+006ec8fae9a0bc2c4c93914fa4ed3c3a89d678fac359b9beaedea1b979ba4c07ce72d396cdf=
+8e6f941920b35b72cf8d564c41999ad0f41840d103c0039c9632bb55279783dfb305e3119d3=
+4cca0056584543318d5a247110bcf05af11775d795d750331aee039076108b9b56cce0d8c3a=
+b1cb0525db8c76429fa3988d&url_encode_email=3Dthepixelkidgamer%40gmail.com&ur=
+l_encode_li_user_id=3D49ccc6a372611f80cf74a31a5e6bff0c" rel=3D"nofollow" st=
+yle=3D"display: block; text-decoration: none; color: #2E3236">Powered by <i=
+mg border=3D"0" src=3D"https://sli.inspiringquotes.com/imp=3Fs=3D814305&li=
+=3D2674487418&e=3Dthepixelkidgamer@gmail.com&p=3D17936032&stpe=3Dstatic" st=
+yle=3D"display: none; visibility: hidden"><img border=3D"0" height=3D"12" s=
+rc=3D"http://assets.inspiringquotes.com/inspiringquotes/emails/images/li-lo=
+go.png" style=3D"display: inline-block"></a></td>=0A=09=09=09=09=09=09=09=
+=09=09=09=09=09<td align=3D"left" style=3D"padding: 0px 0px 0px 10px; font-=
+family:'Mulish', Helvetica, Arial, sans-serif; font-size:14px; line-height:=
+ 14px; color: #2E3236; white-space: nowrap"><a data-id=3D"4581718478" href=
+=3D"https://track.inspiringquotes.com/=3Fxtl=3Dikq05chxvqq3d1x64y5y01imub7y=
+nzb30gtuu0xx060viel6rca7k1lmkpoyqr5uxisyrgiricydj3w8nmnk4l8ofx92jjuwgu6mm4y=
+aylhaxdhr6u2gno3qqkxziqnb8dzi58l5v0nbe17civhav1okffifb0jnyzhh275jgwmsnp1fv1=
+btvwrxxefb2hsx9j31kwec8bkrnhig7jd1hhqbpqe0r7avn1re3tg710g1b18i4j2oul6daqyv1=
+g31i5zour8gwhc1f5m1xgvjlpalz18nlxp3a4ldo5t5du5ejw0s9vkgyal87vsgek5bqjel8dbk=
+axp0za5vvnkylc6f2qlzyedj6td0ttcsy5no637n2d5f8r3ffrutn0spvh0af377ezi2f9668m2=
+jrjg8m4b07xp5za9n22j1c2zkk5ybaa3n4ykqo8zveelsetr3iuvt5arem1vmsfsh0u4pz9tlym=
+o1rdaorhjf&eih=3D11xypz0ajruq4ewpdk7mjse06cdclrbkvfqubqjr55&__stmp=3Dssh03q=
+&__onlt=3Dh&emc_click_data=3D34ae34700135623d533391973a5eeb89aa724ed87fc3ee=
+37cfbf1104627deebd2872c2f006ec8fae9a0bc2c4c93914fa4ed3c3a89d678fac359b9beae=
+dea1b979ba4c07ce72d396cdf8e6f941920b35b72cf8d564c41999ad0f41840d103c0039c96=
+32bb55279783dfb305e3119d34cca0056584543318d5a247110bcf05af11775d795d750331a=
+ee039076108b9b56cce0d8c3ab1cb0525db8c76429fa3988d&url_encode_email=3Dthepix=
+elkidgamer%40gmail.com&url_encode_li_user_id=3D49ccc6a372611f80cf74a31a5e6b=
+ff0c" rel=3D"nofollow" style=3D"display: inline-block; text-decoration: non=
+e; color: #2E3236">AdChoices <img border=3D"0" src=3D"https://sli.inspiring=
+quotes.com/imp=3Fs=3D814307&li=3D2674487418&e=3Dthepixelkidgamer@gmail.com&=
+p=3D17936032&stpe=3Dstatic" style=3D"display: none; visibility: hidden"><im=
+g border=3D"0" height=3D"12" src=3D"http://assets.inspiringquotes.com/inspi=
+ringquotes/emails/images/adchoice-logo.png" style=3D"display: inline-block"=
+></a></td>=0A=09=09=09=09=09=09=09=09=09=09=09</tr></tbody></table></td>=0A=
+=09=09=09=09=09=09=09=09</tr><tr><td align=3D"center" style=3D"font-family:=
+'Montserrat', Verdana, Arial, sans-serif; font-size:14px; line-height: 22px=
+; color: #2E3236; font-weight:400; padding: 20px 0px 0px 0px" valign=3D"mid=
+dle">We love to collaborate. To learn more about our sponsorship opportunit=
+ies,<br>=0A=09=09=09=09=09=09=09=09=09please connect with us <a data-id=3D"=
+4581718479" href=3D"https://track.inspiringquotes.com/=3Fxtl=3D33f3hij1grqs=
+as6cvrfqwkhb63p96tcbrixlet8icb7253laxi3eoskql8ogz4x3xi7inyg3u3vy0ce5encig2i=
+iafb36asndz85ezpq14hog8m24hy35hq8cag7ks4ip0mr89lbpk42bjefxjvivj3x4d3tblqj2y=
+obnhcb6db9kbvrbusrdif93jxagdq5w9gnegvxw8kqj2ukoo9fe413bae7gpxmd07yzvpa9cvw2=
+rktc7ftn5qw4txanj4&eih=3D11xypz0ajruq4ewpdk7mjse06cdclrbkvfqubqjr55&__stmp=
+=3Dssh03q&__onlt=3Dh&emc_click_data=3D34ae34700135623d533391973a5eeb89aa724=
+ed87fc3ee37cfbf1104627deebd2872c2f006ec8fae9a0bc2c4c93914fa4ed3c3a89d678fac=
+359b9beaedea1b979ba4c07ce72d396cdf8e6f941920b35b72cf8d564c41999ad0f41840d10=
+3c0039c9632bb55279783dfb305e3119d34cca0056584543318d5a247110bcf05af11775d79=
+5d750331aee039076108b9b56cce0d8c3ab1cb0525db8c76429fa3988d" style=3D"color:=
+#2E3236; text-decoration:underline; font-weight: bold" target=3D"_blank">he=
+re</a>.</td>=0A=09=09=09=09=09=09=09=09</tr><tr><td align=3D"center" style=
+=3D"font-family:'Mulish', Helvetica, Arial, sans-serif; font-size:12px; lin=
+e-height: 20px; color: #787387; font-weight:400; padding: 10px 0px 0px 0px"=
+ valign=3D"middle"><a data-id=3D"4581718480" href=3D"https://track.inspirin=
+gquotes.com/=3Fxtl=3Ddg2lj7en9bfeqjq7vio1d45a7yvp32bvzuz5zzsj8agcd1cwj6f8e8=
+iqmlnh2dofnnmc8fw7icadhkr3b5pt7fs6nf8c4x9h1h4r4a5kvivru4a4ov0csnzblltcmmc8y=
+eevjd3c8bfwmwqyap43cypozskmfp8mfo860t2j5zis2j6ofpwwvaicr34oea0ve0g2yepskfs8=
+bhzhhp9p8h57bwammlibt1ohz6hamnjqs21p4sqnb8911crgbgw2u85fxgnotarixq6k08pveaj=
+kegudfs4w8vhw5neppeh70kkjp9y&eih=3D11xypz0ajruq4ewpdk7mjse06cdclrbkvfqubqjr=
+55&__stmp=3Dssh03q&__onlt=3Dh&emc_click_data=3D34ae34700135623d533391973a5e=
+eb89aa724ed87fc3ee37cfbf1104627deebd2872c2f006ec8fae9a0bc2c4c93914fa4ed3c3a=
+89d678fac359b9beaedea1b979ba4c07ce72d396cdf8e6f941920b35b72cf8d564c41999ad0=
+f41840d103c0039c9632bb55279783dfb305e3119d34cca0056584543318d5a247110bcf05a=
+f11775d795d750331aee039076108b9b56cce0d8c3ab1cb0525db8c76429fa3988d&url_enc=
+ode_li_user_id=3D49ccc6a372611f80cf74a31a5e6bff0c" style=3D"color:#787387; =
+text-decoration:none;" target=3D"_blank">1550 Larimer Street, Suite 431, De=
+nver, CO 80202</a></td>=0A=09=09=09=09=09=09=09=09</tr></tbody></table></td=
+>=0A=09=09=09=09=09</tr></tbody></table><div style=3D"font-size:24px; line-=
+height:24px;">=C2=A0</div>=0A=09=09=09</td>=0A=09=09</tr></tbody></table><!=
+-- Start Live Intent Pixels --><table border=3D"0" cellpadding=3D"0" cellsp=
+acing=3D"0" height=3D"6" style=3D"display: none; visibility: hidden" width=
+=3D"40"><tbody><tr><td><img border=3D"0" height=3D"6" src=3D"https://sli.in=
+spiringquotes.com/imp=3Fs=3D126456200&li=3D2674487418&e=3Dthepixelkidgamer@=
+gmail.com&p=3D17936032&stpe=3Dpixel" width=3D"2"></td>=0A=09=09=09<td><img =
+border=3D"0" height=3D"6" src=3D"https://sli.inspiringquotes.com/imp=3Fs=3D=
+126456201&li=3D2674487418&e=3Dthepixelkidgamer@gmail.com&p=3D17936032&stpe=
+=3Dpixel" width=3D"2"></td>=0A=09=09=09<td><img border=3D"0" height=3D"6" s=
+rc=3D"https://sli.inspiringquotes.com/imp=3Fs=3D126456202&li=3D2674487418&e=
+=3Dthepixelkidgamer@gmail.com&p=3D17936032&stpe=3Dpixel" width=3D"2"></td>=
+=0A=09=09=09<td><img border=3D"0" height=3D"6" src=3D"https://sli.inspiring=
+quotes.com/imp=3Fs=3D126456203&li=3D2674487418&e=3Dthepixelkidgamer@gmail.c=
+om&p=3D17936032&stpe=3Dpixel" width=3D"2"></td>=0A=09=09=09<td><img border=
+=3D"0" height=3D"6" src=3D"https://sli.inspiringquotes.com/imp=3Fs=3D126456=
+204&li=3D2674487418&e=3Dthepixelkidgamer@gmail.com&p=3D17936032&stpe=3Dpixe=
+l" width=3D"2"></td>=0A=09=09</tr></tbody></table><!-- End Live Intent Pixe=
+ls -->=0A<img src=3D"https://track.inspiringquotes.com/=3Fxol=3D22jundqbf9v=
+p0ojl2cnstoh&eih=3D11xypz0ajruq4ewpdk7mjse06cdclrbkvfqubqjr55&__stmp=3Dssh0=
+3q" alt=3D"" width=3D"1" height=3D"1">=0A=0D=0A<img border=3D"0" width=3D"1=
+" height=3D"1" alt=3D"" src=3D"https://post.spmailtechnolo.com/q/f2AXqilyUe=
+nRAmq7aWU7ug~~/AAQfgRA~/FFXZeb1_dHZPqCm2O3o_dJEoZOsU9nsEzOohhju7HTjwmCOVKUt=
+i91Cc7MuDVg1_aTsPAGe79CyYzMsUboFVng~~">=0D=0A</body></html>
+--_----a0yiCv0H0CzwYErHlD4miA===_67/EB-22567-7C6A3C76--
+

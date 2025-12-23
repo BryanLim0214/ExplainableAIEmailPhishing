@@ -1,0 +1,1265 @@
+Delivered-To: thepixelkidgamer@gmail.com
+Received: by 2002:a05:6a10:e145:b0:5e1:1c23:8f90 with SMTP id b5csp1212412pxw;
+        Fri, 28 Feb 2025 12:58:23 -0800 (PST)
+X-Google-Smtp-Source: AGHT+IE3AgjVPiM/NTJcWV/srYm7fvPGiYEwJxjtWI7q9yO9zPwt2Owyz5HWxTJQC4KIm/1spJ73
+X-Received: by 2002:a17:907:868a:b0:ab6:fee1:60e0 with SMTP id a640c23a62f3a-abf25bf8afamr539920966b.0.1740776303381;
+        Fri, 28 Feb 2025 12:58:23 -0800 (PST)
+ARC-Seal: i=1; a=rsa-sha256; t=1740776303; cv=none;
+        d=google.com; s=arc-20240605;
+        b=ZZUF0ZxZurudQOATdFZrkDRfpuDsQkCnhS/GEdaMXKWdU5AHgDz/WdmcoCow7o/wZW
+         YVsg3Xn24GPELJDSURXuIgwcQ6GkR7Yk8XDk2miG+qkK7qIXJb4zXBkbfJm13/bIm6Fr
+         KeU3LXwRRA/tp2lWHwTW73WumBXB8idXKartBDqYTbdYfMj3bbMDvdjkkeBFKtJhK/eE
+         yHpvVbsGZtjTd6m/YMgsHs8dgypkrJ6XEwUpF1zRAd1LXSp08A/DNSZdTPTHuVRjI55M
+         bdF1hjq3bCxhFBSQDEggOFitQvK/o843hEVKiF/wz5W1w8teqlbnNr5vRz0lxTXXQj6D
+         x/wg==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20240605;
+        h=mime-version:reply-to:precedence:list-unsubscribe
+         :list-unsubscribe-post:feedback-id:message-id:date:to:from:subject
+         :dkim-signature:dkim-signature;
+        bh=50pUVixqslV3n+IuzzhJ6swyYlaWmHWPrrta+Tx10gc=;
+        fh=9qgI7MHy+7BMNW261IYROBwv8m4UVMSCu/fVBSsUFRE=;
+        b=ThfDLgVZaPFOd+oMPTTn1f4r7zioz2CgYqmUIhh4y04fXa9WLBJbkrlYXbS/B9YS8u
+         RGReAu0VvdpZYOR1dC572cmyXMjV45DlAQv2bPrgij4xCqMGadeF51lsWlO4/J2qR0fN
+         a2FlthVVrFzI3CXLRRSqoLetkkPYuij2BkqJPxKzW5nGZPcA8Z9m5BvIrEWvbn+MbilU
+         Nn2ZiiSyLMufY9hEAXdBnYA9yHuV+t2FH1tuVaBCYa3x+1UhseyLDL4Q52dtidqxNiDO
+         ICFmX6ZqHEdj/qqcBjMpjh1Plq1v3cxfFbdRb4RrMNoQKh5z178PfCeiJbcMwFyA3J01
+         7bbw==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@rosebudai.com header.s=litesrv header.b=leuTOfoM;
+       dkim=pass header.i=@mlsend2.com header.s=litesrv header.b=QWIGLo1p;
+       spf=pass (google.com: domain of bounce-147614539967366915a643324@mlsend2.com designates 185.225.161.227 as permitted sender) smtp.mailfrom=bounce-147614539967366915a643324@mlsend2.com
+Return-Path: <bounce-147614539967366915a643324@mlsend2.com>
+Received: from mail227.mlsend2.com (mail227.mlsend2.com. [185.225.161.227])
+        by mx.google.com with ESMTPS id a640c23a62f3a-abf0c7e9fcfsi400625366b.667.2025.02.28.12.58.23
+        for <thepixelkidgamer@gmail.com>
+        (version=TLS1_3 cipher=TLS_AES_128_GCM_SHA256 bits=128/128);
+        Fri, 28 Feb 2025 12:58:23 -0800 (PST)
+Received-SPF: pass (google.com: domain of bounce-147614539967366915a643324@mlsend2.com designates 185.225.161.227 as permitted sender) client-ip=185.225.161.227;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@rosebudai.com header.s=litesrv header.b=leuTOfoM;
+       dkim=pass header.i=@mlsend2.com header.s=litesrv header.b=QWIGLo1p;
+       spf=pass (google.com: domain of bounce-147614539967366915a643324@mlsend2.com designates 185.225.161.227 as permitted sender) smtp.mailfrom=bounce-147614539967366915a643324@mlsend2.com
+DKIM-Signature: a=rsa-sha256; bh=50pUVixqslV3n+IuzzhJ6swyYlaWmHWPrrta+Tx10gc=;
+ c=relaxed/relaxed; d=rosebudai.com;
+ h=DKIM-Signature:X-Mailer-Info:Subject:From:To:Date:Message-ID:x-mailer-recipientid:Feedback-ID:List-Unsubscribe-Post:List-Unsubscribe:Precedence:X-Mailru-Msgtype:X-CampaignID:reply-to:MIME-Version:Content-Type;
+ s=litesrv; t=1740776299; v=1;
+ b=leuTOfoMZtYkZ3ow3ZcSWkP8yrGj9d+vPx+3rvuIWC6IVApzmqc1mhNIDAKnf4QVypo5DWnq
+ EIQJIBuUblUh8dsrwDwG852PzsiZrnAPgF5H24ZkJN7IWANvNDuYnBS5wXfK873Qivs/KTOwuxx
+ TOLDjfTexuovP51++BQpyCqU=
+DKIM-Signature: a=rsa-sha256; bh=50pUVixqslV3n+IuzzhJ6swyYlaWmHWPrrta+Tx10gc=;
+ c=relaxed/relaxed; d=mlsend2.com;
+ h=X-Mailer-Info:Subject:From:To:Date:Message-ID:x-mailer-recipientid:Feedback-ID:List-Unsubscribe-Post:List-Unsubscribe:Precedence:X-Mailru-Msgtype:X-CampaignID:reply-to:MIME-Version:Content-Type;
+ s=litesrv; t=1740776299; v=1;
+ b=QWIGLo1p8JCZV8Yf9Htf4EOQKQ73pvpax8+/KUOUGU3IxMcuXjQ8pK7ET14O/BdjWSJYBtH4
+ bh2V8NXyQHlnlayFmY81IdNwVOyXehXSHyeAR4RaKMjOz4RYX6Vd365gjlMPtBvRyOLGHv75JSl
+ PsS4cxDUZKN8o+IXzUXhpdIU=
+X-Mailer-Info: 10.MWYtBXYpdmb.MWYtBXYpdmbxQzN2ETMwUjNxkzNzMDO5UTN.QHalBXa4VGb
+ rlGZnFWblJHQn1WYpxmLj9Wb.QM0cjNxQTNzkTO2czM2YTOxUTY2QzMzIDN....
+Subject: =?UTF-8?Q?A_Quick_Follow-Up_on_Monetization_&_Distribution_=F0=9F=9A=A6?=
+From: Rob from Rosebud AI <roberto@rosebudai.com>
+To: "thepixelkidgamer@gmail.com" <thepixelkidgamer@gmail.com>
+Date: 28 Feb 2025 20:58:19 -0000
+Message-ID: <147614539967366915a643324@mlsend2.com>
+x-mailer-recipientid: 147614539967366915a643324
+Feedback-ID: campaign147611056176367419:643324:campaign:MailerLite
+List-Unsubscribe-Post: List-Unsubscribe=One-Click
+List-Unsubscribe: <https://jqbegx.clicks.mlsend2.com/tf/c/eyJ2Ijoie1wiYVwiOjY0MzMyNCxcImxcIjoxNDc2MTQ1MDgyMjgwMTk0MjAsXCJyXCI6MTQ3NjE0NTM5OTY3MzY2OTE1fSIsInMiOiIzNjc4ZmM2NDU2OGUzZjg1In0>
+Precedence: bulk
+X-Mailru-Msgtype: 147614539967366915
+X-CampaignID: 147611056197338955
+reply-to: Rob from Rosebud AI <support@rosebudai.com>
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="==8d95d41f95f32e843c2e1c3b54962c7f"
+
+This is a multi-part message in MIME format.
+
+--==8d95d41f95f32e843c2e1c3b54962c7f
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: quoted-printable
+
+Hello,
+
+You have received a newsletter from Rosebud AI.
+
+However, your email software can't display HTML emails. You can view the=
+ newsletter by clicking here:
+
+https://jqbegx.clicks.mlsend2.com/tf/c/eyJ2Ijoie1wiYVwiOjY0MzMyNCxcImxcI=
+joxNDc2MTQ1MDgyNDE2NTA5MTEsXCJyXCI6MTQ3NjE0NTM5OTY3MzY2OTE1fSIsInMiOiI2O=
+TI3YmI2YzA5MmU0MDdlIn0
+
+
+
+You're receiving this newsletter because you have shown interest in Rose=
+bud AI.
+Not interested anymore? Click here to unsubscribe:
+https://jqbegx.clicks.mlsend2.com/tf/c/eyJ2Ijoie1wiYVwiOjY0MzMyNCxcImxcI=
+joxNDc2MTQ1MDgyMzg1MDUxODIsXCJyXCI6MTQ3NjE0NTM5OTY3MzY2OTE1fSIsInMiOiJjM=
+TUzNzlkZDllM2RhMzNhIn0
+
+--==8d95d41f95f32e843c2e1c3b54962c7f
+Content-Type: text/html; charset=UTF-8
+Content-Transfer-Encoding: quoted-printable
+
+<!doctype html>
+<html lang dir=3D"ltr" xmlns:o=3D"urn:schemas-microsoft-com:office:offic=
+e" xmlns:v=3D"urn:schemas-microsoft-com:vml"><head>
+    <meta charset=3D"utf-8">
+   =20
+    <meta http-equiv=3D"X-UA-Compatible" content=3D"IE=3Dedge">
+    <meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-sca=
+le=3D1, user-scalable=3Dyes">
+    <meta name=3D"format-detection" content=3D"telephone=3Dno, date=3Dno=
+, address=3Dno, email=3Dno, url=3Dno">
+    <meta name=3D"x-apple-disable-message-reformatting">
+    <!--[if !mso]>
+    <meta http-equiv=3D"X-UA-Compatible" content=3D"IE=3Dedge">
+    <![endif]-->
+    <!--[if mso]>
+    <style>
+        * { font-family: sans-serif !important; }
+    </style>
+    <noscript>
+        <xml>
+            <o:OfficeDocumentSettings>
+                <o:PixelsPerInch>96</o:PixelsPerInch>
+            </o:OfficeDocumentSettings>
+        </xml>
+    </noscript>
+    <![endif]-->
+    <style type=3D"text/css">
+        /* Outlines the grids, remove when sending */
+        /*table td { border: 1px solid cyan; }*/
+        /* RESET STYLES */
+        html, body { margin: 0 !important; padding: 0 !important; width:=
+ 100% !important; height: 100% !important; }
+        body { -webkit-font-smoothing: antialiased; -moz-osx-font-smooth=
+ing: grayscale; text-rendering: optimizeLegibility;}
+        .document { margin: 0 !important; padding: 0 !important; width: =
+100% !important; }
+        img { border: 0; outline: none; text-decoration: none;  -ms-inte=
+rpolation-mode: bicubic; }
+        table { border-collapse: collapse; }
+        table, td { mso-table-lspace: 0pt; mso-table-rspace: 0pt; }
+        body, table, td, a { -webkit-text-size-adjust: 100%; -ms-text-si=
+ze-adjust: 100%; }
+        h1, h2, h3, h4, h5, p { margin:0; word-break: break-word;}
+        /* iOS BLUE LINKS */
+        a[x-apple-data-detectors] {
+            color: inherit !important;
+            text-decoration: none !important;
+            font-size: inherit !important;
+            font-family: inherit !important;
+            font-weight: inherit !important;
+            line-height: inherit !important;
+        }
+        /* ANDROID CENTER FIX */
+        div[style*=3D"margin: 16px 0;"] { margin: 0 !important; }
+        /* MEDIA QUERIES */
+        @media all and (max-width:639px){
+            .wrapper{ width:100%!important; }
+            .container{ width:100%!important; min-width:100%!important; =
+padding: 0 !important; }
+            .row{padding-left: 20px!important; padding-right: 20px!impor=
+tant;}
+            .col-mobile {width: 20px!important;}
+            .col{display: block!important; width: 100%!important;}
+            .mobile-center{text-align: center!important; float: none!imp=
+ortant;}
+            .mobile-mx-auto {margin: 0 auto!important; float: none!impor=
+tant;}
+            .mobile-left{text-align: center!important; float: left!impor=
+tant;}
+            .mobile-hide{display: none!important;}
+            .img{ width:100% !important; height:auto !important; }
+            .ml-btn { width: 100% !important; max-width: 100%!important;=
+}
+            .ml-btn-container { width: 100% !important; max-width: 100%!=
+important;}
+            *[class=3D"mobileOff"] { width: 0px !important; display: non=
+e !important; }
+            *[class*=3D"mobileOn"] { display: block !important; max-heig=
+ht:none !important; }
+            .mlContentTable{ width: 100%!important; min-width: 10%!impor=
+tant; margin: 0!important; float: none!important; }
+            .mlContentButton a { display: block!important; width: auto!i=
+mportant; }
+            .mlContentOuter { padding-bottom: 0px!important; padding-lef=
+t: 15px!important; padding-right: 15px!important; padding-top: 0px!impor=
+tant; }
+            .mlContentSurvey { float: none!important; margin-bottom: 10p=
+x!important; width:100%!important; }
+            .multiple-choice-item-table { width: 100% !important; min-wi=
+dth: 10% !important; float: none !important; }
+            .ml-default, .ml-card, .ml-fullwidth { width: 100%; min-widt=
+h: 100%; }
+        }
+
+        /* Carousel style */
+        @media screen and (-webkit-min-device-pixel-ratio: 0) {
+            .webkit {
+                display: block !important;
+            }
+        }  @media screen and (-webkit-min-device-pixel-ratio: 0) {
+            .non-webkit {
+                display: none !important;
+            }
+        }  @media screen and (-webkit-min-device-pixel-ratio: 0) {
+            /* TARGET OUTLOOK.COM */
+            [class=3D"x_non-webkit"] {
+                display: block !important;
+            }
+        }  @media screen and (-webkit-min-device-pixel-ratio: 0) {
+            [class=3D"x_webkit"] {
+                display: none !important;
+            }
+        }
+    </style>
+   =20
+    <style type=3D"text/css">@import url("https://assets.mlcdn.com/fonts=
+-v2.css?version=3D1740044");</style>
+<style type=3D"text/css">
+            @media screen {
+                body {
+                    font-family: 'Inter', sans-serif;
+                }
+            }
+        </style><meta name=3D"robots" content=3D"noindex, nofollow">
+<title>A Quick Follow-Up on Monetization &amp; Distribution =F0=9F=9A=A6=
+</title>
+</head>
+<body style=3D"margin: 0 !important; padding: 0 !important; background-c=
+olor:#ffffff;">
+
+   =20
+       =20
+       =20
+   =20
+
+   =20
+
+       =20
+           =20
+
+           =20
+           =20
+           =20
+           =20
+           =20
+           =20
+       =20
+
+       =20
+           =20
+
+           =20
+       =20
+
+       =20
+           =20
+
+           =20
+       =20
+
+   =20
+
+   =20
+
+       =20
+
+       =20
+
+       =20
+           =20
+           =20
+           =20
+           =20
+           =20
+       =20
+
+       =20
+           =20
+           =20
+           =20
+           =20
+           =20
+       =20
+
+       =20
+           =20
+           =20
+           =20
+           =20
+           =20
+       =20
+
+       =20
+           =20
+           =20
+           =20
+           =20
+           =20
+       =20
+
+       =20
+           =20
+           =20
+           =20
+           =20
+           =20
+       =20
+
+       =20
+           =20
+           =20
+           =20
+           =20
+           =20
+       =20
+
+       =20
+           =20
+           =20
+           =20
+           =20
+       =20
+
+       =20
+           =20
+           =20
+       =20
+
+       =20
+           =20
+           =20
+           =20
+       =20
+
+       =20
+           =20
+           =20
+           =20
+           =20
+           =20
+           =20
+           =20
+           =20
+           =20
+           =20
+       =20
+
+       =20
+           =20
+           =20
+           =20
+           =20
+           =20
+           =20
+           =20
+           =20
+           =20
+           =20
+       =20
+
+       =20
+
+           =20
+               =20
+               =20
+               =20
+               =20
+               =20
+           =20
+
+           =20
+               =20
+               =20
+               =20
+           =20
+
+           =20
+               =20
+               =20
+               =20
+               =20
+               =20
+           =20
+
+           =20
+               =20
+               =20
+               =20
+               =20
+               =20
+           =20
+
+           =20
+               =20
+               =20
+               =20
+               =20
+               =20
+           =20
+
+           =20
+               =20
+               =20
+               =20
+               =20
+           =20
+
+           =20
+               =20
+               =20
+           =20
+
+           =20
+               =20
+               =20
+           =20
+
+       =20
+   =20
+
+    <div class=3D"document" role=3D"article" aria-roledescription=3D"ema=
+il" aria-label lang dir=3D"ltr" style=3D"background-color:#ffffff; line-=
+height: 100%; font-size:medium; font-size:max(16px, 1rem);">
+
+        <!--[if gte mso 9]>
+        <v:background xmlns:v=3D"urn:schemas-microsoft-com:vml" fill=3D"=
+t" if=3D"variable.bodyBackgroundImage.value">
+            <v:fill type=3D"tile" src=3D"" color=3D"#ffffff"/>
+        </v:background>
+        <![endif]-->
+
+       =20
+
+        <table width=3D"100%" align=3D"center" cellspacing=3D"0" cellpad=
+ding=3D"0" border=3D"0">
+            <tr>
+                <td class background bgcolor=3D"#ffffff" align=3D"center=
+" valign=3D"top" style=3D"padding: 0 8px;">
+
+                    <table class=3D"container" align=3D"center" width=3D=
+"640" cellpadding=3D"0" cellspacing=3D"0" border=3D"0" style=3D"max-widt=
+h: 640px;">
+    <tr>
+        <td align=3D"center">
+           =20
+        </td>
+    </tr>
+</table>
+
+
+                    <table width=3D"640" class=3D"wrapper" align=3D"cent=
+er" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" style=3D"
+                        max-width: 640px;
+                        border:1px solid #EAECED;
+                       =20
+                        ">
+                        <tr>
+                            <td align=3D"center">
+
+                               =20
+    <!--  -->
+<table class=3D"ml-default" width=3D"100%" bgcolor border=3D"0" cellspac=
+ing=3D"0" cellpadding=3D"0">
+    <tr>
+        <td style>
+           =20
+               =20
+               =20
+
+               =20
+               =20
+
+                <table class=3D"container ml-4 ml-default-border" width=3D=
+"640" bgcolor=3D"#ffffff" align=3D"center" border=3D"0" cellspacing=3D"0=
+" cellpadding=3D"0" style=3D"
+                width: 640px; min-width: 640px;
+                ;
+               =20
+                ">
+                    <tr>
+                        <td class=3D"ml-default-border container" height=
+=3D"40" style=3D"line-height: 40px; min-width: 640px;"></td>
+                    </tr>
+                    <tr>
+                        <td>
+
+   =20
+   =20
+   =20
+   =20
+
+
+<table align=3D"center" width=3D"100%" border=3D"0" cellspacing=3D"0" ce=
+llpadding=3D"0">
+    <tr>
+        <td class=3D"row mobile-center" align=3D"left" style=3D"padding:=
+ 0 50px;">
+           =20
+
+   =20
+
+
+
+
+
+
+<a href=3D"https://jqbegx.clicks.mlsend2.com/tf/c/eyJ2Ijoie1wiYVwiOjY0Mz=
+MyNCxcImxcIjoxNDc2MTQ1MDgxOTAyNzA2NzQsXCJyXCI6MTQ3NjE0NTM5OTY3MzY2OTE1fS=
+IsInMiOiI2Y2Y4Y2RhODM1YTAyYjFhIn0" target=3D"_blank" style=3D"text-decor=
+ation: none;" data-link-id=3D"147614508190270674">
+        <img src=3D"https://storage.mlcdn.com/account_image/643324/27SQ9=
+nkSu2KwtvJ6TvnSEiwloTopUbo8wzWK3GVM.png" border=3D"0" alt width=3D"140" =
+class=3D"logo" style=3D"max-width: 140px; display: inline-block;">
+    </a>
+
+
+
+
+
+
+
+
+        </td>
+    </tr>
+    <tr>
+        <td height=3D"25" style=3D"line-height: 25px;"></td>
+    </tr>
+   =20
+    <tr>
+        <td class=3D"row mobile-center" style=3D"padding: 0 50px;" align=
+=3D"center">
+           =20
+
+   =20
+
+
+<table class=3D"menu mobile-mx-auto" width cellpadding=3D"0" cellspacing=
+=3D"0" border=3D"0">
+    <tr>
+       =20
+    </tr>
+</table>
+
+
+
+
+        </td>
+    </tr>
+   =20
+</table>
+
+
+   =20
+   =20
+   =20
+   =20
+   =20
+
+
+
+   =20
+   =20
+
+
+
+
+                            </td>
+                    </tr>
+                   =20
+                </table>
+               =20
+                   =20
+                   =20
+               =20
+           =20
+        </td>
+    </tr>
+</table>
+<!--  -->
+
+
+   =20
+   =20
+    <!--  -->
+<table class=3D"ml-default" width=3D"100%" bgcolor border=3D"0" cellspac=
+ing=3D"0" cellpadding=3D"0">
+    <tr>
+        <td style>
+           =20
+               =20
+               =20
+
+               =20
+               =20
+
+                <table class=3D"container ml-6 ml-default-border" width=3D=
+"640" bgcolor=3D"#ffffff" align=3D"center" border=3D"0" cellspacing=3D"0=
+" cellpadding=3D"0" style=3D"
+                width: 640px; min-width: 640px;
+                ;
+               =20
+                ">
+                   =20
+                    <tr>
+                        <td>
+
+   =20
+    <table width=3D"100%" border=3D"0" cellspacing=3D"0" cellpadding=3D"=
+0">
+    <tr>
+        <td class style=3D"padding: 0 0px;" align=3D"center">
+            <table role=3D"presentation" cellpadding=3D"0" cellspacing=3D=
+"0" border=3D"0" align=3D"center" width=3D"100%">
+                <tr>
+                    <td height=3D"1" style=3D"border-top: 1px solid #303=
+030; line-height: 1px;"></td>
+                </tr>
+            </table>
+        </td>
+    </tr>
+</table>
+
+   =20
+
+
+
+
+                            </td>
+                    </tr>
+                    <tr>
+                        <td height=3D"10" style=3D"line-height: 10px;"><=
+/td>
+                    </tr>
+                </table>
+               =20
+                   =20
+                   =20
+               =20
+           =20
+        </td>
+    </tr>
+</table>
+<!--  -->
+
+
+    <!--  -->
+<table class=3D"ml-default" width=3D"100%" bgcolor border=3D"0" cellspac=
+ing=3D"0" cellpadding=3D"0">
+    <tr>
+        <td style>
+           =20
+               =20
+               =20
+               =20
+               =20
+               =20
+               =20
+               =20
+               =20
+
+                <table class=3D"ml-default-border" width=3D"100%" align=3D=
+"center" bgcolor=3D"#ffffff" border=3D"0" cellspacing=3D"0" cellpadding=3D=
+"0" style=3D"
+                ;
+               =20
+                ">
+                    <tr>
+                        <td class=3D"ml-default-border" background style=
+=3D"background-size: cover; background-position: center center;" valign=3D=
+"top" align=3D"center">
+
+                           =20
+                            <table class=3D"container ml-8" width=3D"640=
+" align=3D"center" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" styl=
+e=3D"color: #000000; width: 640px; min-width: 640px;">
+                               =20
+                                <tr>
+                                    <td>
+
+   =20
+   =20
+
+
+
+
+
+
+    <table class=3D"container" width=3D"640" border=3D"0" cellspacing=3D=
+"0" cellpadding=3D"0">
+        <tr>
+            <td class align=3D"center" style=3D"padding: 0 0" colspan=3D=
+"3">
+               =20
+
+   =20
+    <a href=3D"https://jqbegx.clicks.mlsend2.com/tf/c/eyJ2Ijoie1wiYVwiOj=
+Y0MzMyNCxcImxcIjoxNDc2MTQ1MDgxOTY1NjIxMzEsXCJyXCI6MTQ3NjE0NTM5OTY3MzY2OT=
+E1fSIsInMiOiJhODVlYWFlMjJhM2JhMjJjIn0" target=3D"_blank" style=3D"text-d=
+ecoration: none;" data-link-id=3D"147614508196562131">
+            <img src=3D"https://storage.mlcdn.com/account_image/643324/X=
+PBAgOKtebs4qGgPXIzi42ZWVk1GEBCHIZy6Hffv.jpg" border=3D"0" alt class=3D"i=
+mg" width=3D"640" style=3D"display: block;">
+        </a>
+
+
+
+            </td>
+        </tr>
+        <tr>
+            <td class=3D"col-mobile" width=3D"50" height=3D"0" style=3D"=
+line-height: 0;"></td>
+            <td>
+                <table width=3D"100%" border=3D"0" cellspacing=3D"0" cel=
+lpadding=3D"0">
+                    <tr>
+                        <td height=3D"30" style=3D"line-height:30px;"></=
+td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <h1 style=3D"font-family: 'Epilogue', sans-s=
+erif; color: #000000; font-size: 27px; line-height: 125%; font-weight: b=
+old; font-style: normal; text-decoration: none; ;margin-bottom: 10px; te=
+xt-align: center;">Can You Tell Us Why? =F0=9F=91=80</h1>
+<p style=3D"font-family: 'Epilogue', sans-serif; color: #000000; font-si=
+ze: 18px; line-height: 165%; margin-top: 0; margin-bottom: 10px;"><stron=
+g>For those who answered our monetization &amp; distribution poll =E2=80=
+=94 we have a quick follow-up!</strong></p>
+<p style=3D"font-family: 'Epilogue', sans-serif; color: #000000; font-si=
+ze: 18px; line-height: 165%; margin-top: 0; margin-bottom: 10px;">The to=
+p choices so far are <strong>Downloadable Desktop Executables</strong> a=
+nd <strong>Publishing to App Stores</strong>, and we=E2=80=99d love to k=
+now why.</p>
+<p style=3D"font-family: 'Epilogue', sans-serif; color: #000000; font-si=
+ze: 18px; line-height: 165%; margin-top: 0; margin-bottom: 0;">Help us u=
+nderstand your reasoning by <strong>taking this short poll:</strong></p>=
+
+                        </td>
+                    </tr>
+                    <tr>
+                        <td height=3D"30" style=3D"line-height:30px;"></=
+td>
+                    </tr>
+                    <tr>
+                        <td align=3D"center">
+                           =20
+
+   =20
+   =20
+   =20
+   =20
+
+    <table class=3D"ml-btn-container" cellpadding=3D"0" cellspacing=3D"0=
+" border=3D"0" align=3D"center" width=3D"auto">
+    <tr>
+        <td align=3D"center" valign=3D"middle">
+           =20
+           =20
+           =20
+           =20
+           =20
+           =20
+           =20
+            <!-- Primary button starting -->
+            <div>
+                <!--[if mso]>
+                <v:roundrect xmlns:v=3D"urn:schemas-microsoft-com:vml" x=
+mlns:w=3D"urn:schemas-microsoft-com:office:word" href=3D"https://form.ty=
+peform.com/to/a9C0QHPW" target=3D"_blank"
+                         style=3D"width: 187px;
+                         v-text-anchor:middle;" arcsize=3D"12%" stroke=3D=
+"t" strokecolor=3D"#000000" strokeweight=3D"2px">
+                    <v:fill color=3D"#8e44ad" opacity=3D"65%"/>
+                    <w:anchorlock/>
+                    <v:shadow on=3D"f" color=3D"#000000" offset=3D"0px 2=
+px 0px 0px"></v:shadow>
+                    <v:textbox inset=3D"23px,12px,23px,12px" style=3D"ms=
+o-fit-shape-to-text:true;">
+                        <center>
+                            <span style=3D"font-family:sans-serif;color:=
+#ffffff;font-size:25px;line-height:25px;mso-line-height-rule:exactly;fon=
+t-weight: bold; font-style: normal; text-decoration: none;">
+                                <div><strong>Go to Poll</strong></div>
+                            </span>
+                        </center>
+                    </v:textbox>
+                </v:roundrect>
+                <![endif]-->
+            </div>
+            <!-- Primary button ending -->
+           =20
+           =20
+           =20
+           =20
+           =20
+            <!-- Secondary button start -->
+           =20
+            <!-- Secondary button end -->
+
+            <!-- Desktop button start -->
+           =20
+                        <!--[if !mso]>-->
+                            <table class=3D"ml-btn ml-btn-primary ml-btn=
+-bordered" border=3D"0" cellpadding=3D"0" cellspacing=3D"0" role=3D"pres=
+entation" style=3D"border-collapse: separate; width: auto;">
+                    <tr>
+                        <th align=3D"center" valign=3D"middle" style=3D"=
+background-color: #8e44ad; border-radius: 6px; -webkit-font-smoothing: a=
+uto; word-break: break-all; mso-padding-top-alt: 12px; mso-padding-botto=
+m-alt: 12px; mso-padding-left-alt: 23px; mso-padding-right-alt: 23px; bo=
+rder: 2px solid  #000000;">
+                            <!-- Firefox fix -->
+                           =20
+                            <!-- /Firefox fix -->
+
+                            <a href=3D"https://jqbegx.clicks.mlsend2.com=
+/tf/c/eyJ2Ijoie1wiYVwiOjY0MzMyNCxcImxcIjoxNDc2MTQ1MDgyMDE4MDUwMTIsXCJyXC=
+I6MTQ3NjE0NTM5OTY3MzY2OTE1fSIsInMiOiIxZTUyNDY1YjZjYzVmNjlmIn0" target=3D=
+"_blank" style=3D"display: block; font-family: 'Epilogue', sans-serif; c=
+olor: #ffffff; font-size: 25px; letter-spacing: 0.025em; text-decoration=
+: none; border-radius: 6px; line-height: 27px; mso-line-height-rule: at-=
+least; word-wrap: break-word; word-break: break-word; overflow-wrap: bre=
+ak-word; min-width: 70px; font-weight: bold; font-style: normal; padding=
+: 12px 23px;" data-link-id=3D"147614508201805012">
+                                <div><strong>Go to Poll</strong></div>
+                            </a>
+                        </th>
+                    </tr>
+                </table>
+                        <!--<![endif]-->
+                        <!-- Desktop button end -->
+        </td>
+    </tr>
+</table>
+
+
+
+
+
+
+                        </td>
+                    </tr>
+                   =20
+                   =20
+                </table>
+            </td>
+            <td class=3D"col-mobile" width=3D"50" height=3D"0" style=3D"=
+line-height: 0;"></td>
+        </tr>
+    </table>
+
+
+
+
+   =20
+   =20
+   =20
+   =20
+   =20
+
+
+
+   =20
+   =20
+   =20
+   =20
+   =20
+
+
+
+   =20
+   =20
+   =20
+   =20
+   =20
+
+
+
+   =20
+   =20
+   =20
+   =20
+   =20
+
+
+
+   =20
+   =20
+   =20
+   =20
+
+
+
+   =20
+   =20
+
+
+
+
+
+
+   =20
+   =20
+   =20
+   =20
+   =20
+   =20
+   =20
+   =20
+   =20
+   =20
+   =20
+
+
+
+
+
+
+
+
+   =20
+   =20
+   =20
+   =20
+   =20
+   =20
+   =20
+   =20
+   =20
+   =20
+
+
+
+
+
+
+
+                                        </td>
+                                </tr>
+                                <tr>
+                                    <td height=3D"40" style=3D"line-heig=
+ht: 40px;"></td>
+                                </tr>
+                            </table>
+
+                           =20
+                           =20
+                               =20
+                           =20
+
+                        </td>
+                    </tr>
+                </table>
+
+           =20
+        </td>
+    </tr>
+</table>
+<!--  -->
+
+
+   =20
+   =20
+    <!--  -->
+<table class=3D"ml-default" width=3D"100%" bgcolor border=3D"0" cellspac=
+ing=3D"0" cellpadding=3D"0">
+    <tr>
+        <td style>
+           =20
+               =20
+               =20
+
+               =20
+               =20
+
+                <table class=3D"container ml-10 ml-default-border" width=
+=3D"640" bgcolor=3D"#ffffff" align=3D"center" border=3D"0" cellspacing=3D=
+"0" cellpadding=3D"0" style=3D"
+                width: 640px; min-width: 640px;
+                ;
+               =20
+                ">
+                   =20
+                    <tr>
+                        <td>
+
+   =20
+    <table width=3D"100%" border=3D"0" cellspacing=3D"0" cellpadding=3D"=
+0">
+    <tr>
+        <td class style=3D"padding: 0 0px;" align=3D"center">
+            <table role=3D"presentation" cellpadding=3D"0" cellspacing=3D=
+"0" border=3D"0" align=3D"center" width=3D"100%">
+                <tr>
+                    <td height=3D"1" style=3D"border-top: 1px solid #303=
+030; line-height: 1px;"></td>
+                </tr>
+            </table>
+        </td>
+    </tr>
+</table>
+
+   =20
+
+
+
+
+                            </td>
+                    </tr>
+                    <tr>
+                        <td height=3D"20" style=3D"line-height: 20px;"><=
+/td>
+                    </tr>
+                </table>
+               =20
+                   =20
+                   =20
+               =20
+           =20
+        </td>
+    </tr>
+</table>
+<!--  -->
+
+
+    <!--  -->
+<table class=3D"ml-default" width=3D"100%" bgcolor border=3D"0" cellspac=
+ing=3D"0" cellpadding=3D"0">
+    <tr>
+        <td style>
+           =20
+
+               =20
+               =20
+
+               =20
+               =20
+
+                <table class=3D"container ml-12 ml-default-border" width=
+=3D"640" bgcolor=3D"#303030" align=3D"center" border=3D"0" cellspacing=3D=
+"0" cellpadding=3D"0" style=3D"
+                width: 640px; min-width: 640px;
+                ;
+               =20
+                ">
+                    <tr>
+                        <td class=3D"ml-default-border container" height=
+=3D"40" style=3D"line-height: 40px; min-width: 640px;"></td>
+                    </tr>
+                    <tr>
+                        <td class=3D"row" style=3D"padding: 0 50px;">
+
+
+   =20
+   =20
+
+<table align=3D"center" width=3D"100%" cellpadding=3D"0" cellspacing=3D"=
+0" border=3D"0">
+    <tr>
+        <td class=3D"col" align=3D"left" width=3D"250" valign=3D"top" st=
+yle=3D"text-align: left!important;">
+            <h5 style=3D"font-family: Helvetica, sans-serif; color: #f6f=
+6f6; font-size: 15px; line-height: 125%; font-weight: bold; font-style: =
+normal; text-decoration: none; margin-bottom: 6px;"><span class=3D"ml-rt=
+e-link-wrapper"><a href=3D"https://jqbegx.clicks.mlsend2.com/tf/c/eyJ2Ij=
+oie1wiYVwiOjY0MzMyNCxcImxcIjoxNDc2MTQ1MDgyMDU5OTkzMTgsXCJyXCI6MTQ3NjE0NT=
+M5OTY3MzY2OTE1fSIsInMiOiJkNTZmNDkxN2M4OGJlMmNiIn0" target=3D"_blank" dra=
+ggable=3D"false" style=3D"color: #f6f6f6; font-weight: normal; font-styl=
+e: normal; text-decoration: underline;" data-link-id=3D"1476145082059993=
+18"><strong>Rosebud AI</strong></a></span></h5>
+            <p style=3D"font-family: Helvetica, sans-serif; color: #f6f6=
+f6; font-size: 14px; line-height: 150%; margin-bottom: 6px; display: inl=
+ine-block;"></p>
+
+            <table width=3D"100%" cellpadding=3D"0" cellspacing=3D"0" bo=
+rder=3D"0">
+                <tr>
+                    <td height=3D"16" style=3D"line-height: 16px;"></td>=
+
+                </tr>
+                <tr>
+                    <td>
+                       =20
+
+
+
+
+<table class=3D"**$class**" role=3D"presentation" cellpadding=3D"0" cell=
+spacing=3D"0" border=3D"0">
+    <tr>
+        <td align=3D"center" valign=3D"middle" width=3D"18" ng-show=3D"s=
+link.link !=3D ''" style=3D"padding: 0 5px 0 0;">
+            <a href=3D"https://jqbegx.clicks.mlsend2.com/tf/c/eyJ2Ijoie1=
+wiYVwiOjY0MzMyNCxcImxcIjoxNDc2MTQ1MDgyMTAxOTM2MjMsXCJyXCI6MTQ3NjE0NTM5OT=
+Y3MzY2OTE1fSIsInMiOiI5ZDQ2MTJiNzEzMTQzYzkwIn0" target=3D"blank" style=3D=
+"text-decoration: none;" data-link-id=3D"147614508210193623">
+                <img src=3D"https://assets.mlcdn.com/ml/images/icons/def=
+ault/rounded_corners/white/discord.png" width=3D"18" alt=3D"discord">
+            </a>
+        </td><td align=3D"center" valign=3D"middle" width=3D"18" ng-show=
+=3D"slink.link !=3D ''" style=3D"padding: 0 5px;">
+            <a href=3D"https://jqbegx.clicks.mlsend2.com/tf/c/eyJ2Ijoie1=
+wiYVwiOjY0MzMyNCxcImxcIjoxNDc2MTQ1MDgyMTQzODc5MjksXCJyXCI6MTQ3NjE0NTM5OT=
+Y3MzY2OTE1fSIsInMiOiJlMGZjYjE3NjhiMGZjYzNiIn0" target=3D"blank" style=3D=
+"text-decoration: none;" data-link-id=3D"147614508214387929">
+                <img src=3D"https://assets.mlcdn.com/ml/images/icons/def=
+ault/rounded_corners/white/youtube.png" width=3D"18" alt=3D"youtube">
+            </a>
+        </td><td align=3D"center" valign=3D"middle" width=3D"18" ng-show=
+=3D"slink.link !=3D ''" style=3D"padding: 0 5px;">
+            <a href=3D"https://jqbegx.clicks.mlsend2.com/tf/c/eyJ2Ijoie1=
+wiYVwiOjY0MzMyNCxcImxcIjoxNDc2MTQ1MDgyMTg1ODIyMzQsXCJyXCI6MTQ3NjE0NTM5OT=
+Y3MzY2OTE1fSIsInMiOiJmNGM4MDNjMGI0YTgzYzJhIn0" target=3D"blank" style=3D=
+"text-decoration: none;" data-link-id=3D"147614508218582234">
+                <img src=3D"https://assets.mlcdn.com/ml/images/icons/def=
+ault/rounded_corners/white/tiktok.png" width=3D"18" alt=3D"tiktok">
+            </a>
+        </td><td align=3D"center" valign=3D"middle" width=3D"18" ng-show=
+=3D"slink.link !=3D ''" style=3D"padding: 0 0 0 5px;">
+            <a href=3D"https://jqbegx.clicks.mlsend2.com/tf/c/eyJ2Ijoie1=
+wiYVwiOjY0MzMyNCxcImxcIjoxNDc2MTQ1MDgyMjM4MjUxMTUsXCJyXCI6MTQ3NjE0NTM5OT=
+Y3MzY2OTE1fSIsInMiOiI5NGIyMDQzZTFlMWFlNGJhIn0" target=3D"blank" style=3D=
+"text-decoration: none;" data-link-id=3D"147614508223825115">
+                <img src=3D"https://assets.mlcdn.com/ml/images/icons/def=
+ault/rounded_corners/white/reddit.png" width=3D"18" alt=3D"reddit">
+            </a>
+        </td>
+    </tr>
+</table>
+
+                       =20
+                    </td>
+                </tr>
+            </table>
+        </td>
+        <td class=3D"col" width=3D"40" height=3D"30" style=3D"line-heigh=
+t: 30px;"></td>
+        <td class=3D"col" align=3D"left" width=3D"250" valign=3D"top" st=
+yle=3D"text-align: left!important;">
+            <p style=3D"font-family: Helvetica, sans-serif; color: #f6f6=
+f6; font-size: 14px; line-height: 150%; margin-bottom: 6px; display: inl=
+ine-block;">You received this email because you signed up on our website=
+.</p>
+
+            <table width=3D"100%" cellpadding=3D"0" cellspacing=3D"0" bo=
+rder=3D"0">
+                <tr>
+                    <td height=3D"8" style=3D"line-height: 8px;"></td>
+                </tr>
+                <tr>
+                    <td align=3D"left">
+                        <p style=3D"font-family: Helvetica, sans-serif; =
+color: #f6f6f6; font-size: 14px; line-height: 150%; display: inline-bloc=
+k; margin-bottom: 0;">
+                            <a href=3D"https://jqbegx.clicks.mlsend2.com=
+/tf/c/eyJ2Ijoie1wiYVwiOjY0MzMyNCxcImxcIjoxNDc2MTQ1MDgyMjgwMTk0MjAsXCJyXC=
+I6MTQ3NjE0NTM5OTY3MzY2OTE1fSIsInMiOiIzNjc4ZmM2NDU2OGUzZjg1In0" style=3D"=
+color: #f6f6f6; font-weight: normal; font-style: normal; text-decoration=
+: underline;" data-link-id=3D"147614508228019420" data-link-type=3D"unsu=
+bscribe">Unsubscribe</a>
+                           =20
+                           =20
+                           =20
+                        </p>
+                    </td>
+                </tr>
+            </table>
+        </td>
+    </tr>
+</table>
+
+
+
+
+
+
+
+
+   =20
+   =20
+   =20
+   =20
+   =20
+
+
+
+   =20
+   =20
+   =20
+   =20
+
+
+
+   =20
+   =20
+
+
+
+
+
+   =20
+   =20
+   =20
+
+
+
+                            </td>
+                    </tr>
+                    <tr>
+                        <td height=3D"40" style=3D"line-height: 40px;"><=
+/td>
+                    </tr>
+                </table>
+               =20
+                   =20
+                   =20
+               =20
+           =20
+        </td>
+    </tr>
+</table>
+<!--  -->
+
+
+
+                            </td>
+                        </tr>
+                    </table>
+
+                    <table cellpadding=3D"0" cellspacing=3D"0" border=3D=
+"0" align=3D"center" width=3D"640" style=3D"max-width: 640px; width: 100=
+%;">
+   =20
+   =20
+   =20
+</table>
+
+
+                </td>
+            </tr>
+        </table>
+
+    </div>
+
+   =20
+
+   =20
+
+<span style=3D"display:none"><img src=3D"https://jqbegx.clicks.mlsend2.c=
+om/tf/v/eyJpdiI6IlE1WlE4ZkhlYzFSNVk1UmJ0OWlONXc9PSIsInZhbHVlIjoiUDBWT2ZD=
+NXpCclA0TGRIdWRWT3JoR0I1c1V0MmJuZlA2ZzkyV3dKRldlcTFoVXczTExHNHM1T2tmRmdM=
+MVhQVDgrUUhRUlIxVWR2bXRnK1pqWDhPeHg0RXBOUnJtZnE3bDhLcXYxYUhWV2s9IiwibWFj=
+IjoiNWI3OTk0YmY4MjVjZTMzNzY5ZWRlNGUyZjlkODE1NWZjZGJjMjg3MmZiYzAzMjMwMjc0=
+MThiYzExZmYxOTcwOCIsInRhZyI6IiJ9?signature=3D76a25f365b48ab9b9996d5d3d31=
+87ced4e37b067d1b0d0551c22a2e0b44fe8bc" width=3D"1" height=3D"1" alt styl=
+e=3D"display:block;height:0px;width:0px;max-width:0px;max-height:0px;ove=
+rflow:hidden;" border=3D"0"></span></body>
+</html>
+
+--==8d95d41f95f32e843c2e1c3b54962c7f--

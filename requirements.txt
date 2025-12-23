@@ -1,0 +1,31 @@
+# Core ML and Data Science
+numpy>=2.0.0
+pandas>=2.0.0
+scikit-learn>=1.0.0
+scipy>=1.10.0
+
+# Explainable AI
+lime>=0.2.0
+shap>=0.40.0
+
+# Visualization
+matplotlib>=3.5.0
+seaborn>=0.12.0
+pillow>=10.0.0
+
+# Web Framework
+Flask>=3.0.0
+flask-cors>=4.0.0
+Werkzeug>=3.0.0
+
+# API Integration
+google-generativeai>=0.8.0
+requests>=2.30.0
+
+# NLP (optional, for enhanced features)
+# sentence-transformers>=2.0.0
+# transformers>=4.30.0
+
+# Utilities
+joblib>=1.3.0
+python-dateutil>=2.8.0

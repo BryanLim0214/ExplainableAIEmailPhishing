@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VeriPhish Test Page</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background: #1a1a1a;
+            color: #fff;
+        }
+        .test-section {
+            background: #2a2a2a;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 8px;
+            border: 1px solid #00ff88;
+        }
+        button {
+            background: #00ff88;
+            color: #000;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 4px;
+            cursor: pointer;
+            margin: 5px;
+        }
+        button:hover {
+            background: #00cc6a;
+        }
+        .result {
+            background: #333;
+            padding: 15px;
+            margin: 10px 0;
+            border-radius: 4px;
+            white-space: pre-wrap;
+        }
+        .error {
+            background: #4a1a1a;
+            border: 1px solid #ff4444;
+        }
+        .success {
+            background: #1a4a1a;
+            border: 1px solid #44ff44;
+        }
+    </style>
+</head>
+<body>
+    <h1>🔧 VeriPhish Debug Test Page</h1>
+    
+    <div class="test-section">
+        <h2>1. Server Connection Test</h2>
+        <button onclick="testConnection()">Test Server Connection</button>
+        <div id="connection-result" class="result"></div>
+    </div>
+    
+    <div class="test-section">
+        <h2>2. Health Check Test</h2>
+        <button onclick="testHealth()">Test Health Endpoint</button>
+        <div id="health-result" class="result"></div>
+    </div>
+    
+    <div class="test-section">
+        <h2>3. Analysis Test</h2>
+        <button onclick="testAnalysis()">Test Analysis with Sample Email</button>
+        <div id="analysis-result" class="result"></div>
+    </div>
+    
+    <div class="test-section">
+        <h2>4. Browser Console</h2>
+        <p>Open Developer Tools (F12) and check the Console tab for detailed logs.</p>
+    </div>
+
+    <script>
+        const API_BASE = 'http://localhost:5000/api';
+        
+        async function testConnection() {
+            const resultDiv = document.getElementById('connection-result');
+            resultDiv.textContent = 'Testing connection...';
+            resultDiv.className = 'result';
+            
+            try {
+                console.log('🔍 Testing basic connection...');
+                const response = await fetch(`${API_BASE}/health`);
+                console.log('Response status:', response.status);
+                console.log('Response ok:', response.ok);
+                
+                if (response.ok) {
+                    resultDiv.textContent = '✅ Connection successful!\nStatus: ' + response.status;
+                    resultDiv.className = 'result success';
+                } else {
+                    resultDiv.textContent = '❌ Connection failed!\nStatus: ' + response.status;
+                    resultDiv.className = 'result error';
+                }
+            } catch (error) {
+                console.error('Connection error:', error);
+                resultDiv.textContent = '❌ Connection error: ' + error.message;
+                resultDiv.className = 'result error';
+            }
+        }
+        
+        async function testHealth() {
+            const resultDiv = document.getElementById('health-result');
+            resultDiv.textContent = 'Testing health endpoint...';
+            resultDiv.className = 'result';
+            
+            try {
+                console.log('🏥 Testing health endpoint...');
+                const response = await fetch(`${API_BASE}/health`);
+                const health = await response.json();
+                console.log('Health data:', health);
+                
+                let result = '✅ Health check successful!\n\n';
+                result += `Status: ${health.status}\n`;
+                result += `ML Model Loaded: ${health.ml_model_loaded ? '✅' : '❌'}\n`;
+                result += `Gemini Available: ${health.gemini_available ? '✅' : '❌'}\n`;
+                result += `Has Explain Method: ${health.has_explain_method ? '✅' : '❌'}\n`;
+                result += `Timestamp: ${health.timestamp}`;
+                
+                resultDiv.textContent = result;
+                resultDiv.className = 'result success';
+            } catch (error) {
+                console.error('Health check error:', error);
+                resultDiv.textContent = '❌ Health check error: ' + error.message;
+                resultDiv.className = 'result error';
+            }
+        }
+        
+        async function testAnalysis() {
+            const resultDiv = document.getElementById('analysis-result');
+            resultDiv.textContent = 'Testing analysis...';
+            resultDiv.className = 'result';
+            
+            try {
+                console.log('📧 Testing analysis endpoint...');
+                const testEmail = "URGENT: Your account has been suspended! Click here to verify: https://fake-bank.com/verify";
+                
+                const response = await fetch(`${API_BASE}/analyze`, {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                    },
+                    body: JSON.stringify({ text: testEmail })
+                });
+                
+                console.log('Analysis response status:', response.status);
+                
+                if (!response.ok) {
+                    throw new Error(`HTTP ${response.status}: ${response.statusText}`);
+                }
+                
+                const result = await response.json();
+                console.log('Analysis result:', result);
+                
+                let resultText = '✅ Analysis successful!\n\n';
+                resultText += `Combined Verdict: ${result.combined_verdict}\n`;
+                resultText += `Risk Score: ${result.risk_score}\n`;
+                resultText += `ML Prediction: ${result.ml_analysis?.prediction || 'N/A'}\n`;
+                resultText += `ML Confidence: ${result.ml_analysis?.confidence || 'N/A'}\n`;
+                resultText += `Gemini Prediction: ${result.gemini_analysis?.prediction || 'N/A'}\n`;
+                resultText += `Gemini Confidence: ${result.gemini_analysis?.confidence || 'N/A'}\n`;
+                
+                resultDiv.textContent = resultText;
+                resultDiv.className = 'result success';
+            } catch (error) {
+                console.error('Analysis error:', error);
+                resultDiv.textContent = '❌ Analysis error: ' + error.message;
+                resultDiv.className = 'result error';
+            }
+        }
+        
+        // Auto-run connection test on page load
+        window.onload = function() {
+            console.log('🚀 VeriPhish Test Page loaded');
+            testConnection();
+        };
+    </script>
+</body>
+</html>
